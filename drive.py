@@ -35,7 +35,9 @@ def tap(text, wait=2.0, exact=False):
         print("NOT FOUND:", text, flush=True); return False
     sh("shell", "input", "tap", str(p[0]), str(p[1])); time.sleep(wait); return True
 def size():
-    m = re.search(r"(\d+)x(\d+)", sh("shell", "wm", "size")); return int(m.group(1)), int(m.group(2))
+    r = dump()
+    b = list(map(int, re.findall(r"\d+", r.find("node").get("bounds")))) if r is not None and r.find("node") is not None else [0, 0, 1080, 1920]
+    return b[2], b[3]
 def report(name):
     root = dump()
     W, H = size()
@@ -48,7 +50,7 @@ def report(name):
             if x2 - x1 <= 2 or y2 - y1 <= 2: flag = "  <<ZERO-SIZE"
             f.write("%s [%d,%d,%d,%d] %s %s%s\n" % (n.get("class", "").split(".")[-1], x1, y1, x2, y2, "C" if n.get("clickable") == "true" else "-", t[:70], flag))
 def scroll_down():
-    W, H = size(); sh("shell", "input", "swipe", str(W // 2), str(int(H * .8)), str(W // 2), str(int(H * .25)), "400"); time.sleep(1.5)
+    W, H = size(); sh("shell", "input", "swipe", str(int(W * .25)), str(int(H * .8)), str(int(W * .25)), str(int(H * .3)), "500"); time.sleep(1.5)
 def back(): sh("shell", "input", "keyevent", "4"); time.sleep(2)
 
 def main():
