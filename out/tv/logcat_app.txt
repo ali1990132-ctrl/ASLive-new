@@ -1,0 +1,328 @@
+ted":true,"cloudcast_supported":true,"display_supported":true,"fdr_supported":false,"hdmi_prefer_50hz_supported":false,"hdmi_prefer_high_fps_supported":false,"hotspot_supported":false,"https_setup_supported":true,"keep_hotspot_until_connected_supported":true,"opencast_supported":false,"reboot_supported":false,"renaming_supported":true,"set_group_audio_delay_supported":true,"setup_supported":false,"stats_supported":false,"system_sound_effects_supported":false,"wifi_auto_save_supported":true,"wifi_supported":false},"cloud_device_id":"F99A536FBC4486B3D1C2A5E1A41FB8EA","factory_country_code":"","hotspot_bssid":"FA:8F:17:99:01:3B","mac_address":"00:00:00:00:00:00","manufacturer":"Google","model_name":"AOSP TV on x86","product_name":"generic_x86","public_key":"MIIBCgKCAQEApYtwSImJNlU\/pjKIqWfaxFeg0DzpVOGi2WDzSdfMbHYJgoik+VIbumpOWJ8x+AMLXfC0Dqd49ta221n3ZGzWG5SEr8jWPkivEQ96bcMr58KkeDPhOBlrMv0XKesd+Aht\/mEaX3El9gSiZi2VGeBin+EgiXriimass99MS7GCcW10PvkxdBeVtq\/yieu\/8vbKd61EthLQtBsd4SLBoKQeOj\/7jQLKEz1EBsDrWhT2KSSJI8bp+oTjsrm5qZPJZPi+A\/NA7D1qxM\/kMp3ssT3PETmcv5skMy5nsrPqTP+FChm1prD6JwilpOINmpiyLxkLUeN2MrLXC1cfPWl+CKqM2wIDAQAB","ssdp_udn":"430bf98d-c75f-211f-fe4d-984bd94a2d67","uma_client_id":"6e0ccf60-4460-4d45-ac28-f428479fe327","uptime":85.975387,"weave_device_id":""}}
+11-29 12:29:40.620  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: org.json.JSONException: No value for sign
+11-29 12:29:40.620  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at org.json.JSONObject.get(JSONObject.java:400)
+11-29 12:29:40.620  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at org.json.JSONObject.getJSONObject(JSONObject.java:620)
+11-29 12:29:40.620  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at mrg.a(PG:3)
+11-29 12:29:40.620  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at mrh.call(PG:25)
+11-29 12:29:40.620  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at eiw.a(Unknown Source:2)
+11-29 12:29:40.620  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at vhu.call(PG:2)
+11-29 12:29:40.620  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+11-29 12:29:40.620  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at tjh.run(PG:1)
+11-29 12:29:40.620  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+11-29 12:29:40.620  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+11-29 12:29:40.620  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at til.run(PG:2)
+11-29 12:29:40.620  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at tit.run(PG:3)
+11-29 12:29:40.620  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at java.lang.Thread.run(Thread.java:923)
+11-29 12:29:41.045  4724  4724 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 12:29:41.045  4724  4724 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 12:29:41.045  4724  4724 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 12:29:41.045  4724  4724 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 12:29:41.663  1047  1560 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 536)
+11-29 12:29:42.552  4741  4741 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 12:29:42.552  4741  4741 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 12:29:42.552  4741  4741 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 12:29:42.552  4741  4741 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 12:29:42.660  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: error parsing cast info Json {"device_info":{"4k_blocked":0,"capabilities":{"audio_hdr_supported":false,"audio_surround_mode_supported":false,"cast_connect_supported":true,"cloudcast_supported":true,"display_supported":true,"fdr_supported":false,"hdmi_prefer_50hz_supported":false,"hdmi_prefer_high_fps_supported":false,"hotspot_supported":false,"https_setup_supported":true,"keep_hotspot_until_connected_supported":true,"opencast_supported":false,"reboot_supported":false,"renaming_supported":true,"set_group_audio_delay_supported":true,"setup_supported":false,"stats_supported":false,"system_sound_effects_supported":false,"wifi_auto_save_supported":true,"wifi_supported":false},"cloud_device_id":"F99A536FBC4486B3D1C2A5E1A41FB8EA","factory_country_code":"","hotspot_bssid":"FA:8F:17:99:01:3B","mac_address":"00:00:00:00:00:00","manufacturer":"Google","model_name":"AOSP TV on x86","product_name":"generic_x86","public_key":"MIIBCgKCAQEApYtwSImJNlU\/pjKIqWfaxFeg0DzpVOGi2WDzSdfMbHYJgoik+VIbumpOWJ8x+AMLXfC0Dqd49ta221n3ZGzWG5SEr8jWPkivEQ96bcMr58KkeDPhOBlrMv0XKesd+Aht\/mEaX3El9gSiZi2VGeBin+EgiXriimass99MS7GCcW10PvkxdBeVtq\/yieu\/8vbKd61EthLQtBsd4SLBoKQeOj\/7jQLKEz1EBsDrWhT2KSSJI8bp+oTjsrm5qZPJZPi+A\/NA7D1qxM\/kMp3ssT3PETmcv5skMy5nsrPqTP+FChm1prD6JwilpOINmpiyLxkLUeN2MrLXC1cfPWl+CKqM2wIDAQAB","ssdp_udn":"430bf98d-c75f-211f-fe4d-984bd94a2d67","uma_client_id":"6e0ccf60-4460-4d45-ac28-f428479fe327","uptime":88.015259,"weave_device_id":""}}
+11-29 12:29:42.660  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: org.json.JSONException: No value for sign
+11-29 12:29:42.660  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at org.json.JSONObject.get(JSONObject.java:400)
+11-29 12:29:42.660  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at org.json.JSONObject.getJSONObject(JSONObject.java:620)
+11-29 12:29:42.660  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at mrg.a(PG:3)
+11-29 12:29:42.660  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at mrh.call(PG:25)
+11-29 12:29:42.660  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at eiw.a(Unknown Source:2)
+11-29 12:29:42.660  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at vhu.call(PG:2)
+11-29 12:29:42.660  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+11-29 12:29:42.660  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at tjh.run(PG:1)
+11-29 12:29:42.660  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+11-29 12:29:42.660  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+11-29 12:29:42.660  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at til.run(PG:2)
+11-29 12:29:42.660  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at tit.run(PG:3)
+11-29 12:29:42.660  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at java.lang.Thread.run(Thread.java:923)
+11-29 12:29:43.049  2489  2581 E cr_ClientAuthCredsWidevine: Server returned HTTP error code 401
+11-29 12:29:43.049  2489  2581 E cr_ClientAuthCredsWidevine: attemptCredsProvisioning. Received null response.
+11-29 12:29:43.153  2489  2489 E chromium: [2489:2489:ERROR:ccs_transport_https.cc(1198)] CreateAndSignJwtAsync() returned invalid JWT. Not attaching to headers.
+11-29 12:29:43.153  2489  2489 E chromium: [2489:2489:ERROR:cast_auth_headers.cc(169)] Unable to update signature header
+11-29 12:29:43.185  2489  2489 E chromium: [2489:2489:ERROR:ccs_transport_https.cc(1846)] Received response code 403 for message_id = 0dcdc400-072d-40ed-a760-ed348332b96b - 
+11-29 12:29:44.998  1843  1908 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 556)
+11-29 12:29:45.248  4763  4763 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 12:29:45.248  4763  4763 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 12:29:45.248  4763  4763 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 12:29:45.248  4763  4763 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 12:29:46.683  1047  1560 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 536)
+11-29 12:29:46.700  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: error parsing cast info Json {"device_info":{"4k_blocked":0,"capabilities":{"audio_hdr_supported":false,"audio_surround_mode_supported":false,"cast_connect_supported":true,"cloudcast_supported":true,"display_supported":true,"fdr_supported":false,"hdmi_prefer_50hz_supported":false,"hdmi_prefer_high_fps_supported":false,"hotspot_supported":false,"https_setup_supported":true,"keep_hotspot_until_connected_supported":true,"opencast_supported":false,"reboot_supported":false,"renaming_supported":true,"set_group_audio_delay_supported":true,"setup_supported":false,"stats_supported":false,"system_sound_effects_supported":false,"wifi_auto_save_supported":true,"wifi_supported":false},"cloud_device_id":"F99A536FBC4486B3D1C2A5E1A41FB8EA","factory_country_code":"","hotspot_bssid":"FA:8F:17:99:01:3B","mac_address":"00:00:00:00:00:00","manufacturer":"Google","model_name":"AOSP TV on x86","product_name":"generic_x86","public_key":"MIIBCgKCAQEApYtwSImJNlU\/pjKIqWfaxFeg0DzpVOGi2WDzSdfMbHYJgoik+VIbumpOWJ8x+AMLXfC0Dqd49ta221n3ZGzWG5SEr8jWPkivEQ96bcMr58KkeDPhOBlrMv0XKesd+Aht\/mEaX3El9gSiZi2VGeBin+EgiXriimass99MS7GCcW10PvkxdBeVtq\/yieu\/8vbKd61EthLQtBsd4SLBoKQeOj\/7jQLKEz1EBsDrWhT2KSSJI8bp+oTjsrm5qZPJZPi+A\/NA7D1qxM\/kMp3ssT3PETmcv5skMy5nsrPqTP+FChm1prD6JwilpOINmpiyLxkLUeN2MrLXC1cfPWl+CKqM2wIDAQAB","ssdp_udn":"430bf98d-c75f-211f-fe4d-984bd94a2d67","uma_client_id":"6e0ccf60-4460-4d45-ac28-f428479fe327","uptime":92.055257,"weave_device_id":""}}
+11-29 12:29:46.700  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: org.json.JSONException: No value for sign
+11-29 12:29:46.700  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at org.json.JSONObject.get(JSONObject.java:400)
+11-29 12:29:46.700  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at org.json.JSONObject.getJSONObject(JSONObject.java:620)
+11-29 12:29:46.700  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at mrg.a(PG:3)
+11-29 12:29:46.700  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at mrh.call(PG:25)
+11-29 12:29:46.700  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at eiw.a(Unknown Source:2)
+11-29 12:29:46.700  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at vhu.call(PG:2)
+11-29 12:29:46.700  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+11-29 12:29:46.700  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at tjh.run(PG:1)
+11-29 12:29:46.700  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+11-29 12:29:46.700  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+11-29 12:29:46.700  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at til.run(PG:2)
+11-29 12:29:46.700  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at tit.run(PG:3)
+11-29 12:29:46.700  1130  1692 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at java.lang.Thread.run(Thread.java:923)
+11-29 12:29:46.760  4787  4787 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 12:29:46.760  4787  4787 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 12:29:46.760  4787  4787 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 12:29:46.760  4787  4787 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 12:29:48.252  4804  4804 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 12:29:48.252  4804  4804 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 12:29:48.252  4804  4804 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 12:29:48.252  4804  4804 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 12:29:49.462  1843  1843 E katniss_search_SearchServiceStarter: Task 255 failed or timed out. Client 8107395675281957 disconnecting from SearchService!
+11-29 12:29:49.462  1843  1843 E katniss_search_SearchServiceStarter: java.util.concurrent.CancellationException: Task was cancelled.
+11-29 12:29:49.462  1843  1843 E katniss_search_SearchServiceStarter: 	at agnp.c(PG:3)
+11-29 12:29:49.462  1843  1843 E katniss_search_SearchServiceStarter: 	at agnp.get(PG:4)
+11-29 12:29:49.462  1843  1843 E katniss_search_SearchServiceStarter: 	at agrs.a(PG:1)
+11-29 12:29:49.462  1843  1843 E katniss_search_SearchServiceStarter: 	at agqi.p(PG:2)
+11-29 12:29:49.462  1843  1843 E katniss_search_SearchServiceStarter: 	at agqb.run(PG:4)
+11-29 12:29:49.462  1843  1843 E katniss_search_SearchServiceStarter: 	at jbz.run(PG:1)
+11-29 12:29:49.462  1843  1843 E katniss_search_SearchServiceStarter: 	at android.os.Handler.handleCallback(Handler.java:938)
+11-29 12:29:49.462  1843  1843 E katniss_search_SearchServiceStarter: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+11-29 12:29:49.462  1843  1843 E katniss_search_SearchServiceStarter: 	at android.os.Looper.loop(Looper.java:223)
+11-29 12:29:49.462  1843  1843 E katniss_search_SearchServiceStarter: 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+11-29 12:29:49.462  1843  1843 E katniss_search_SearchServiceStarter: 	at java.lang.reflect.Method.invoke(Native Method)
+11-29 12:29:49.462  1843  1843 E katniss_search_SearchServiceStarter: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+11-29 12:29:49.462  1843  1843 E katniss_search_SearchServiceStarter: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+11-29 12:29:49.465  1843  3253 E katniss_search_BgTaskExecutorImpl: EXCLUSIVE background task SEND_GSA_HOME_REQUEST was cancelled.
+11-29 12:29:49.465  1843  3253 E katniss_search_BgTaskExecutorImpl: java.util.concurrent.CancellationException: Task was cancelled.
+11-29 12:29:49.465  1843  3253 E katniss_search_BgTaskExecutorImpl: 	at agnp.c(PG:3)
+11-29 12:29:49.465  1843  3253 E katniss_search_BgTaskExecutorImpl: 	at agnp.get(PG:4)
+11-29 12:29:49.465  1843  3253 E katniss_search_BgTaskExecutorImpl: 	at agrs.a(PG:1)
+11-29 12:29:49.465  1843  3253 E katniss_search_BgTaskExecutorImpl: 	at agqi.p(PG:2)
+11-29 12:29:49.465  1843  3253 E katniss_search_BgTaskExecutorImpl: 	at agqb.run(PG:4)
+11-29 12:29:49.465  1843  3253 E katniss_search_BgTaskExecutorImpl: 	at jdc.b(PG:1)
+11-29 12:29:49.465  1843  3253 E katniss_search_BgTaskExecutorImpl: 	at jdf.run(PG:1)
+11-29 12:29:49.465  1843  3253 E katniss_search_BgTaskExecutorImpl: 	at tjh.run(PG:1)
+11-29 12:29:49.465  1843  3253 E katniss_search_BgTaskExecutorImpl: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+11-29 12:29:49.465  1843  3253 E katniss_search_BgTaskExecutorImpl: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+11-29 12:29:49.465  1843  3253 E katniss_search_BgTaskExecutorImpl: 	at til.run(PG:2)
+11-29 12:29:49.465  1843  3253 E katniss_search_BgTaskExecutorImpl: 	at tit.run(PG:3)
+11-29 12:29:49.465  1843  3253 E katniss_search_BgTaskExecutorImpl: 	at java.lang.Thread.run(Thread.java:923)
+11-29 12:29:49.572  1130  1711 E ActivityThread: Failed to find provider info for atv.hotwordmic
+11-29 12:29:49.572  1130  1711 E libc    : Access denied finding property "ro.vendor.opa.device_model_id"
+11-29 12:29:49.582  2489  2489 E cr_LocalGrpcAuthService: Calling package not allowed.
+11-29 12:29:49.582  1130  1130 E LocalGrpcAuthClientImpl: invalid message
+11-29 12:29:49.582  1130  1130 E cr_AssistantManagerInternal$AssistantLocalGrpcAuthCallback: the port or token cannot be retrieved from local grpc client
+11-29 12:29:49.651  2489  2489 E cr_GrpcIpcUidPolicy: Unauthorized access attempt from com.google.android.katniss
+11-29 12:29:49.651  2489  2489 E cr_GrpcIpcSocketService: Calling package not allowed.
+11-29 12:29:49.651  1130  1130 E GrpcIpcSocketClientImpl: invalid message
+11-29 12:29:49.651  1130  4852 E native  : E0000 00:00:1795955389.651523    4852 grpc_ipc_socket_client.cc:77] Error for usonia-ipc-socket
+11-29 12:29:49.651  1130  4852 E native  : E0000 00:00:1795955389.651543    4852 android_grpc_builder.cc:149] Could not get a socket for binder:com.google.android.apps.mediashell:usonia-ipc-socket
+11-29 12:29:49.651  1130  4852 E native  : E0000 00:00:1795955389.651553    4852 grpc_manager_impl.cc:634] GRPC[uri=]: Grpc cannot connect to host {UNDEFINED}
+11-29 12:29:49.651  1130  4852 E native  : E0000 00:00:1795955389.651562    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:49.651  1130  4852 E native  : E0000 00:00:1795955389.651573    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:49.651  1130  4852 E native  : E0000 00:00:1795955389.651581    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:49.651  1130  4852 E native  : E0000 00:00:1795955389.651588    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:49.651  1130  4852 E native  : E0000 00:00:1795955389.651594    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:49.651  1130  4852 E native  : E0000 00:00:1795955389.651600    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:49.651  1130  4852 E native  : E0000 00:00:1795955389.651608    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:49.651  1130  4852 E native  : E0000 00:00:1795955389.651611    4852 ipc_common.h:486] Error in fetching local device info: [error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:49.651  1130  4852 E native  : E0000 00:00:1795955389.651616    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:49.651  1130  4852 E native  : E0000 00:00:1795955389.651624    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:49.651  1130  4852 E native  : E0000 00:00:1795955389.651627    4852 directory_service_with_grpc_ipc.cc:277] IPC for DirectoryService.UpdateStateObservers closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:49.651  1130  4852 E native  : E0000 00:00:1795955389.651631    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:49.651  1130  4852 E native  : E0000 00:00:1795955389.651633    4852 directory_service_with_grpc_ipc.cc:378] IPC for DirectoryService.UpdateMessageObservers closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:49.651  1130  4852 E native  : E0000 00:00:1795955389.651637    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:49.759  4236  4236 E Finsky  : [2] [Counters] attempted to use a non-positive increment for: 9200
+11-29 12:29:49.981  1130  4832 E chromium: [FTL:1130:4832:ERROR:action_processor.cc(537)] Module "feedback" tried to
+11-29 12:29:49.981  1130  4832 E chromium: shadow action_path "feedback.UPLOAD_CRASH_REPORT", but it is already registered
+11-29 12:29:49.981  1130  4832 E chromium: by "android_feedback"
+11-29 12:29:50.009  1843  1908 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 556)
+11-29 12:29:50.083  2489  2489 E cr_LocalGrpcAuthService: Calling package not allowed.
+11-29 12:29:50.083  1130  1130 E LocalGrpcAuthClientImpl: invalid message
+11-29 12:29:50.083  1130  1130 E cr_AssistantManagerInternal$AssistantLocalGrpcAuthCallback: the port or token cannot be retrieved from local grpc client
+11-29 12:29:50.195  1130  4841 E native  : E0000 00:00:1795955390.195123    4841 http_client_with_backoff.cc:113] Retrying request with http_status=200 request_id=0
+11-29 12:29:50.402  1130  4832 E chromium: [FTL:1130:4832:ERROR:action_processor.cc(537)] Module "feedback" tried to
+11-29 12:29:50.402  1130  4832 E chromium: shadow action_path "feedback.UPLOAD_CRASH_REPORT", but it is already registered
+11-29 12:29:50.402  1130  4832 E chromium: by "android_feedback"
+11-29 12:29:50.687  2489  2489 E cr_GrpcIpcUidPolicy: Unauthorized access attempt from com.google.android.katniss
+11-29 12:29:50.687  2489  2489 E cr_GrpcIpcSocketService: Calling package not allowed.
+11-29 12:29:50.687  1130  1130 E GrpcIpcSocketClientImpl: invalid message
+11-29 12:29:50.687  1130  4852 E native  : E0000 00:00:1795955390.687674    4852 grpc_ipc_socket_client.cc:77] Error for usonia-ipc-socket
+11-29 12:29:50.687  1130  4852 E native  : E0000 00:00:1795955390.687691    4852 android_grpc_builder.cc:149] Could not get a socket for binder:com.google.android.apps.mediashell:usonia-ipc-socket
+11-29 12:29:50.687  1130  4852 E native  : E0000 00:00:1795955390.687699    4852 grpc_manager_impl.cc:634] GRPC[uri=]: Grpc cannot connect to host {UNDEFINED}
+11-29 12:29:50.687  1130  4852 E native  : E0000 00:00:1795955390.687706    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:50.687  1130  4852 E native  : E0000 00:00:1795955390.687716    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:50.687  1130  4852 E native  : E0000 00:00:1795955390.687723    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:50.687  1130  4852 E native  : E0000 00:00:1795955390.687729    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:50.687  1130  4852 E native  : E0000 00:00:1795955390.687736    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:50.687  1130  4852 E native  : E0000 00:00:1795955390.687742    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:50.687  1130  4852 E native  : E0000 00:00:1795955390.687749    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:50.687  1130  4852 E native  : E0000 00:00:1795955390.687752    4852 ipc_common.h:486] Error in fetching local device info: [error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:50.687  1130  4852 E native  : E0000 00:00:1795955390.687756    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:50.687  1130  4852 E native  : E0000 00:00:1795955390.687784    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:50.687  1130  4852 E native  : E0000 00:00:1795955390.687787    4852 directory_service_with_grpc_ipc.cc:277] IPC for DirectoryService.UpdateStateObservers closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:50.687  1130  4852 E native  : E0000 00:00:1795955390.687791    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:50.687  1130  4852 E native  : E0000 00:00:1795955390.687793    4852 directory_service_with_grpc_ipc.cc:378] IPC for DirectoryService.UpdateMessageObservers closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:50.687  1130  4852 E native  : E0000 00:00:1795955390.687797    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:51.084  2489  2489 E cr_LocalGrpcAuthService: Calling package not allowed.
+11-29 12:29:51.084  1130  1130 E LocalGrpcAuthClientImpl: invalid message
+11-29 12:29:51.084  1130  1130 E cr_AssistantManagerInternal$AssistantLocalGrpcAuthCallback: the port or token cannot be retrieved from local grpc client
+11-29 12:29:51.689  2489  2489 E cr_GrpcIpcUidPolicy: Unauthorized access attempt from com.google.android.katniss
+11-29 12:29:51.689  2489  2489 E cr_GrpcIpcSocketService: Calling package not allowed.
+11-29 12:29:51.689  1130  1130 E GrpcIpcSocketClientImpl: invalid message
+11-29 12:29:51.689  1130  4852 E native  : E0000 00:00:1795955391.689788    4852 grpc_ipc_socket_client.cc:77] Error for usonia-ipc-socket
+11-29 12:29:51.689  1130  4852 E native  : E0000 00:00:1795955391.689804    4852 android_grpc_builder.cc:149] Could not get a socket for binder:com.google.android.apps.mediashell:usonia-ipc-socket
+11-29 12:29:51.689  1130  4852 E native  : E0000 00:00:1795955391.689811    4852 grpc_manager_impl.cc:634] GRPC[uri=]: Grpc cannot connect to host {UNDEFINED}
+11-29 12:29:51.689  1130  4852 E native  : E0000 00:00:1795955391.689817    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:51.689  1130  4852 E native  : E0000 00:00:1795955391.689827    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:51.689  1130  4852 E native  : E0000 00:00:1795955391.689834    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:51.689  1130  4852 E native  : E0000 00:00:1795955391.689840    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:51.689  1130  4852 E native  : E0000 00:00:1795955391.689847    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:51.689  1130  4852 E native  : E0000 00:00:1795955391.689854    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:51.689  1130  4852 E native  : E0000 00:00:1795955391.689861    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:51.689  1130  4852 E native  : E0000 00:00:1795955391.689863    4852 ipc_common.h:486] Error in fetching local device info: [error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:51.689  1130  4852 E native  : E0000 00:00:1795955391.689868    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:51.689  1130  4852 E native  : E0000 00:00:1795955391.689874    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:51.689  1130  4852 E native  : E0000 00:00:1795955391.689877    4852 directory_service_with_grpc_ipc.cc:277] IPC for DirectoryService.UpdateStateObservers closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:51.689  1130  4852 E native  : E0000 00:00:1795955391.689882    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:51.689  1130  4852 E native  : E0000 00:00:1795955391.689884    4852 directory_service_with_grpc_ipc.cc:378] IPC for DirectoryService.UpdateMessageObservers closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:51.689  1130  4852 E native  : E0000 00:00:1795955391.689887    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:51.696  1047  1560 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 536)
+11-29 12:29:51.938  4878  4878 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 12:29:51.938  4878  4878 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 12:29:51.938  4878  4878 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 12:29:51.938  4878  4878 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 12:29:52.691  2489  2489 E cr_GrpcIpcUidPolicy: Unauthorized access attempt from com.google.android.katniss
+11-29 12:29:52.691  2489  2489 E cr_GrpcIpcSocketService: Calling package not allowed.
+11-29 12:29:52.691  1130  1130 E GrpcIpcSocketClientImpl: invalid message
+11-29 12:29:52.691  1130  4852 E native  : E0000 00:00:1795955392.691124    4852 grpc_ipc_socket_client.cc:77] Error for usonia-ipc-socket
+11-29 12:29:52.691  1130  4852 E native  : E0000 00:00:1795955392.691143    4852 android_grpc_builder.cc:149] Could not get a socket for binder:com.google.android.apps.mediashell:usonia-ipc-socket
+11-29 12:29:52.691  1130  4852 E native  : E0000 00:00:1795955392.691150    4852 grpc_manager_impl.cc:634] GRPC[uri=]: Grpc cannot connect to host {UNDEFINED}
+11-29 12:29:52.691  1130  4852 E native  : E0000 00:00:1795955392.691157    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:52.691  1130  4852 E native  : E0000 00:00:1795955392.691167    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:52.691  1130  4852 E native  : E0000 00:00:1795955392.691175    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:52.691  1130  4852 E native  : E0000 00:00:1795955392.691181    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:52.691  1130  4852 E native  : E0000 00:00:1795955392.691188    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:52.691  1130  4852 E native  : E0000 00:00:1795955392.691194    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:52.691  1130  4852 E native  : E0000 00:00:1795955392.691201    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:52.691  1130  4852 E native  : E0000 00:00:1795955392.691203    4852 ipc_common.h:486] Error in fetching local device info: [error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:52.691  1130  4852 E native  : E0000 00:00:1795955392.691207    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:52.691  1130  4852 E native  : E0000 00:00:1795955392.691214    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:52.691  1130  4852 E native  : E0000 00:00:1795955392.691216    4852 directory_service_with_grpc_ipc.cc:277] IPC for DirectoryService.UpdateStateObservers closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:52.691  1130  4852 E native  : E0000 00:00:1795955392.691220    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:52.691  1130  4852 E native  : E0000 00:00:1795955392.691223    4852 directory_service_with_grpc_ipc.cc:378] IPC for DirectoryService.UpdateMessageObservers closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:52.691  1130  4852 E native  : E0000 00:00:1795955392.691227    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:53.085  2489  2489 E cr_LocalGrpcAuthService: Calling package not allowed.
+11-29 12:29:53.085  1130  1130 E LocalGrpcAuthClientImpl: invalid message
+11-29 12:29:53.085  1130  1130 E cr_AssistantManagerInternal$AssistantLocalGrpcAuthCallback: the port or token cannot be retrieved from local grpc client
+11-29 12:29:53.435  4900  4900 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 12:29:53.435  4900  4900 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 12:29:53.435  4900  4900 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 12:29:53.435  4900  4900 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 12:29:53.469   471   501 E AutofillManagerServiceImpl: Bad service name: com.google.android.gms/.autofill.service.AutofillService
+11-29 12:29:54.692  2489  2489 E cr_GrpcIpcUidPolicy: Unauthorized access attempt from com.google.android.katniss
+11-29 12:29:54.692  2489  2489 E cr_GrpcIpcSocketService: Calling package not allowed.
+11-29 12:29:54.692  1130  1130 E GrpcIpcSocketClientImpl: invalid message
+11-29 12:29:54.692  1130  4852 E native  : E0000 00:00:1795955394.692186    4852 grpc_ipc_socket_client.cc:77] Error for usonia-ipc-socket
+11-29 12:29:54.692  1130  4852 E native  : E0000 00:00:1795955394.692202    4852 android_grpc_builder.cc:149] Could not get a socket for binder:com.google.android.apps.mediashell:usonia-ipc-socket
+11-29 12:29:54.692  1130  4852 E native  : E0000 00:00:1795955394.692208    4852 grpc_manager_impl.cc:634] GRPC[uri=]: Grpc cannot connect to host {UNDEFINED}
+11-29 12:29:54.692  1130  4852 E native  : E0000 00:00:1795955394.692215    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:54.692  1130  4852 E native  : E0000 00:00:1795955394.692225    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:54.692  1130  4852 E native  : E0000 00:00:1795955394.692232    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:54.692  1130  4852 E native  : E0000 00:00:1795955394.692238    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:54.692  1130  4852 E native  : E0000 00:00:1795955394.692244    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:54.692  1130  4852 E native  : E0000 00:00:1795955394.692252    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:54.692  1130  4852 E native  : E0000 00:00:1795955394.692258    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:54.692  1130  4852 E native  : E0000 00:00:1795955394.692261    4852 ipc_common.h:486] Error in fetching local device info: [error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:54.692  1130  4852 E native  : E0000 00:00:1795955394.692265    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:54.692  1130  4852 E native  : E0000 00:00:1795955394.692272    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:54.692  1130  4852 E native  : E0000 00:00:1795955394.692274    4852 directory_service_with_grpc_ipc.cc:277] IPC for DirectoryService.UpdateStateObservers closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:54.692  1130  4852 E native  : E0000 00:00:1795955394.692279    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:54.692  1130  4852 E native  : E0000 00:00:1795955394.692281    4852 directory_service_with_grpc_ipc.cc:378] IPC for DirectoryService.UpdateMessageObservers closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:54.692  1130  4852 E native  : E0000 00:00:1795955394.692285    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:55.047  1843  1908 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 556)
+11-29 12:29:56.720  1047  1560 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 536)
+11-29 12:29:56.910  4913  4913 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 12:29:56.910  4913  4913 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 12:29:56.910  4913  4913 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 12:29:56.910  4913  4913 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 12:29:57.087  2489  2489 E cr_LocalGrpcAuthService: Calling package not allowed.
+11-29 12:29:57.087  1130  1130 E LocalGrpcAuthClientImpl: invalid message
+11-29 12:29:57.087  1130  1130 E cr_AssistantManagerInternal$AssistantLocalGrpcAuthCallback: the port or token cannot be retrieved from local grpc client
+11-29 12:29:58.400  4931  4931 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 12:29:58.400  4931  4931 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 12:29:58.400  4931  4931 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 12:29:58.400  4931  4931 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 12:29:58.694  2489  2489 E cr_GrpcIpcUidPolicy: Unauthorized access attempt from com.google.android.katniss
+11-29 12:29:58.694  2489  2489 E cr_GrpcIpcSocketService: Calling package not allowed.
+11-29 12:29:58.694  1130  1130 E GrpcIpcSocketClientImpl: invalid message
+11-29 12:29:58.694  1130  4852 E native  : E0000 00:00:1795955398.694739    4852 grpc_ipc_socket_client.cc:77] Error for usonia-ipc-socket
+11-29 12:29:58.694  1130  4852 E native  : E0000 00:00:1795955398.694758    4852 android_grpc_builder.cc:149] Could not get a socket for binder:com.google.android.apps.mediashell:usonia-ipc-socket
+11-29 12:29:58.694  1130  4852 E native  : E0000 00:00:1795955398.694768    4852 grpc_manager_impl.cc:634] GRPC[uri=]: Grpc cannot connect to host {UNDEFINED}
+11-29 12:29:58.694  1130  4852 E native  : E0000 00:00:1795955398.694775    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:58.694  1130  4852 E native  : E0000 00:00:1795955398.694786    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:58.694  1130  4852 E native  : E0000 00:00:1795955398.694794    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:58.694  1130  4852 E native  : E0000 00:00:1795955398.694801    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:58.694  1130  4852 E native  : E0000 00:00:1795955398.694807    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:58.694  1130  4852 E native  : E0000 00:00:1795955398.694844    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:58.694  1130  4852 E native  : E0000 00:00:1795955398.694852    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:58.694  1130  4852 E native  : E0000 00:00:1795955398.694855    4852 ipc_common.h:486] Error in fetching local device info: [error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:58.694  1130  4852 E native  : E0000 00:00:1795955398.694860    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:58.694  1130  4852 E native  : E0000 00:00:1795955398.694867    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:58.694  1130  4852 E native  : E0000 00:00:1795955398.694869    4852 directory_service_with_grpc_ipc.cc:277] IPC for DirectoryService.UpdateStateObservers closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:58.694  1130  4852 E native  : E0000 00:00:1795955398.694874    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:58.694  1130  4852 E native  : E0000 00:00:1795955398.694877    4852 directory_service_with_grpc_ipc.cc:378] IPC for DirectoryService.UpdateMessageObservers closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:58.694  1130  4852 E native  : E0000 00:00:1795955398.694881    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:29:59.872  4946  4946 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 12:29:59.872  4946  4946 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 12:29:59.872  4946  4946 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 12:29:59.872  4946  4946 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 12:30:00.064  1843  1908 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 556)
+11-29 12:30:01.369  4964  4964 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 12:30:01.369  4964  4964 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 12:30:01.369  4964  4964 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 12:30:01.369  4964  4964 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 12:30:01.733  1032  1032 E putmethod.lati: Invalid ID 0x00000000.
+11-29 12:30:01.733  1032  1032 E putmethod.lati: Invalid ID 0x00000000.
+11-29 12:30:01.733  1032  1032 E putmethod.lati: Invalid ID 0x00000000.
+11-29 12:30:01.733  1032  1032 E putmethod.lati: Invalid ID 0x00000000.
+11-29 12:30:01.734  1032  1032 E putmethod.lati: Invalid ID 0x00000000.
+11-29 12:30:01.734  1032  1032 E putmethod.lati: Invalid ID 0x00000000.
+11-29 12:30:01.759  1047  1560 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 536)
+11-29 12:30:01.937  1032  1557 E native  : E1129 12:30:01.937341    1557 android-decoder-jni.cc:462] Failed to load dynamic LM from /data/user/0/com.google.android.inputmethod.latin/files/personal/blacklist.en_us.list
+11-29 12:30:01.943  1032  1557 E native  : E1129 12:30:01.943186    1557 dynamic-lm.cc:779] Cannot load dynamic lm from /data/user/0/com.google.android.inputmethod.latin/files/personal/userhistory/UserHistory.en_US.dict, openBuffer failed.
+11-29 12:30:02.896  4995  4995 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 12:30:02.896  4995  4995 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 12:30:02.896  4995  4995 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 12:30:02.896  4995  4995 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 12:30:04.400  5013  5013 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 12:30:04.400  5013  5013 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 12:30:04.400  5013  5013 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 12:30:04.400  5013  5013 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 12:30:05.086  1843  1908 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 556)
+11-29 12:30:05.091  2489  2489 E cr_LocalGrpcAuthService: Calling package not allowed.
+11-29 12:30:05.091  1130  1130 E LocalGrpcAuthClientImpl: invalid message
+11-29 12:30:05.091  1130  1130 E cr_AssistantManagerInternal$AssistantLocalGrpcAuthCallback: the port or token cannot be retrieved from local grpc client
+11-29 12:30:05.906  5032  5032 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 12:30:05.906  5032  5032 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 12:30:05.906  5032  5032 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 12:30:05.906  5032  5032 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 12:30:06.697  2489  2489 E cr_GrpcIpcUidPolicy: Unauthorized access attempt from com.google.android.katniss
+11-29 12:30:06.697  2489  2489 E cr_GrpcIpcSocketService: Calling package not allowed.
+11-29 12:30:06.697  1130  1130 E GrpcIpcSocketClientImpl: invalid message
+11-29 12:30:06.697  1130  4852 E native  : E0000 00:00:1795955406.697371    4852 grpc_ipc_socket_client.cc:77] Error for usonia-ipc-socket
+11-29 12:30:06.697  1130  4852 E native  : E0000 00:00:1795955406.697398    4852 android_grpc_builder.cc:149] Could not get a socket for binder:com.google.android.apps.mediashell:usonia-ipc-socket
+11-29 12:30:06.697  1130  4852 E native  : E0000 00:00:1795955406.697406    4852 grpc_manager_impl.cc:634] GRPC[uri=]: Grpc cannot connect to host {UNDEFINED}
+11-29 12:30:06.697  1130  4852 E native  : E0000 00:00:1795955406.697412    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:30:06.697  1130  4852 E native  : E0000 00:00:1795955406.697423    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:30:06.697  1130  4852 E native  : E0000 00:00:1795955406.697430    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:30:06.697  1130  4852 E native  : E0000 00:00:1795955406.697436    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:30:06.697  1130  4852 E native  : E0000 00:00:1795955406.697442    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:30:06.697  1130  4852 E native  : E0000 00:00:1795955406.697449    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:30:06.697  1130  4852 E native  : E0000 00:00:1795955406.697456    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:30:06.697  1130  4852 E native  : E0000 00:00:1795955406.697459    4852 ipc_common.h:486] Error in fetching local device info: [error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:30:06.697  1130  4852 E native  : E0000 00:00:1795955406.697463    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:30:06.697  1130  4852 E native  : E0000 00:00:1795955406.697470    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:30:06.697  1130  4852 E native  : E0000 00:00:1795955406.697473    4852 directory_service_with_grpc_ipc.cc:277] IPC for DirectoryService.UpdateStateObservers closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:30:06.697  1130  4852 E native  : E0000 00:00:1795955406.697477    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:30:06.697  1130  4852 E native  : E0000 00:00:1795955406.697479    4852 directory_service_with_grpc_ipc.cc:378] IPC for DirectoryService.UpdateMessageObservers closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:30:06.697  1130  4852 E native  : E0000 00:00:1795955406.697483    4852 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+11-29 12:30:06.789  1047  1560 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 536)
+11-29 12:30:07.394  5050  5050 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 12:30:07.394  5050  5050 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 12:30:07.394  5050  5050 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 12:30:07.394  5050  5050 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
