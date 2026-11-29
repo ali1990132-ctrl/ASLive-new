@@ -1,0 +1,458 @@
+roid.libraries.mdi.download.i.ax@905cb18} with executor MoreExecutors.directExecutor()
+11-29 13:23:13.378  2018  6066 E com.google.common.v.a.d: java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.s.b' on a null object reference
+11-29 13:23:13.378  2018  6066 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.i.ax.a(SourceFile:3)
+11-29 13:23:13.378  2018  6066 E com.google.common.v.a.d: 	at com.google.common.v.a.bq.run(SourceFile:7)
+11-29 13:23:13.378  2018  6066 E com.google.common.v.a.d: 	at com.google.common.v.a.aw.execute(SourceFile:3)
+11-29 13:23:13.378  2018  6066 E com.google.common.v.a.d: 	at com.google.common.v.a.d.b(SourceFile:73)
+11-29 13:23:13.378  2018  6066 E com.google.common.v.a.d: 	at com.google.common.v.a.d.a(SourceFile:25)
+11-29 13:23:13.378  2018  6066 E com.google.common.v.a.d: 	at com.google.common.v.a.bu.a(SourceFile:2)
+11-29 13:23:13.378  2018  6066 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.i.az.a(SourceFile:29)
+11-29 13:23:13.378  2018  6066 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.dy.a(SourceFile:128)
+11-29 13:23:13.378  2018  6066 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.dy.a(SourceFile:120)
+11-29 13:23:13.378  2018  6066 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.dy.b(SourceFile:91)
+11-29 13:23:13.378  2018  6066 E com.google.common.v.a.d: 	at com.google.android.apps.gsa.staticplugins.cb.c.a(SourceFile:1)
+11-29 13:23:13.378  2018  6066 E com.google.common.v.a.d: 	at com.google.android.apps.gsa.tasks.b.c.a(SourceFile:20)
+11-29 13:23:13.378  2018  6066 E com.google.common.v.a.d: 	at com.google.android.apps.gsa.tasks.b.a.a(Unknown Source:4)
+11-29 13:23:13.378  2018  6066 E com.google.common.v.a.d: 	at com.google.android.libraries.gsa.l.a.n.a(Unknown Source:2)
+11-29 13:23:13.378  2018  6066 E com.google.common.v.a.d: 	at com.google.common.v.a.dm.b(SourceFile:7)
+11-29 13:23:13.378  2018  6066 E com.google.common.v.a.d: 	at com.google.common.v.a.cg.run(SourceFile:11)
+11-29 13:23:13.378  2018  6066 E com.google.common.v.a.d: 	at com.google.common.v.a.do.run(SourceFile:8)
+11-29 13:23:13.378  2018  6066 E com.google.common.v.a.d: 	at com.google.apps.tiktok.concurrent.aq.run(SourceFile:1)
+11-29 13:23:13.378  2018  6066 E com.google.common.v.a.d: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+11-29 13:23:13.378  2018  6066 E com.google.common.v.a.d: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+11-29 13:23:13.378  2018  6066 E com.google.common.v.a.d: 	at com.google.apps.tiktok.concurrent.f.run(Unknown Source:3)
+11-29 13:23:13.378  2018  6066 E com.google.common.v.a.d: 	at java.lang.Thread.run(Thread.java:923)
+11-29 13:23:13.379  2018  2483 E com.google.common.v.a.d: RuntimeException while executing runnable bq{com.google.android.libraries.mdi.download.i.ax@898d356} with executor MoreExecutors.directExecutor()
+11-29 13:23:13.379  2018  2483 E com.google.common.v.a.d: java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.s.b' on a null object reference
+11-29 13:23:13.379  2018  2483 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.i.ax.a(SourceFile:3)
+11-29 13:23:13.379  2018  2483 E com.google.common.v.a.d: 	at com.google.common.v.a.bq.run(SourceFile:7)
+11-29 13:23:13.379  2018  2483 E com.google.common.v.a.d: 	at com.google.common.v.a.aw.execute(SourceFile:3)
+11-29 13:23:13.379  2018  2483 E com.google.common.v.a.d: 	at com.google.common.v.a.d.b(SourceFile:73)
+11-29 13:23:13.379  2018  2483 E com.google.common.v.a.d: 	at com.google.common.v.a.d.a(SourceFile:25)
+11-29 13:23:13.379  2018  2483 E com.google.common.v.a.d: 	at com.google.common.v.a.bu.a(SourceFile:2)
+11-29 13:23:13.379  2018  2483 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.i.az.a(SourceFile:29)
+11-29 13:23:13.379  2018  2483 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.dy.a(SourceFile:128)
+11-29 13:23:13.379  2018  2483 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.dy.b(SourceFile:93)
+11-29 13:23:13.379  2018  2483 E com.google.common.v.a.d: 	at com.google.android.apps.gsa.staticplugins.cb.c.a(SourceFile:1)
+11-29 13:23:13.379  2018  2483 E com.google.common.v.a.d: 	at com.google.android.apps.gsa.tasks.b.c.a(SourceFile:20)
+11-29 13:23:13.379  2018  2483 E com.google.common.v.a.d: 	at com.google.android.apps.gsa.tasks.b.a.a(Unknown Source:4)
+11-29 13:23:13.379  2018  2483 E com.google.common.v.a.d: 	at com.google.android.libraries.gsa.l.a.n.a(Unknown Source:2)
+11-29 13:23:13.379  2018  2483 E com.google.common.v.a.d: 	at com.google.common.v.a.dm.b(SourceFile:7)
+11-29 13:23:13.379  2018  2483 E com.google.common.v.a.d: 	at com.google.common.v.a.cg.run(SourceFile:11)
+11-29 13:23:13.379  2018  2483 E com.google.common.v.a.d: 	at com.google.common.v.a.do.run(SourceFile:8)
+11-29 13:23:13.379  2018  2483 E com.google.common.v.a.d: 	at com.google.apps.tiktok.concurrent.aq.run(SourceFile:1)
+11-29 13:23:13.379  2018  2483 E com.google.common.v.a.d: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+11-29 13:23:13.379  2018  2483 E com.google.common.v.a.d: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+11-29 13:23:13.379  2018  2483 E com.google.common.v.a.d: 	at com.google.apps.tiktok.concurrent.f.run(Unknown Source:3)
+11-29 13:23:13.379  2018  2483 E com.google.common.v.a.d: 	at java.lang.Thread.run(Thread.java:923)
+11-29 13:23:13.380  2018  6066 E com.google.common.v.a.d: RuntimeException while executing runnable bq{com.google.android.libraries.mdi.download.i.ax@742bbad} with executor MoreExecutors.directExecutor()
+11-29 13:23:13.380  2018  6066 E com.google.common.v.a.d: java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.s.b' on a null object reference
+11-29 13:23:13.380  2018  6066 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.i.ax.a(SourceFile:3)
+11-29 13:23:13.380  2018  6066 E com.google.common.v.a.d: 	at com.google.common.v.a.bq.run(SourceFile:7)
+11-29 13:23:13.380  2018  6066 E com.google.common.v.a.d: 	at com.google.common.v.a.aw.execute(SourceFile:3)
+11-29 13:23:13.380  2018  6066 E com.google.common.v.a.d: 	at com.google.common.v.a.d.b(SourceFile:73)
+11-29 13:23:13.380  2018  6066 E com.google.common.v.a.d: 	at com.google.common.v.a.d.a(SourceFile:25)
+11-29 13:23:13.380  2018  6066 E com.google.common.v.a.d: 	at com.google.common.v.a.bu.a(SourceFile:2)
+11-29 13:23:13.380  2018  6066 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.i.az.a(SourceFile:29)
+11-29 13:23:13.380  2018  6066 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.dy.a(SourceFile:128)
+11-29 13:23:13.380  2018  6066 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.dy.a(SourceFile:120)
+11-29 13:23:13.380  2018  6066 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.dy.b(SourceFile:91)
+11-29 13:23:13.380  2018  6066 E com.google.common.v.a.d: 	at com.google.android.apps.gsa.staticplugins.cb.c.a(SourceFile:1)
+11-29 13:23:13.380  2018  6066 E com.google.common.v.a.d: 	at com.google.android.apps.gsa.tasks.b.c.a(SourceFile:20)
+11-29 13:23:13.380  2018  6066 E com.google.common.v.a.d: 	at com.google.android.apps.gsa.tasks.b.a.a(Unknown Source:4)
+11-29 13:23:13.380  2018  6066 E com.google.common.v.a.d: 	at com.google.android.libraries.gsa.l.a.n.a(Unknown Source:2)
+11-29 13:23:13.380  2018  6066 E com.google.common.v.a.d: 	at com.google.common.v.a.dm.b(SourceFile:7)
+11-29 13:23:13.380  2018  6066 E com.google.common.v.a.d: 	at com.google.common.v.a.cg.run(SourceFile:11)
+11-29 13:23:13.380  2018  6066 E com.google.common.v.a.d: 	at com.google.common.v.a.do.run(SourceFile:8)
+11-29 13:23:13.380  2018  6066 E com.google.common.v.a.d: 	at com.google.apps.tiktok.concurrent.aq.run(SourceFile:1)
+11-29 13:23:13.380  2018  6066 E com.google.common.v.a.d: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+11-29 13:23:13.380  2018  6066 E com.google.common.v.a.d: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+11-29 13:23:13.380  2018  6066 E com.google.common.v.a.d: 	at com.google.apps.tiktok.concurrent.f.run(Unknown Source:3)
+11-29 13:23:13.380  2018  6066 E com.google.common.v.a.d: 	at java.lang.Thread.run(Thread.java:923)
+11-29 13:23:13.380  2018  2484 E com.google.common.v.a.d: RuntimeException while executing runnable bq{com.google.android.libraries.mdi.download.i.ax@9b2273} with executor MoreExecutors.directExecutor()
+11-29 13:23:13.380  2018  2484 E com.google.common.v.a.d: java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.s.b' on a null object reference
+11-29 13:23:13.380  2018  2484 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.i.ax.a(SourceFile:3)
+11-29 13:23:13.380  2018  2484 E com.google.common.v.a.d: 	at com.google.common.v.a.bq.run(SourceFile:7)
+11-29 13:23:13.380  2018  2484 E com.google.common.v.a.d: 	at com.google.common.v.a.aw.execute(SourceFile:3)
+11-29 13:23:13.380  2018  2484 E com.google.common.v.a.d: 	at com.google.common.v.a.d.b(SourceFile:73)
+11-29 13:23:13.380  2018  2484 E com.google.common.v.a.d: 	at com.google.common.v.a.d.a(SourceFile:25)
+11-29 13:23:13.380  2018  2484 E com.google.common.v.a.d: 	at com.google.common.v.a.bu.a(SourceFile:2)
+11-29 13:23:13.380  2018  2484 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.i.az.a(SourceFile:29)
+11-29 13:23:13.380  2018  2484 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.dy.a(SourceFile:128)
+11-29 13:23:13.380  2018  2484 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.dy.a(SourceFile:120)
+11-29 13:23:13.380  2018  2484 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.dy.b(SourceFile:92)
+11-29 13:23:13.380  2018  2484 E com.google.common.v.a.d: 	at com.google.android.apps.gsa.staticplugins.cb.c.a(SourceFile:1)
+11-29 13:23:13.380  2018  2484 E com.google.common.v.a.d: 	at com.google.android.apps.gsa.tasks.b.c.a(SourceFile:20)
+11-29 13:23:13.380  2018  2484 E com.google.common.v.a.d: 	at com.google.android.apps.gsa.tasks.b.a.a(Unknown Source:4)
+11-29 13:23:13.380  2018  2484 E com.google.common.v.a.d: 	at com.google.android.libraries.gsa.l.a.n.a(Unknown Source:2)
+11-29 13:23:13.380  2018  2484 E com.google.common.v.a.d: 	at com.google.common.v.a.dm.b(SourceFile:7)
+11-29 13:23:13.380  2018  2484 E com.google.common.v.a.d: 	at com.google.common.v.a.cg.run(SourceFile:11)
+11-29 13:23:13.380  2018  2484 E com.google.common.v.a.d: 	at com.google.common.v.a.do.run(SourceFile:8)
+11-29 13:23:13.380  2018  2484 E com.google.common.v.a.d: 	at com.google.apps.tiktok.concurrent.aq.run(SourceFile:1)
+11-29 13:23:13.380  2018  2484 E com.google.common.v.a.d: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+11-29 13:23:13.380  2018  2484 E com.google.common.v.a.d: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+11-29 13:23:13.380  2018  2484 E com.google.common.v.a.d: 	at com.google.apps.tiktok.concurrent.f.run(Unknown Source:3)
+11-29 13:23:13.380  2018  2484 E com.google.common.v.a.d: 	at java.lang.Thread.run(Thread.java:923)
+11-29 13:23:13.387  2018  6075 E MDD     : MDDManager Failed to init shared file metadata.
+11-29 13:23:13.446   498  2225 E system_server: Invalid class loader spec: =UnsupportedClassLoaderContext=
+11-29 13:23:13.446   498  2225 E PackageDexUsage: Unsupported context?
+11-29 13:23:13.487  2018  6066 E SuggestionOnlyFetcher: unrecognized content type: text/html; charset=UTF-8
+11-29 13:23:13.523  2018  2484 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1795958593406
+11-29 13:23:13.524  2018  2484 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1795958593406
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: RuntimeException while executing runnable bq{com.google.android.libraries.mdi.download.i.ax@ee2b22} with executor MoreExecutors.directExecutor()
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.s.b' on a null object reference
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.i.ax.a(SourceFile:3)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.bq.run(SourceFile:7)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.aw.execute(SourceFile:3)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.d.b(SourceFile:73)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.d.a(SourceFile:25)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.bu.a(SourceFile:2)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.i.az.a(SourceFile:29)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.dy.a(SourceFile:128)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.cu.a(Unknown Source:1)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.f.a(SourceFile:3)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.h.run(SourceFile:21)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.co.run(SourceFile:1)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.dc.run(SourceFile:5)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.apps.tiktok.concurrent.aq.run(SourceFile:1)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.apps.tiktok.concurrent.f.run(Unknown Source:3)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at java.lang.Thread.run(Thread.java:923)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: RuntimeException while executing runnable bq{com.google.android.libraries.mdi.download.i.ax@b023b70} with executor MoreExecutors.directExecutor()
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.s.b' on a null object reference
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.i.ax.a(SourceFile:3)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.bq.run(SourceFile:7)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.aw.execute(SourceFile:3)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.d.b(SourceFile:73)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.d.a(SourceFile:25)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.bu.a(SourceFile:2)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.i.az.a(SourceFile:29)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.dy.a(SourceFile:128)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.cu.a(Unknown Source:1)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.f.a(SourceFile:3)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.h.run(SourceFile:21)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.co.run(SourceFile:1)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.dc.run(SourceFile:5)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.apps.tiktok.concurrent.aq.run(SourceFile:1)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.apps.tiktok.concurrent.f.run(Unknown Source:3)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at java.lang.Thread.run(Thread.java:923)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: RuntimeException while executing runnable bq{com.google.android.libraries.mdi.download.i.ax@c67d76e} with executor MoreExecutors.directExecutor()
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.s.b' on a null object reference
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.i.ax.a(SourceFile:3)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.bq.run(SourceFile:7)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.aw.execute(SourceFile:3)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.d.b(SourceFile:73)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.d.a(SourceFile:25)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.bu.a(SourceFile:2)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.i.az.a(SourceFile:29)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.dy.a(SourceFile:128)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.cu.a(Unknown Source:1)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.f.a(SourceFile:3)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.h.run(SourceFile:21)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.co.run(SourceFile:1)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.dc.run(SourceFile:5)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.apps.tiktok.concurrent.aq.run(SourceFile:1)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.apps.tiktok.concurrent.f.run(Unknown Source:3)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at java.lang.Thread.run(Thread.java:923)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: RuntimeException while executing runnable bq{com.google.android.libraries.mdi.download.i.ax@1a79e9c} with executor MoreExecutors.directExecutor()
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.s.b' on a null object reference
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.i.ax.a(SourceFile:3)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.bq.run(SourceFile:7)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.aw.execute(SourceFile:3)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.d.b(SourceFile:73)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.d.a(SourceFile:25)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.bu.a(SourceFile:2)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.i.az.a(SourceFile:29)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.dy.a(SourceFile:128)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.cu.a(Unknown Source:1)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.f.a(SourceFile:3)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.h.run(SourceFile:21)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.co.run(SourceFile:1)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.dc.run(SourceFile:5)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.apps.tiktok.concurrent.aq.run(SourceFile:1)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at com.google.apps.tiktok.concurrent.f.run(Unknown Source:3)
+11-29 13:23:13.595  2018  6075 E com.google.common.v.a.d: 	at java.lang.Thread.run(Thread.java:923)
+11-29 13:23:13.596  2018  6075 E com.google.common.v.a.d: RuntimeException while executing runnable bq{com.google.android.libraries.mdi.download.i.ax@dbdfc7a} with executor MoreExecutors.directExecutor()
+11-29 13:23:13.596  2018  6075 E com.google.common.v.a.d: java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.s.b' on a null object reference
+11-29 13:23:13.596  2018  6075 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.i.ax.a(SourceFile:3)
+11-29 13:23:13.596  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.bq.run(SourceFile:7)
+11-29 13:23:13.596  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.aw.execute(SourceFile:3)
+11-29 13:23:13.596  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.d.b(SourceFile:73)
+11-29 13:23:13.596  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.d.a(SourceFile:25)
+11-29 13:23:13.596  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.bu.a(SourceFile:2)
+11-29 13:23:13.596  2018  6075 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.i.az.a(SourceFile:29)
+11-29 13:23:13.596  2018  6075 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.dy.a(SourceFile:128)
+11-29 13:23:13.596  2018  6075 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.cu.a(Unknown Source:1)
+11-29 13:23:13.596  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.f.a(SourceFile:3)
+11-29 13:23:13.596  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.h.run(SourceFile:21)
+11-29 13:23:13.596  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.co.run(SourceFile:1)
+11-29 13:23:13.596  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.dc.run(SourceFile:5)
+11-29 13:23:13.596  2018  6075 E com.google.common.v.a.d: 	at com.google.apps.tiktok.concurrent.aq.run(SourceFile:1)
+11-29 13:23:13.596  2018  6075 E com.google.common.v.a.d: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+11-29 13:23:13.596  2018  6075 E com.google.common.v.a.d: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+11-29 13:23:13.596  2018  6075 E com.google.common.v.a.d: 	at com.google.apps.tiktok.concurrent.f.run(Unknown Source:3)
+11-29 13:23:13.596  2018  6075 E com.google.common.v.a.d: 	at java.lang.Thread.run(Thread.java:923)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: RuntimeException while executing runnable bq{com.google.android.libraries.mdi.download.i.ax@9de0888} with executor MoreExecutors.directExecutor()
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.s.b' on a null object reference
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.i.ax.a(SourceFile:3)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.bq.run(SourceFile:7)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.aw.execute(SourceFile:3)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.d.b(SourceFile:73)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.d.a(SourceFile:25)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.bu.a(SourceFile:2)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.i.az.a(SourceFile:29)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.dy.a(SourceFile:128)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.cu.a(Unknown Source:1)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.f.a(SourceFile:3)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.h.run(SourceFile:21)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.co.run(SourceFile:1)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.dc.run(SourceFile:5)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.apps.tiktok.concurrent.aq.run(SourceFile:1)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.apps.tiktok.concurrent.f.run(Unknown Source:3)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at java.lang.Thread.run(Thread.java:923)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: RuntimeException while executing runnable bq{com.google.android.libraries.mdi.download.i.ax@71f6646} with executor MoreExecutors.directExecutor()
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.s.b' on a null object reference
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.i.ax.a(SourceFile:3)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.bq.run(SourceFile:7)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.aw.execute(SourceFile:3)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.d.b(SourceFile:73)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.d.a(SourceFile:25)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.bu.a(SourceFile:2)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.i.az.a(SourceFile:29)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.dy.a(SourceFile:128)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.cu.a(Unknown Source:1)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.f.a(SourceFile:3)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.h.run(SourceFile:21)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.co.run(SourceFile:1)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.dc.run(SourceFile:5)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.apps.tiktok.concurrent.aq.run(SourceFile:1)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.apps.tiktok.concurrent.f.run(Unknown Source:3)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at java.lang.Thread.run(Thread.java:923)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: RuntimeException while executing runnable bq{com.google.android.libraries.mdi.download.i.ax@78f2534} with executor MoreExecutors.directExecutor()
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.s.b' on a null object reference
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.i.ax.a(SourceFile:3)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.bq.run(SourceFile:7)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.aw.execute(SourceFile:3)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.d.b(SourceFile:73)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.d.a(SourceFile:25)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.bu.a(SourceFile:2)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.i.az.a(SourceFile:29)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.dy.a(SourceFile:128)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.android.libraries.mdi.download.cu.a(Unknown Source:1)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.f.a(SourceFile:3)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.h.run(SourceFile:21)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.co.run(SourceFile:1)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.common.v.a.dc.run(SourceFile:5)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.apps.tiktok.concurrent.aq.run(SourceFile:1)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at com.google.apps.tiktok.concurrent.f.run(Unknown Source:3)
+11-29 13:23:13.597  2018  6075 E com.google.common.v.a.d: 	at java.lang.Thread.run(Thread.java:923)
+11-29 13:23:14.426   973  2632 E NewCardInfo: retrieving bitmap uri=https://www.gstatic.com/weather/conditions/v4/png/cloudy_light_192dp.png gsaRes=
+11-29 13:23:14.480   733   733 E NewCardInfo: retrieving bitmap uri=https://www.gstatic.com/weather/conditions/v4/png/cloudy_light_192dp.png gsaRes=
+11-29 13:23:15.343  6201  6201 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:23:15.343  6201  6201 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:23:15.344  6201  6201 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:23:15.344  6201  6201 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:23:16.086  2018  2367 E ModelDnldProcssHelpr: pending download info for pending_hotword_model_download_info is null
+11-29 13:23:16.086  2018  2367 E ModelDnldProcssHelpr: pending download info for pending_xgoogle_hotword_model_download_info is null
+11-29 13:23:16.903  6218  6218 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:23:16.903  6218  6218 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:23:16.903  6218  6218 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:23:16.903  6218  6218 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:23:18.412  6236  6236 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:23:18.412  6236  6236 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:23:18.412  6236  6236 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:23:18.412  6236  6236 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:23:19.930  6254  6254 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:23:19.930  6254  6254 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:23:19.930  6254  6254 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:23:19.931  6254  6254 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:23:22.682  6272  6272 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:23:22.682  6272  6272 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:23:22.682  6272  6272 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:23:22.682  6272  6272 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:23:24.196  6294  6294 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:23:24.196  6294  6294 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:23:24.196  6294  6294 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:23:24.196  6294  6294 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:23:25.702  6312  6312 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:23:25.702  6312  6312 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:23:25.702  6312  6312 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:23:25.702  6312  6312 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:23:27.222  6329  6329 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:23:27.222  6329  6329 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:23:27.222  6329  6329 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:23:27.222  6329  6329 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:23:28.736  6347  6347 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:23:28.736  6347  6347 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:23:28.736  6347  6347 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:23:28.736  6347  6347 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:23:31.478  6364  6364 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:23:31.478  6364  6364 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:23:31.478  6364  6364 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:23:31.478  6364  6364 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:23:32.982  6384  6384 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:23:32.982  6384  6384 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:23:32.982  6384  6384 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:23:32.982  6384  6384 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:23:34.487  6402  6402 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:23:34.487  6402  6402 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:23:34.487  6402  6402 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:23:34.487  6402  6402 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:23:36.986  6415  6415 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:23:36.986  6415  6415 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:23:36.986  6415  6415 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:23:36.986  6415  6415 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:23:38.499  6433  6433 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:23:38.499  6433  6433 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:23:38.499  6433  6433 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:23:38.499  6433  6433 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:23:38.709  1458  2786 E native  : android-decoder-jni.cc:521 Failed to load dynamic LM from /data/user/0/com.google.android.inputmethod.latin/files/personal/blacklist.en_us.list
+11-29 13:23:38.711  1458  2786 E native  : dynamic-lm.cc:754 Cannot load dynamic lm from /data/user/0/com.google.android.inputmethod.latin/files/personal/userhistory/UserHistory.en_US.dict, openBuffer failed.
+11-29 13:23:41.133  6460  6460 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:23:41.133  6460  6460 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:23:41.133  6460  6460 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:23:41.133  6460  6460 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:23:42.688  6479  6479 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:23:42.688  6479  6479 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:23:42.688  6479  6479 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:23:42.688  6479  6479 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:23:42.775  1458  1458 E InputContextLock: InputContextLock.maybeTrackAcquireLockTime():29 Acquire InputContextLock takes 5 ms, mainThreadForSure=true.
+11-29 13:23:45.193  6500  6500 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:23:45.193  6500  6500 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:23:45.193  6500  6500 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:23:45.193  6500  6500 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:23:46.696  6518  6518 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:23:46.696  6518  6518 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:23:46.696  6518  6518 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:23:46.696  6518  6518 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:23:48.221  6536  6536 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:23:48.221  6536  6536 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:23:48.221  6536  6536 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:23:48.221  6536  6536 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:23:49.720  6551  6551 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:23:49.720  6551  6551 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:23:49.720  6551  6551 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:23:49.720  6551  6551 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:23:51.249  6569  6569 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:23:51.249  6569  6569 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:23:51.249  6569  6569 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:23:51.249  6569  6569 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:23:55.996  6590  6590 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:23:55.996  6590  6590 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:23:55.996  6590  6590 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:23:55.996  6590  6590 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:23:57.501  6608  6608 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:23:57.501  6608  6608 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:23:57.501  6608  6608 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:23:57.501  6608  6608 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:23:59.005  6626  6626 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:23:59.005  6626  6626 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:23:59.006  6626  6626 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:23:59.006  6626  6626 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:23:59.052   498   529 E RemoteAugmentedAutofillService: Bad service name for flags 1048704: com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiAugmentedAutofillService
+11-29 13:24:01.510  6639  6639 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:24:01.510  6639  6639 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:24:01.510  6639  6639 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:24:01.510  6639  6639 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:24:03.016  6660  6660 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:24:03.016  6660  6660 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:24:03.016  6660  6660 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:24:03.016  6660  6660 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:24:04.501  6677  6677 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:24:04.501  6677  6677 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:24:04.501  6677  6677 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:24:04.501  6677  6677 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:24:06.018  6695  6695 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:24:06.018  6695  6695 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:24:06.018  6695  6695 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:24:06.018  6695  6695 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:24:10.732  6714  6714 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:24:10.732  6714  6714 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:24:10.732  6714  6714 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:24:10.732  6714  6714 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:24:12.256  6731  6731 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:24:12.256  6731  6731 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:24:12.256  6731  6731 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:24:12.256  6731  6731 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:24:13.769  6750  6750 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:24:13.769  6750  6750 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:24:13.769  6750  6750 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:24:13.769  6750  6750 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:24:13.816   498   529 E RemoteAugmentedAutofillService: Bad service name for flags 1048704: com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiAugmentedAutofillService
+11-29 13:24:16.267  6763  6763 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:24:16.267  6763  6763 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:24:16.267  6763  6763 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:24:16.267  6763  6763 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:24:17.788  6782  6782 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:24:17.788  6782  6782 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:24:17.788  6782  6782 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:24:17.788  6782  6782 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:24:22.284  6799  6799 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:24:22.284  6799  6799 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:24:22.284  6799  6799 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:24:22.284  6799  6799 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:24:23.790  6818  6818 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:24:23.790  6818  6818 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:24:23.790  6818  6818 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:24:23.790  6818  6818 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:24:26.597  6835  6835 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:24:26.597  6835  6835 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:24:26.597  6835  6835 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:24:26.597  6835  6835 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:24:28.131  6852  6852 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:24:28.131  6852  6852 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:24:28.131  6852  6852 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:24:28.131  6852  6852 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:24:29.639  6869  6869 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:24:29.639  6869  6869 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:24:29.639  6869  6869 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:24:29.639  6869  6869 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:24:29.678   498   529 E RemoteAugmentedAutofillService: Bad service name for flags 1048704: com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiAugmentedAutofillService
+11-29 13:24:32.126  6882  6882 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:24:32.126  6882  6882 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:24:32.126  6882  6882 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:24:32.127  6882  6882 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:24:33.652  6902  6902 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:24:33.652  6902  6902 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:24:33.652  6902  6902 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:24:33.652  6902  6902 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:24:38.348  6923  6923 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:24:38.348  6923  6923 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:24:38.348  6923  6923 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:24:38.348  6923  6923 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:24:39.866  6940  6940 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:24:39.866  6940  6940 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:24:39.866  6940  6940 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:24:39.866  6940  6940 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:24:41.387  6957  6957 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:24:41.387  6957  6957 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:24:41.387  6957  6957 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:24:41.387  6957  6957 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:24:41.428   498   529 E RemoteAugmentedAutofillService: Bad service name for flags 1048704: com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiAugmentedAutofillService
+11-29 13:24:42.829  3059  3081 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+11-29 13:24:42.829  3059  3081 E libc    : Access denied finding property "service.adb.tls.port"
+11-29 13:24:47.144  6980  6980 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:24:47.144  6980  6980 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:24:47.144  6980  6980 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:24:47.144  6980  6980 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:24:48.664  6998  6998 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:24:48.664  6998  6998 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:24:48.664  6998  6998 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:24:48.664  6998  6998 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+11-29 13:24:50.175  7016  7016 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+11-29 13:24:50.175  7016  7016 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+11-29 13:24:50.175  7016  7016 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+11-29 13:24:50.175  7016  7016 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
