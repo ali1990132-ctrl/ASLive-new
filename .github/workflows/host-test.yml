@@ -1,0 +1,10 @@
+name: host-test
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for h in http://karaali.online:2052 http://amlive.cc:80 http://ktvs.xyz:8080 http://8ksh1856.site:8080 http://renvioweb.online:8080 http://ksr36104.online:80; do
+            echo "== $h $(curl -s -m 15 -o /dev/null -w '%{http_code} %{time_total}' "$h/player_api.php?username=x&password=y")"
+          done
