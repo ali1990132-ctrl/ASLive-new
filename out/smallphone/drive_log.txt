@@ -1,7 +1,0 @@
-shot 01_login
-shot 02_login_scrolled
-NOT FOUND: إظهار الهوست
-NOT FOUND: التفعيل من الموبايل
-NOT FOUND: تفعيل
-NOT FOUND: تحويل آسيا
-NOT FOUND: ✅

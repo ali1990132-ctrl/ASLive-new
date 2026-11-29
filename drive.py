@@ -20,17 +20,17 @@ def dump():
         print("dump fail", e); return None
 def nodes(root):
     return [] if root is None else list(root.iter("node"))
-def find(text, root=None):
+def find(text, root=None, exact=False):
     root = dump() if root is None else root
     for n in nodes(root):
         t = (n.get("text") or "") + " " + (n.get("content-desc") or "") + " " + (n.get("hint") or "")
-        if text in t:
+        if (exact and ((n.get("text") or "").strip() == text)) or (not exact and text in t):
             b = re.findall(r"\d+", n.get("bounds"))
             x1, y1, x2, y2 = map(int, b)
             return (x1 + x2) // 2, (y1 + y2) // 2, (x1, y1, x2, y2)
     return None
-def tap(text, wait=2.0):
-    p = find(text)
+def tap(text, wait=2.0, exact=False):
+    p = find(text, exact=exact)
     if not p:
         print("NOT FOUND:", text, flush=True); return False
     sh("shell", "input", "tap", str(p[0]), str(p[1])); time.sleep(wait); return True
@@ -62,16 +62,16 @@ def main():
     shot("01_login"); report("01_login")
     scroll_down(); shot("02_login_scrolled"); report("02_login_scrolled")
     if tap("إظهار الهوست"): shot("03_host_field"); report("03_host_field")
-    if tap("التفعيل من الموبايل", 3): shot("04_mobile_activation"); report("04_mobile_activation"); back()
+    if tap("التفعيل من الموبايل", 3): shot("04_mobile_activation"); report("04_mobile_activation"); back(); time.sleep(1)
     # prices: choose plan + method, then activate
     tap("شهر واحد", 1); tap("زين كاش", 1)
-    if tap("تفعيل", 3):
+    if tap("✅  تفعيل", 3, True) or tap("تفعيل", 3, True):
         shot("05_payment"); report("05_payment")
         scroll_down(); shot("06_payment_scrolled"); report("06_payment_scrolled")
         scroll_down(); shot("07_payment_bottom"); report("07_payment_bottom")
         back()
     tap("تحويل آسيا", 1)
-    if tap("✅", 3):
+    if tap("✅  تفعيل", 3, True):
         shot("08_payment_asia"); report("08_payment_asia"); back()
     sh("shell", "logcat", "-d", "-b", "crash")
     with open(os.path.join(OUT, "crash.txt"), "w") as f: f.write(sh("logcat", "-d", "-b", "crash"))
