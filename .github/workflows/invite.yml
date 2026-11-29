@@ -1,7 +1,10 @@
 name: invite-coins
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "*/5 * * * *"
+  push:
+    branches: [main]
+    paths-ignore: [coins.json, credits.json]
   workflow_dispatch:
 permissions:
   contents: write
