@@ -51,6 +51,21 @@ for line in raw.splitlines():
     user = str(m.get("user", "")).strip()
     if not re.fullmatch(r"AS[0-9A-Z]{6,8}", code) or not re.fullmatch(r"[0-9A-Za-z_.@-]{3,40}", user):
         continue
+    if m.get("t") == "redeem":
+        # owner sent his coins to WhatsApp: back to zero, keep a record
+        if own_code(user) != code:
+            continue
+        n = int(coins.get(code, 0) or 0)
+        if n <= 0:
+            continue
+        coins[code] = 0
+        credits.setdefault("redeemed", []).append({"code": code, "user": user, "coins": n,
+            "time": time.strftime("%Y-%m-%d %H:%M", time.gmtime(ev.get("time", time.time())))})
+        for u, o in list(credits["users"].items()):
+            if o.get("code") == code and not o.get("redeemed"):
+                o["redeemed"] = True
+        print("redeem", code, n)
+        continue
     if user in credits["users"] or own_code(user) == code:
         continue
     if str(m.get("trial", "0")) == "1":
