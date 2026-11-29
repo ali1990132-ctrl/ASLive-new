@@ -1,9 +1,10 @@
 {
   "enabled": true,
   "version": 1,
-  "every_hours": 24,
+  "every_hours": 0,
   "title": "📢 انضم لكروب A&S Live",
   "text": "كل العروض 🎁 والمسابقات 🏆 والأسعار 💳 والتحديثات تنزل أول بأول على كروب الواتساب.\n\nانضم هسه حتى لا يفوتك شي!",
   "button": "✅  انضمام للكروب",
-  "link": "https://chat.whatsapp.com/E6Os9QbQTrUJR9MGCCsr6K"
+  "link": "https://chat.whatsapp.com/E6Os9QbQTrUJR9MGCCsr6K",
+  "hide_after_join": false
 }
