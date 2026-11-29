@@ -28,6 +28,7 @@ def own_code(user):
 
 
 coins = load("coins.json", {})
+uses = load("discount_uses.json", {})
 credits = load("credits.json", {"since": "", "users": {}})
 since = credits.get("since") or "13h"
 url = "https://ntfy.sh/%s/json?poll=1&since=%s" % (TOPIC, since)
@@ -46,6 +47,16 @@ for line in raw.splitlines():
     try:
         m = json.loads(ev.get("message", "{}"))
     except Exception:
+        continue
+    if m.get("t") == "dcode":
+        # discount code used on an order: remember the device (codes may be limited to N devices)
+        dc = str(m.get("code", "")).strip()
+        dev = str(m.get("dev", "")).strip()
+        if re.fullmatch(r"[0-9A-Za-z_-]{2,40}", dc) and re.fullmatch(r"[0-9a-z]{1,16}", dev):
+            lst = uses.setdefault(dc, [])
+            if dev not in lst:
+                lst.append(dev)
+                print("discount", dc, len(lst))
         continue
     code = str(m.get("code", "")).strip().upper()
     user = str(m.get("user", "")).strip()
@@ -86,4 +97,7 @@ if changed:
         f.write("\n")
     with open("credits.json", "w", encoding="utf-8") as f:
         json.dump(credits, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    with open("discount_uses.json", "w", encoding="utf-8") as f:
+        json.dump(uses, f, ensure_ascii=False, indent=2)
         f.write("\n")
