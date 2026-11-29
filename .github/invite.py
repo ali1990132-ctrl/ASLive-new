@@ -29,6 +29,32 @@ def own_code(user):
 
 coins = load("coins.json", {})
 uses = load("discount_uses.json", {})
+owners = load("owners.json", {})
+
+# letters people mix up when copying a code by hand
+LOOK = {"S": "5", "5": "S", "O": "0", "0": "O", "I": "1", "1": "I", "L": "1", "B": "8", "8": "B", "Z": "2", "2": "Z", "G": "6", "6": "G"}
+
+
+def resolve(code):
+    """the real (registered) code for a typed code, fixing S/5, O/0, I/1... mix-ups."""
+    if code in owners:
+        return code
+    body = code[2:]
+    found = []
+    def walk(i, cur):
+        if len(found) > 1:
+            return
+        if i == len(body):
+            cand = "AS" + cur
+            if cand in owners:
+                found.append(cand)
+            return
+        ch = body[i]
+        walk(i + 1, cur + ch)
+        if ch in LOOK:
+            walk(i + 1, cur + LOOK[ch])
+    walk(0, "")
+    return found[0] if len(found) == 1 else code
 credits = load("credits.json", {"since": "", "users": {}})
 since = credits.get("since") or "13h"
 url = "https://ntfy.sh/%s/json?poll=1&since=%s" % (TOPIC, since)
@@ -62,6 +88,17 @@ for line in raw.splitlines():
     user = str(m.get("user", "")).strip()
     if not re.fullmatch(r"AS[0-9A-Z]{6,8}", code) or not re.fullmatch(r"[0-9A-Za-z_.@-]{3,40}", user):
         continue
+    if m.get("t") == "reg":
+        # an account's own invite code (sent by the app), used to fix mistyped codes
+        if own_code(user) == code and owners.get(code) != user:
+            owners[code] = user
+            print("reg", code)
+        continue
+    if m.get("t") == "credit":
+        fixed = resolve(code)
+        if fixed != code:
+            print("fixed", code, "->", fixed)
+            code = fixed
     if m.get("t") == "redeem":
         # owner sent his coins to WhatsApp: back to zero, keep a record
         if own_code(user) != code:
@@ -97,6 +134,9 @@ if changed:
         f.write("\n")
     with open("credits.json", "w", encoding="utf-8") as f:
         json.dump(credits, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    with open("owners.json", "w", encoding="utf-8") as f:
+        json.dump(owners, f, ensure_ascii=False, indent=2)
         f.write("\n")
     with open("discount_uses.json", "w", encoding="utf-8") as f:
         json.dump(uses, f, ensure_ascii=False, indent=2)
