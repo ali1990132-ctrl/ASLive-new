@@ -91,6 +91,8 @@ def main():
         scroll_down(); shot("09_pay_card_scrolled"); report("09_pay_card_scrolled"); back()
     if tap("الرافدين", 4) or tap("سوبر", 4):
         shot("10_pay_master"); report("10_pay_master"); back()
+    time.sleep(3); shot("99_final"); report("99_final")
+    if find("غير رسمية"): print("GUARD-FALSE-POSITIVE", flush=True)
     sh("shell", "logcat", "-d", "-b", "crash")
     with open(os.path.join(OUT, "crash.txt"), "w") as f: f.write(sh("logcat", "-d", "-b", "crash"))
     with open(os.path.join(OUT, "logcat_app.txt"), "w") as f: f.write(sh("logcat", "-d", "*:E")[-60000:])
