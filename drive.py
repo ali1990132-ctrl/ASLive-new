@@ -1,6 +1,8 @@
-import subprocess, time, re, sys, os, xml.etree.ElementTree as ET
+import subprocess, time, re, sys, os, traceback, xml.etree.ElementTree as ET
 OUT = sys.argv[1]
 os.makedirs(OUT, exist_ok=True)
+sys.stdout = open(os.path.join(OUT, "drive_log.txt"), "w", buffering=1)
+sys.stderr = sys.stdout
 PKG = "com.alijamal.aslive2"
 def sh(*a, check=False):
     r = subprocess.run(["adb"] + list(a), capture_output=True)
@@ -19,7 +21,7 @@ def dump():
 def nodes(root):
     return [] if root is None else list(root.iter("node"))
 def find(text, root=None):
-    root = root or dump()
+    root = dump() if root is None else root
     for n in nodes(root):
         t = (n.get("text") or "") + " " + (n.get("content-desc") or "") + " " + (n.get("hint") or "")
         if text in t:
@@ -49,27 +51,32 @@ def scroll_down():
     W, H = size(); sh("shell", "input", "swipe", str(W // 2), str(int(H * .8)), str(W // 2), str(int(H * .25)), "400"); time.sleep(1.5)
 def back(): sh("shell", "input", "keyevent", "4"); time.sleep(2)
 
-sh("shell", "pm", "grant", PKG, "android.permission.POST_NOTIFICATIONS")
-sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
-if "tv" in OUT: sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LEANBACK_LAUNCHER", "1")
-time.sleep(25)
-for _ in range(3):  # permission / system dialogs
-    for t in ["Allow", "السماح", "ALLOW", "While using"]:
-        if find(t): tap(t)
-shot("01_login"); report("01_login")
-scroll_down(); shot("02_login_scrolled"); report("02_login_scrolled")
-if tap("إظهار الهوست"): shot("03_host_field"); report("03_host_field")
-if tap("التفعيل من الموبايل", 3): shot("04_mobile_activation"); report("04_mobile_activation"); back()
-# prices: choose plan + method, then activate
-tap("شهر واحد", 1); tap("زين كاش", 1)
-if tap("تفعيل", 3):
-    shot("05_payment"); report("05_payment")
-    scroll_down(); shot("06_payment_scrolled"); report("06_payment_scrolled")
-    scroll_down(); shot("07_payment_bottom"); report("07_payment_bottom")
-    back()
-tap("تحويل آسيا", 1)
-if tap("✅", 3):
-    shot("08_payment_asia"); report("08_payment_asia"); back()
-sh("shell", "logcat", "-d", "-b", "crash")
-with open(os.path.join(OUT, "crash.txt"), "w") as f: f.write(sh("logcat", "-d", "-b", "crash"))
-with open(os.path.join(OUT, "logcat_app.txt"), "w") as f: f.write(sh("logcat", "-d", "*:E")[-60000:])
+def main():
+    sh("shell", "pm", "grant", PKG, "android.permission.POST_NOTIFICATIONS")
+    sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
+    if "tv" in OUT: sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LEANBACK_LAUNCHER", "1")
+    time.sleep(25)
+    for _ in range(3):  # permission / system dialogs
+        for t in ["Allow", "السماح", "ALLOW", "While using"]:
+            if find(t): tap(t)
+    shot("01_login"); report("01_login")
+    scroll_down(); shot("02_login_scrolled"); report("02_login_scrolled")
+    if tap("إظهار الهوست"): shot("03_host_field"); report("03_host_field")
+    if tap("التفعيل من الموبايل", 3): shot("04_mobile_activation"); report("04_mobile_activation"); back()
+    # prices: choose plan + method, then activate
+    tap("شهر واحد", 1); tap("زين كاش", 1)
+    if tap("تفعيل", 3):
+        shot("05_payment"); report("05_payment")
+        scroll_down(); shot("06_payment_scrolled"); report("06_payment_scrolled")
+        scroll_down(); shot("07_payment_bottom"); report("07_payment_bottom")
+        back()
+    tap("تحويل آسيا", 1)
+    if tap("✅", 3):
+        shot("08_payment_asia"); report("08_payment_asia"); back()
+    sh("shell", "logcat", "-d", "-b", "crash")
+    with open(os.path.join(OUT, "crash.txt"), "w") as f: f.write(sh("logcat", "-d", "-b", "crash"))
+    with open(os.path.join(OUT, "logcat_app.txt"), "w") as f: f.write(sh("logcat", "-d", "*:E")[-60000:])
+try:
+    main()
+except Exception:
+    traceback.print_exc()
