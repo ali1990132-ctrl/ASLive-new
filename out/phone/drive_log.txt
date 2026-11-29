@@ -1,0 +1,10 @@
+shot 01_login
+shot 02_login_scrolled
+shot 03_host_field
+NOT FOUND: التفعيل من الموبايل
+shot 05_pay_zain
+shot 06_pay_zain_scrolled
+shot 07_pay_zain_bottom
+shot 08_pay_asia
+shot 09_pay_card_scrolled
+shot 10_pay_master
