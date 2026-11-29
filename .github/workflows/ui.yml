@@ -1,0 +1,54 @@
+name: ui-test
+on:
+  push:
+    branches: [uitest]
+    paths: [app.apk, drive.py, .github/workflows/ui.yml]
+permissions:
+  contents: write
+jobs:
+  ui:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: phone
+            api: 30
+            target: google_apis
+            arch: x86_64
+            profile: pixel_6
+          - name: smallphone
+            api: 30
+            target: google_apis
+            arch: x86_64
+            profile: Nexus 4
+          - name: tv
+            api: 30
+            target: android-tv
+            arch: x86
+            profile: tv_1080p
+    steps:
+      - uses: actions/checkout@v4
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api }}
+          target: ${{ matrix.target }}
+          arch: ${{ matrix.arch }}
+          profile: ${{ matrix.profile }}
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
+          script: |
+            adb install -r -g app.apk
+            python3 drive.py out/${{ matrix.name }} || true
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name ui-bot; git config user.email ui-bot@users.noreply.github.com
+          git add -f out || true
+          git commit -m "results ${{ matrix.name }}" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs origin uitest && git push origin HEAD:uitest && break; sleep 5; done
