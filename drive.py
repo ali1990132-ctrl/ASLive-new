@@ -64,10 +64,22 @@ def main():
     shot("01_login"); report("01_login")
     scroll_down(); shot("02_login_scrolled"); report("02_login_scrolled")
     if tap("إظهار الهوست"): shot("03_host_field"); report("03_host_field")
+    if tap("رمز الدعوة"):
+        shot("03b_invite_field"); report("03b_invite_field")
+        W, H = size()
+        p = find("Email") or find("اسم المستخدم")
+        x = p[0] if p else int(W * .75)
+        sh("shell", "input", "swipe", str(x), str(int(H * .75)), str(x), str(int(H * .2)), "500"); time.sleep(1.5)
+        shot("03c_login_card_scrolled"); report("03c_login_card_scrolled")
+        sh("shell", "input", "swipe", str(x), str(int(H * .2)), str(x), str(int(H * .8)), "500"); time.sleep(1.5)
+        tap("رمز الدعوة")
+        tap("إظهار الهوست")
     if tap("التفعيل من الموبايل", 3): shot("04_mobile_activation"); report("04_mobile_activation"); back(); time.sleep(1)
     # prices: choose plan, tap a payment method -> payment screen opens
     tap("شهر واحد", 1)
     if tap("زين كاش", 4):
+        shot("05_pay_zain"); report("05_pay_zain"); back()
+    if False:
         shot("05_pay_zain"); report("05_pay_zain")
         scroll_down(); shot("06_pay_zain_scrolled"); report("06_pay_zain_scrolled")
         scroll_down(); shot("07_pay_zain_bottom"); report("07_pay_zain_bottom")
