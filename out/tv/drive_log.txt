@@ -1,8 +1,0 @@
-shot 01_login
-shot 02_login_scrolled
-shot 03_host_field
-shot 04_mobile_activation
-NOT FOUND: ✅  تفعيل
-NOT FOUND: تفعيل
-NOT FOUND: تحويل آسيا
-NOT FOUND: ✅  تفعيل

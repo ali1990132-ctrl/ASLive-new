@@ -63,16 +63,20 @@ def main():
     scroll_down(); shot("02_login_scrolled"); report("02_login_scrolled")
     if tap("إظهار الهوست"): shot("03_host_field"); report("03_host_field")
     if tap("التفعيل من الموبايل", 3): shot("04_mobile_activation"); report("04_mobile_activation"); back(); time.sleep(1)
-    # prices: choose plan + method, then activate
-    tap("شهر واحد", 1); tap("زين كاش", 1)
-    if tap("✅  تفعيل", 3, True) or tap("تفعيل", 3, True):
-        shot("05_payment"); report("05_payment")
-        scroll_down(); shot("06_payment_scrolled"); report("06_payment_scrolled")
-        scroll_down(); shot("07_payment_bottom"); report("07_payment_bottom")
+    # prices: choose plan, tap a payment method -> payment screen opens
+    tap("شهر واحد", 1)
+    if tap("زين كاش", 4):
+        shot("05_pay_zain"); report("05_pay_zain")
+        scroll_down(); shot("06_pay_zain_scrolled"); report("06_pay_zain_scrolled")
+        scroll_down(); shot("07_pay_zain_bottom"); report("07_pay_zain_bottom")
         back()
-    tap("تحويل آسيا", 1)
-    if tap("✅  تفعيل", 3, True):
-        shot("08_payment_asia"); report("08_payment_asia"); back()
+    tap("سنة كاملة", 1)
+    if tap("تحويل آسيا", 4):
+        shot("08_pay_asia"); report("08_pay_asia"); back()
+    if tap("كرت آسيا", 4):
+        scroll_down(); shot("09_pay_card_scrolled"); report("09_pay_card_scrolled"); back()
+    if tap("الرافدين", 4) or tap("سوبر", 4):
+        shot("10_pay_master"); report("10_pay_master"); back()
     sh("shell", "logcat", "-d", "-b", "crash")
     with open(os.path.join(OUT, "crash.txt"), "w") as f: f.write(sh("logcat", "-d", "-b", "crash"))
     with open(os.path.join(OUT, "logcat_app.txt"), "w") as f: f.write(sh("logcat", "-d", "*:E")[-60000:])
