@@ -18,11 +18,6 @@ jobs:
             target: google_apis
             arch: x86_64
             profile: pixel_6
-          - name: smallphone
-            api: 30
-            target: google_apis
-            arch: x86_64
-            profile: Nexus 4
           - name: tv
             api: 30
             target: android-tv

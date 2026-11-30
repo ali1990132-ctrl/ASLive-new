@@ -54,48 +54,14 @@ def scroll_down():
 def back(): sh("shell", "input", "keyevent", "4"); time.sleep(2)
 
 def main():
-    sh("shell", "pm", "grant", PKG, "android.permission.POST_NOTIFICATIONS")
     sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
-    if "tv" in OUT: sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LEANBACK_LAUNCHER", "1")
-    time.sleep(25)
-    for _ in range(3):  # permission / system dialogs
-        for t in ["Allow", "السماح", "ALLOW", "While using"]:
-            if find(t): tap(t)
-    shot("01_login"); report("01_login")
-    scroll_down(); shot("02_login_scrolled"); report("02_login_scrolled")
-    if tap("إظهار الهوست"): shot("03_host_field"); report("03_host_field")
-    if tap("رمز الدعوة"):
-        shot("03b_invite_field"); report("03b_invite_field")
-        W, H = size()
-        p = find("Email") or find("اسم المستخدم")
-        x = p[0] if p else int(W * .75)
-        sh("shell", "input", "swipe", str(x), str(int(H * .75)), str(x), str(int(H * .2)), "500"); time.sleep(1.5)
-        shot("03c_login_card_scrolled"); report("03c_login_card_scrolled")
-        sh("shell", "input", "swipe", str(x), str(int(H * .2)), str(x), str(int(H * .8)), "500"); time.sleep(1.5)
-        tap("رمز الدعوة")
-        tap("إظهار الهوست")
-    if tap("التفعيل من الموبايل", 3): shot("04_mobile_activation"); report("04_mobile_activation"); back(); time.sleep(1)
-    # prices: choose plan, tap a payment method -> payment screen opens
-    tap("شهر واحد", 1)
-    if tap("زين كاش", 4):
-        shot("05_pay_zain"); report("05_pay_zain"); back()
-    if False:
-        shot("05_pay_zain"); report("05_pay_zain")
-        scroll_down(); shot("06_pay_zain_scrolled"); report("06_pay_zain_scrolled")
-        scroll_down(); shot("07_pay_zain_bottom"); report("07_pay_zain_bottom")
-        back()
-    tap("سنة كاملة", 1)
-    if tap("تحويل آسيا", 4):
-        shot("08_pay_asia"); report("08_pay_asia"); back()
-    if tap("كرت آسيا", 4):
-        scroll_down(); shot("09_pay_card_scrolled"); report("09_pay_card_scrolled"); back()
-    if tap("الرافدين", 4) or tap("سوبر", 4):
-        shot("10_pay_master"); report("10_pay_master"); back()
-    time.sleep(3); shot("99_final"); report("99_final")
-    if find("غير رسمية"): print("GUARD-FALSE-POSITIVE", flush=True)
-    sh("shell", "logcat", "-d", "-b", "crash")
+    time.sleep(12)
+    sh("shell", "am", "start", "-a", "android.intent.action.VIEW", "-d", "aslive://open?t=matches", PKG)
+    time.sleep(20)
+    shot("m1_today"); report("m1_today")
+    if tap("أمس", 20): shot("m2_yesterday"); report("m2_yesterday"); scroll_down(); shot("m3_yesterday_scrolled")
+    if tap("باچر", 20): shot("m4_tomorrow"); report("m4_tomorrow")
     with open(os.path.join(OUT, "crash.txt"), "w") as f: f.write(sh("logcat", "-d", "-b", "crash"))
-    with open(os.path.join(OUT, "logcat_app.txt"), "w") as f: f.write(sh("logcat", "-d", "*:E")[-60000:])
 try:
     main()
 except Exception:
