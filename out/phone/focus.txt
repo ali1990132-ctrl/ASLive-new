@@ -1,0 +1,71 @@
+ACTIVITY MANAGER ACTIVITIES (dumpsys activity activities)
+Display #0 (activities from top to bottom):
+  Stack #11: type=standard mode=fullscreen
+  isSleeping=false
+  mBounds=Rect(0, 0 - 0, 0)
+    mResumedActivity: ActivityRecord{3f5756d u0 com.android.settings/.Settings$WifiDisplaySettingsActivity t11}
+    * Task{42506fa #11 visible=true type=standard mode=fullscreen translucent=false A=1000:com.android.settings U=0 StackId=11 sz=1}
+      mBounds=Rect(0, 0 - 0, 0)
+      mMinWidth=-1 mMinHeight=-1
+      userId=0 effectiveUid=1000 mCallingUid=u0a167 mUserSetupComplete=true mCallingPackage=com.alijamal.aslive2 mCallingFeatureId=null
+      affinity=1000:com.android.settings
+      intent={act=android.settings.CAST_SETTINGS flg=0x10000000 cmp=com.android.settings/.Settings$WifiDisplaySettingsActivity}
+      mActivityComponent=com.android.settings/.Settings$WifiDisplaySettingsActivity
+      autoRemoveRecents=false isPersistable=true activityType=1
+      rootWasReset=false mNeverRelinquishIdentity=true mReuseTask=false mLockTaskAuth=LOCK_TASK_AUTH_PINNABLE
+      Activities=[ActivityRecord{3f5756d u0 com.android.settings/.Settings$WifiDisplaySettingsActivity t11}]
+      askedCompatMode=false inRecents=true isAvailable=true
+      mRootProcess=ProcessRecord{89865a2 5721:com.android.settings/1000}
+      taskId=11 stackId=11
+      mHasBeenVisible=true
+      mResizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION mSupportsPictureInPicture=false isResizeable=true
+      lastActiveTime=102444 (inactive for 8s)
+      * Hist #0: ActivityRecord{3f5756d u0 com.android.settings/.Settings$WifiDisplaySettingsActivity t11}
+          packageName=com.android.settings processName=com.android.settings
+          launchedFromUid=10167 launchedFromPackage=com.alijamal.aslive2 launchedFromFeature=null userId=0
+          app=ProcessRecord{89865a2 5721:com.android.settings/1000}
+          Intent { act=android.settings.CAST_SETTINGS flg=0x10000000 cmp=com.android.settings/.Settings$WifiDisplaySettingsActivity }
+          rootOfTask=true task=Task{42506fa #11 visible=true type=standard mode=fullscreen translucent=false A=1000:com.android.settings U=0 StackId=11 sz=1}
+          taskAffinity=1000:com.android.settings
+          mActivityComponent=com.android.settings/.Settings$WifiDisplaySettingsActivity
+          baseDir=/system_ext/priv-app/Settings/Settings.apk
+          dataDir=/data/user_de/0/com.android.settings
+          stateNotNeeded=false componentSpecified=false mActivityType=standard
+          compat={420dpi} labelRes=0x7f12121e icon=0x7f0800fb theme=0x7f1302b7
+          mLastReportedConfigurations:
+            mGlobalConfig={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.75}
+            mOverrideConfig={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.2}
+          CurrentConfiguration={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2274) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.4}
+          taskDescription: label="null" icon=null iconResource=com.android.settings/2131231091 iconFilename=null primaryColor=ffffffff
+            backgroundColor=ffffffff statusBarColor=ffffffff navigationBarColor=0
+          launchFailed=false launchCount=1 lastLaunchTime=-8s795ms
+          mHaveState=false mIcicle=null
+          state=RESUMED stopped=false delayedResume=false finishing=false
+          keysPaused=false inHistory=true setToSleep=false idle=true mStartingWindowState=STARTING_WINDOW_SHOWN
+          occludesParent=true noDisplay=false immersive=false launchMode=0
+          frozenBeforeDestroy=false forceNewConfig=false
+          mActivityType=standard
+          windows=[Window{aa9b972 u0 com.android.settings/com.android.settings.Settings$WifiDisplaySettingsActivity}]
+          windowType=2 hasVisible=true
+          mOccludesParent=true mOrientation=-1
+          mVisibleRequested=true mVisible=true mClientVisible=true reportedDrawn=true reportedVisible=true
+          mNumInterestingWindows=1 mNumDrawnWindows=1 allDrawn=true lastAllDrawn=true)
+          startingData=null firstWindowDrawn=true mIsExiting=false
+          nowVisible=true lastVisibleTime=-7s395ms
+          resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+          mLastReportedMultiWindowMode=false mLastReportedPictureInPictureMode=false
+
+  Stack #10: type=standard mode=fullscreen
+  isSleeping=false
+  mBounds=Rect(0, 0 - 0, 0)
+    mLastPausedActivity: ActivityRecord{24b7921 u0 com.alijamal.aslive2/com.mbm_soft.maxshowtv.ui.home.HomeActivity t10}
+    * Task{345865d #10 visible=false type=standard mode=fullscreen translucent=true A=10167:com.alijamal.aslive2 U=0 StackId=10 sz=1}
+      mBounds=Rect(0, 0 - 0, 0)
+      mMinWidth=-1 mMinHeight=-1
+      userId=0 effectiveUid=u0a167 mCallingUid=0 mUserSetupComplete=true mCallingPackage=com.android.shell mCallingFeatureId=null
+      affinity=10167:com.alijamal.aslive2
+      intent={flg=0x10000000 cmp=com.alijamal.aslive2/com.mbm_soft.maxshowtv.ui.home.HomeActivity}
+      mActivityComponent=com.alijamal.aslive2/com.mbm_soft.maxshowtv.ui.home.HomeActivity
+      autoRemoveRecents=false isPersistable=true activityType=1
+      rootWasReset=false mNeverRelinquishIdentity=true mReuseTask=false mLockTaskAuth=LOCK_TASK_AUTH_PINNABLE
+      Activities=[ActivityRecord{24b7921 u0 com.alijamal.aslive2/com.mbm_soft.max
