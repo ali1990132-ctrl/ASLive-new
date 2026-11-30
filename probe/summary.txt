@@ -1,0 +1,135 @@
+eng.1 80 Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json;d=json.load(open('probe/eng.1.json'));print(len(d.get('events',[])), d.get('leagues',[{}])[0].get('name'))
+                  ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/json/__init__.py", line 298, in load
+    return loads(fp.read(),
+                 ~~~~~~~^^
+  File "<frozen codecs>", line 325, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte
+esp.1 80 Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json;d=json.load(open('probe/esp.1.json'));print(len(d.get('events',[])), d.get('leagues',[{}])[0].get('name'))
+                  ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/json/__init__.py", line 298, in load
+    return loads(fp.read(),
+                 ~~~~~~~^^
+  File "<frozen codecs>", line 325, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte
+ita.1 80 Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json;d=json.load(open('probe/ita.1.json'));print(len(d.get('events',[])), d.get('leagues',[{}])[0].get('name'))
+                  ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/json/__init__.py", line 298, in load
+    return loads(fp.read(),
+                 ~~~~~~~^^
+  File "<frozen codecs>", line 325, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte
+ger.1 80 Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json;d=json.load(open('probe/ger.1.json'));print(len(d.get('events',[])), d.get('leagues',[{}])[0].get('name'))
+                  ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/json/__init__.py", line 298, in load
+    return loads(fp.read(),
+                 ~~~~~~~^^
+  File "<frozen codecs>", line 325, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte
+fra.1 80 Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json;d=json.load(open('probe/fra.1.json'));print(len(d.get('events',[])), d.get('leagues',[{}])[0].get('name'))
+                  ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/json/__init__.py", line 298, in load
+    return loads(fp.read(),
+                 ~~~~~~~^^
+  File "<frozen codecs>", line 325, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte
+uefa.champions 80 Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json;d=json.load(open('probe/uefa.champions.json'));print(len(d.get('events',[])), d.get('leagues',[{}])[0].get('name'))
+                  ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/json/__init__.py", line 298, in load
+    return loads(fp.read(),
+                 ~~~~~~~^^
+  File "<frozen codecs>", line 325, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte
+uefa.europa 80 Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json;d=json.load(open('probe/uefa.europa.json'));print(len(d.get('events',[])), d.get('leagues',[{}])[0].get('name'))
+                  ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/json/__init__.py", line 298, in load
+    return loads(fp.read(),
+                 ~~~~~~~^^
+  File "<frozen codecs>", line 325, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte
+ksa.1 80 Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json;d=json.load(open('probe/ksa.1.json'));print(len(d.get('events',[])), d.get('leagues',[{}])[0].get('name'))
+                  ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/json/__init__.py", line 298, in load
+    return loads(fp.read(),
+                 ~~~~~~~^^
+  File "<frozen codecs>", line 325, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte
+irq.1 80 Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json;d=json.load(open('probe/irq.1.json'));print(len(d.get('events',[])), d.get('leagues',[{}])[0].get('name'))
+                  ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/json/__init__.py", line 298, in load
+    return loads(fp.read(),
+                 ~~~~~~~^^
+  File "<frozen codecs>", line 325, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte
+fifa.friendly 80 Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json;d=json.load(open('probe/fifa.friendly.json'));print(len(d.get('events',[])), d.get('leagues',[{}])[0].get('name'))
+                  ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/json/__init__.py", line 298, in load
+    return loads(fp.read(),
+                 ~~~~~~~^^
+  File "<frozen codecs>", line 325, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte
+fifa.worldq.afc 80 Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json;d=json.load(open('probe/fifa.worldq.afc.json'));print(len(d.get('events',[])), d.get('leagues',[{}])[0].get('name'))
+                  ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/json/__init__.py", line 298, in load
+    return loads(fp.read(),
+                 ~~~~~~~^^
+  File "<frozen codecs>", line 325, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte
+fifa.world 80 Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json;d=json.load(open('probe/fifa.world.json'));print(len(d.get('events',[])), d.get('leagues',[{}])[0].get('name'))
+                  ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/json/__init__.py", line 298, in load
+    return loads(fp.read(),
+                 ~~~~~~~^^
+  File "<frozen codecs>", line 325, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte
+afc.cupq 80 Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json;d=json.load(open('probe/afc.cupq.json'));print(len(d.get('events',[])), d.get('leagues',[{}])[0].get('name'))
+                  ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/json/__init__.py", line 298, in load
+    return loads(fp.read(),
+                 ~~~~~~~^^
+  File "<frozen codecs>", line 325, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte
+afc.asian.cup 80 Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json;d=json.load(open('probe/afc.asian.cup.json'));print(len(d.get('events',[])), d.get('leagues',[{}])[0].get('name'))
+                  ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/json/__init__.py", line 298, in load
+    return loads(fp.read(),
+                 ~~~~~~~^^
+  File "<frozen codecs>", line 325, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte
+fifa.arab 80 Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json;d=json.load(open('probe/fifa.arab.json'));print(len(d.get('events',[])), d.get('leagues',[{}])[0].get('name'))
+                  ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/json/__init__.py", line 298, in load
+    return loads(fp.read(),
+                 ~~~~~~~^^
+  File "<frozen codecs>", line 325, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte
