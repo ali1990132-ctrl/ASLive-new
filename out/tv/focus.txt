@@ -1,0 +1,69 @@
+ACTIVITY MANAGER ACTIVITIES (dumpsys activity activities)
+Display #0 (activities from top to bottom):
+  Stack #5: type=standard mode=fullscreen
+  isSleeping=false
+  mBounds=Rect(0, 0 - 0, 0)
+    mResumedActivity: ActivityRecord{13720eb u0 com.alijamal.aslive2/com.mbm_soft.maxshowtv.ui.intro.IntroActivity t5}
+    mLastPausedActivity: ActivityRecord{f8ee6ae u0 com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity t-1 f}}
+    * Task{f0a47ea #5 visible=true type=standard mode=fullscreen translucent=false A=10076:com.alijamal.aslive2 U=0 StackId=5 sz=1}
+      mBounds=Rect(0, 0 - 0, 0)
+      mMinWidth=-1 mMinHeight=-1
+      userId=0 effectiveUid=u0a76 mCallingUid=2000 mUserSetupComplete=true mCallingPackage=com.android.shell mCallingFeatureId=null
+      affinity=10076:com.alijamal.aslive2
+      intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.alijamal.aslive2/com.mbm_soft.maxshowtv.ui.intro.IntroActivity}
+      mActivityComponent=com.alijamal.aslive2/com.mbm_soft.maxshowtv.ui.intro.IntroActivity
+      autoRemoveRecents=false isPersistable=true activityType=1
+      rootWasReset=true mNeverRelinquishIdentity=true mReuseTask=false mLockTaskAuth=LOCK_TASK_AUTH_PINNABLE
+      Activities=[ActivityRecord{13720eb u0 com.alijamal.aslive2/com.mbm_soft.maxshowtv.ui.intro.IntroActivity t5}]
+      askedCompatMode=false inRecents=true isAvailable=true
+      mRootProcess=ProcessRecord{23721bf 3204:com.alijamal.aslive2/u0a76}
+      taskId=5 stackId=5
+      mHasBeenVisible=true
+      mResizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION mSupportsPictureInPicture=false isResizeable=true
+      lastActiveTime=53157 (inactive for 30s)
+      * Hist #0: ActivityRecord{13720eb u0 com.alijamal.aslive2/com.mbm_soft.maxshowtv.ui.intro.IntroActivity t5}
+          packageName=com.alijamal.aslive2 processName=com.alijamal.aslive2
+          launchedFromUid=2000 launchedFromPackage=com.android.shell launchedFromFeature=null userId=0
+          app=ProcessRecord{23721bf 3204:com.alijamal.aslive2/u0a76}
+          Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.alijamal.aslive2/com.mbm_soft.maxshowtv.ui.intro.IntroActivity }
+          rootOfTask=true task=Task{f0a47ea #5 visible=true type=standard mode=fullscreen translucent=false A=10076:com.alijamal.aslive2 U=0 StackId=5 sz=1}
+          taskAffinity=10076:com.alijamal.aslive2
+          mActivityComponent=com.alijamal.aslive2/com.mbm_soft.maxshowtv.ui.intro.IntroActivity
+          baseDir=/data/app/~~d0qhtvvAvYG0mr9wJuIBCg==/com.alijamal.aslive2-c34zOVRxwsXSGqfYFsjgbw==/base.apk
+          dataDir=/data/user/0/com.alijamal.aslive2
+          stateNotNeeded=false componentSpecified=false mActivityType=standard
+          compat={320dpi always-compat} labelRes=0x7f140056 icon=0x7f110003 theme=0x7f1502c0
+          mLastReportedConfigurations:
+            mGlobalConfig={1.0 ?mcc?mnc [en_US] ldltr sw540dp w960dp h540dp 320dpi lrg long land television finger qwerty/v/v dpad/v winConfig={ mBounds=Rect(0, 0 - 1920, 1080) mAppBounds=Rect(0, 0 - 1920, 1080) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.6}
+            mOverrideConfig={1.0 ?mcc?mnc [en_US] ldltr sw540dp w960dp h540dp 320dpi lrg long land television finger qwerty/v/v dpad/v winConfig={ mBounds=Rect(0, 0 - 1920, 1080) mAppBounds=Rect(0, 0 - 1920, 1080) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.2}
+          CurrentConfiguration={1.0 ?mcc?mnc [en_US] ldltr sw540dp w960dp h540dp 320dpi lrg long land television finger qwerty/v/v dpad/v winConfig={ mBounds=Rect(0, 0 - 1920, 1080) mAppBounds=Rect(0, 0 - 1920, 1080) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.4}
+          taskDescription: label="null" icon=null iconResource=/0 iconFilename=null primaryColor=ff00468a
+            backgroundColor=fffafafa statusBarColor=ff003062 navigationBarColor=ff000000
+          launchFailed=false launchCount=1 lastLaunchTime=-33s342ms
+          mHaveState=false mIcicle=null
+          state=RESUMED stopped=false delayedResume=false finishing=false
+          keysPaused=false inHistory=true setToSleep=false idle=true mStartingWindowState=STARTING_WINDOW_SHOWN
+          occludesParent=true noDisplay=false immersive=false launchMode=3
+          frozenBeforeDestroy=false forceNewConfig=false
+          mActivityType=standard
+          windows=[Window{2254644 u0 com.alijamal.aslive2/com.mbm_soft.maxshowtv.ui.intro.IntroActivity}]
+          windowType=2 hasVisible=true
+          mOccludesParent=true mOrientation=6
+          mVisibleRequested=true mVisible=true mClientVisible=true reportedDrawn=true reportedVisible=true
+          mNumInterestingWindows=1 mNumDrawnWindows=1 allDrawn=true lastAllDrawn=true)
+          startingData=null firstWindowDrawn=true mIsExiting=false
+          nowVisible=true lastVisibleTime=-32s616ms
+          resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+          mLastReportedMultiWindowMode=false mLastReportedPictureInPictureMode=false
+
+  Stack #1: type=home mode=fullscreen
+  isSleeping=false
+  mBounds=Rect(0, 0 - 0, 0)
+    mLastPausedActivity: ActivityRecord{494852c u0 com.google.android.tvlauncher/.MainActivity t4}
+    * Task{2885c2e #4 visible=true type=home mode=fullscreen translucent=false A=10054:.TvLauncher U=0 StackId=1 sz=1}
+      mBounds=Rect(0, 0 - 0, 0)
+      mMinWidth=-1 mMinHeight=-1
+      userId=0 effectiveUid=u0a54 mCallingUid=0 mUserSetupComplete=true mCallingPackage=null mCallingFeatureId=null
+      affinity=10054:.TvLauncher
+      intent={act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10800100 cmp=com.google.android.tvlauncher/.MainActivity}
+      mActivityComponent=com.google.a

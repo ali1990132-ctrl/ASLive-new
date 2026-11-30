@@ -1,0 +1,9 @@
+shot h1_home
+NOT FOUND: عكس الشاشة
+shot m1_today
+shot m2_yesterday
+shot m3_yesterday_scrolled
+shot m4_tomorrow
+shot m5_actions
+shot m6_after_bell
+shot m7_after_fav
