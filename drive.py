@@ -59,6 +59,7 @@ def main():
     sh("root"); time.sleep(4)
     sh("shell", "am", "start", "-n", PKG + "/com.mbm_soft.maxshowtv.ui.home.HomeActivity"); time.sleep(12)
     shot("h1_home"); report("h1_home")
+    tap("لاحقاً", 3); shot("h1b_home")
     if tap("عكس الشاشة", 5): shot("h2_cast"); report("h2_cast")
     with open(os.path.join(OUT, "focus.txt"), "w") as f: f.write(sh("shell", "dumpsys", "activity", "activities")[:6000])
     sh("shell", "am", "force-stop", PKG); time.sleep(2)
