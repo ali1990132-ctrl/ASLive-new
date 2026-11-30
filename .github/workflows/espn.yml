@@ -1,0 +1,21 @@
+name: espn-probe
+on:
+  push:
+    branches: [uitest]
+    paths: [.github/workflows/espn.yml]
+permissions:
+  contents: write
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p probe
+          for L in eng.1 esp.1 ita.1 ger.1 fra.1 uefa.champions uefa.europa ksa.1 irq.1 fifa.friendly fifa.worldq.afc fifa.world afc.cupq afc.asian.cup fifa.arab; do
+            curl -s -m 20 "https://site.api.espn.com/apis/site/v2/sports/soccer/$L/scoreboard?dates=20261129-20261203&lang=ar&region=sa" -o probe/$L.json
+            echo "$L $(wc -c < probe/$L.json) $(python3 -c "import json;d=json.load(open('probe/$L.json'));print(len(d.get('events',[])), d.get('leagues',[{}])[0].get('name'))" 2>&1)"
+          done | tee probe/summary.txt
+          curl -s -m 20 "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129" -o probe/eng_en.json
+          git config user.name p; git config user.email p@users.noreply.github.com
+          git add -f probe && git commit -qm probe && git push origin HEAD:uitest
