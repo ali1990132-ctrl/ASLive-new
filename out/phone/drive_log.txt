@@ -1,0 +1,4 @@
+shot m1_today
+shot m2_yesterday
+shot m3_yesterday_scrolled
+shot m4_tomorrow
