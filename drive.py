@@ -61,6 +61,17 @@ def main():
     shot("m1_today"); report("m1_today")
     if tap("أمس", 20): shot("m2_yesterday"); report("m2_yesterday"); scroll_down(); shot("m3_yesterday_scrolled")
     if tap("باچر", 20): shot("m4_tomorrow"); report("m4_tomorrow")
+    r = dump()
+    cards = [n for n in nodes(r) if n.get("clickable") == "true" and n.get("class", "").endswith("LinearLayout")]
+    if cards:
+        x1, y1, x2, y2 = map(int, re.findall(r"\d+", cards[0].get("bounds")))
+        sh("shell", "input", "tap", str((x1 + x2) // 2), str((y1 + y2) // 2)); time.sleep(3)
+        shot("m5_actions"); report("m5_actions")
+        if tap("ذكّرني", 3): shot("m6_after_bell"); report("m6_after_bell")
+        p = find("فريقي المفضل")
+        if p: sh("shell", "input", "tap", str(p[0]), str(p[1])); time.sleep(3)
+        shot("m7_after_fav"); report("m7_after_fav")
+    with open(os.path.join(OUT, "alarms.txt"), "w") as f: f.write(sh("shell", "dumpsys", "alarm")[:200000])
     with open(os.path.join(OUT, "crash.txt"), "w") as f: f.write(sh("logcat", "-d", "-b", "crash"))
 try:
     main()
