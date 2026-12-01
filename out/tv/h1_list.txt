@@ -1,0 +1,45 @@
+TextView [844,28,1076,93] - ⚽ المباريات
+TextView [1733,16,1892,105] C ✕  رجوع
+TextView [1434,121,1884,213] C أمس
+TextView [968,121,1418,213] C اليوم
+TextView [502,121,952,213] C باچر
+TextView [36,121,486,213] C 🎬 الملخصات
+TextView [1307,221,1407,297] C الكل
+TextView [1075,221,1295,297] C الدوري الإيطالي
+TextView [965,221,1063,297] C فيفا
+TextView [733,221,953,297] C الدوري الإسباني
+TextView [503,221,721,297] C الدوري الفرنسي
+TextView [281,221,491,297] C الدوري الألماني
+TextView [40,221,269,297] C الدوري الإنجليزي
+LinearLayout [1436,317,1882,691] C 
+TextView [1615,402,1703,490] - ▶
+TextView [1446,578,1872,644] - COMO-JUVENTUS 3-0 | EXTENDED HIGHLIGHTS | SERIE A 2026/27
+TextView [1446,648,1872,681] - الدوري الإيطالي • قبل 46 دقيقة
+LinearLayout [970,317,1416,691] C 
+TextView [1149,402,1237,490] - ▶
+TextView [980,578,1406,644] - Tense Group D Decider | Paraguay v Australia | 2026 FIFA World Cup Hig
+TextView [980,648,1406,681] - فيفا • قبل 4 ساعة
+LinearLayout [504,317,950,691] C 
+TextView [683,402,771,490] - ▶
+TextView [514,578,940,644] - Colombia Edge Past Ghana To Secure Last 16 Spot | 2026 World Cup EXTEN
+TextView [514,648,940,681] - فيفا • قبل 8 ساعة
+LinearLayout [38,317,484,691] C 
+TextView [217,402,305,490] - ▶
+TextView [48,578,474,644] - Early Winner in Sardinia | CAGLIARI-MILAN | HIGHLIGHTS | Serie A 2026/
+TextView [48,648,474,681] - الدوري الإيطالي • قبل 12 ساعة
+LinearLayout [1436,711,1882,1052] C 
+TextView [1615,796,1703,884] - ▶
+TextView [1446,972,1872,1038] - RCD ESPANYOL 0 - 0 GETAFE CF | RESUMEN LALIGA EA SPORTS
+TextView [1446,1042,1872,1052] - الدوري الإسباني • قبل 12 ساعة
+LinearLayout [970,711,1416,1052] C 
+TextView [1149,796,1237,884] - ▶
+TextView [980,972,1406,1038] - Crazy Start at the Via del Mare | LECCE-ATALANTA | HIGHLIGHTS | Serie 
+TextView [980,1042,1406,1052] - الدوري الإيطالي • قبل 14 ساعة
+LinearLayout [504,711,950,1052] C 
+TextView [683,796,771,884] - ▶
+TextView [514,972,940,1038] - Spain v Uzbekistan | HIGHLIGHTS | FIFA U-17 World Cup 2026
+TextView [514,1042,940,1052] - فيفا • قبل 15 ساعة
+LinearLayout [38,711,484,1052] C 
+TextView [217,796,305,884] - ▶
+TextView [48,972,474,1038] - Chile v Morocco | HIGHLIGHTS | FIFA U-17 World Cup 2026
+TextView [48,1042,474,1052] - فيفا • قبل 15 ساعة

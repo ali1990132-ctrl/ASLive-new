@@ -1,0 +1,55 @@
+pages 200
+    versionName=90.0.4430.91
+    versionName=90.0.4430.91
+CCS: message_id = 26318162-99c6-4a27-8a4d-bef5c7f3f89f
+12-01 10:47:32.171  2470  2470 I chromium: [2470:2470:INFO:application_identification_settings.cc(1437)] CreateJwt completed; running all done signing callbacks.
+12-01 10:47:32.171  2470  2470 I chromium: [2470:2470:INFO:application_identification_settings.cc(1442)] Missing signature, return empty JWT
+12-01 10:47:32.171  2470  2470 E chromium: [2470:2470:ERROR:ccs_transport_https.cc(1198)] CreateAndSignJwtAsync() returned invalid JWT. Not attaching to headers.
+12-01 10:47:32.171  2470  2470 E chromium: [2470:2470:ERROR:cast_auth_headers.cc(169)] Unable to update signature header
+12-01 10:47:32.171  2470  2470 I chromium: [2470:2470:INFO:metrics_recorder.cc(188)] cast event: Cloud.Transport.Https.Register.Out
+12-01 10:47:32.231  2470  2470 E chromium: [2470:2470:ERROR:ccs_transport_https.cc(1846)] Received response code 403 for message_id = 26318162-99c6-4a27-8a4d-bef5c7f3f89f - 
+12-01 10:47:32.231  2470  2470 I chromium: [2470:2470:INFO:metrics_recorder.cc(188)] cast event: Cloud.Transport.Https.Register.Out.Error
+12-01 10:47:32.231  2470  2470 I chromium: [2470:2470:INFO:ccs_manager_impl.cc(2465)] Scheduling next register for device in time: 117.857 s
+12-01 10:47:35.558  2470  2470 I chromium: [2470:2470:INFO:debug_endpoint_manager_grpc_client.cc(365)] gRPC client channel state changed to GRPC_CHANNEL_TRANSIENT_FAILURE
+12-01 10:47:39.553  1164  4193 W chromium: [FTL:1164:4193:WARNING:publisher.cc(34)] No subscribers for event
+12-01 10:47:39.553  1164  4193 W chromium: "assistant.api.events.RecognitionEvent" from publisher "InitializeInternal"
+12-01 10:47:39.586  1164  4193 W chromium: [FTL:1164:4193:WARNING:publisher.cc(34)] No subscribers for event
+12-01 10:47:39.586  1164  4193 W chromium: "assistant.api.events.DeviceStateEvent" from publisher "InitializeInternal"
+12-01 10:47:39.586  1164  4198 W chromium: [FTL:1164:4198:WARNING:publisher.cc(34)] No subscribers for event
+12-01 10:47:39.586  1164  4198 W chromium: "assistant.api.events.MetricEvent" from publisher "RecordCastEventImpl"
+12-01 10:47:39.586  1164  4198 W chromium: [FTL:1164:4198:WARNING:publisher.cc(34)] No subscribers for event
+12-01 10:47:39.586  1164  4198 W chromium: "assistant.api.events.ConversationEvent" from publisher "ActivityManagerImpl"
+12-01 10:47:39.632  1164  4198 W chromium: [FTL:1164:4198:WARNING:publisher.cc(34)] No subscribers for event
+12-01 10:47:39.632  1164  4198 W chromium: "assistant.api.events.ConversationEvent" from publisher "S3Session"
+12-01 10:47:39.915  1164  4198 E chromium: [FTL:1164:4198:ERROR:action_processor.cc(537)] Module "feedback" tried to
+12-01 10:47:39.915  1164  4198 E chromium: shadow action_path "feedback.UPLOAD_CRASH_REPORT", but it is already registered
+12-01 10:47:39.915  1164  4198 E chromium: by "android_feedback"
+12-01 10:47:39.916  1164  4198 W chromium: [FTL:1164:4198:WARNING:action_processor.cc(197)] Failed to find
+12-01 10:47:39.916  1164  4198 W chromium: |conversation_id| for |interaction_id|: 0
+12-01 10:47:39.916  1164  4198 W chromium: [FTL:1164:4198:WARNING:action_processor.cc(197)] Failed to find
+12-01 10:47:39.916  1164  4198 W chromium: |conversation_id| for |interaction_id|: 66
+12-01 10:47:39.916  1164  4198 W chromium: [FTL:1164:4198:WARNING:publisher.cc(34)] No subscribers for event
+12-01 10:47:39.916  1164  4198 W chromium: "assistant.api.events.DeviceStateEvent" from publisher "ProcessSettingsAction"
+12-01 10:47:39.916  1164  4198 W chromium: [FTL:1164:4198:WARNING:publisher.cc(34)] No subscribers for event
+12-01 10:47:39.916  1164  4198 W chromium: "assistant.api.events.DeviceStateEvent" from publisher "ProcessSettingsAction"
+12-01 10:47:39.916  1164  4198 W chromium: [FTL:1164:4198:WARNING:publisher.cc(34)] No subscribers for event
+12-01 10:47:39.916  1164  4198 W chromium: "assistant.api.events.ConversationEvent" from publisher "S3Session"
+12-01 10:47:39.916  1164  4204 W chromium: [FTL:1164:4204:WARNING:publisher.cc(34)] No subscribers for event
+12-01 10:47:39.916  1164  4204 W chromium: "assistant.api.events.MetricEvent" from publisher "RecordCastEventImpl"
+12-01 10:47:39.916  1164  4204 W chromium: [FTL:1164:4204:WARNING:publisher.cc(34)] No subscribers for event
+12-01 10:47:39.916  1164  4204 W chromium: "assistant.api.events.MetricEvent" from publisher "RecordCastEventImpl"
+12-01 10:47:39.923  1164  4193 W chromium: [FTL:1164:4193:WARNING:publisher.cc(34)] No subscribers for event
+12-01 10:47:39.923  1164  4193 W chromium: "assistant.api.events.DeviceStateEvent" from publisher "InitializeInternal"
+12-01 10:47:39.924  1164  4193 W chromium: [FTL:1164:4193:WARNING:publisher.cc(34)] No subscribers for event
+12-01 10:47:39.924  1164  4193 W chromium: "assistant.api.events.MetricEvent" from publisher "UmaMetricsForwarder"
+12-01 10:47:39.949  1164  4198 W chromium: [FTL:1164:4198:WARNING:publisher.cc(34)] No subscribers for event
+12-01 10:47:39.949  1164  4198 W chromium: "assistant.api.events.ConversationEvent" from publisher "S3Session"
+12-01 10:47:39.953  1164  4193 W chromium: [FTL:1164:4193:WARNING:publisher.cc(34)] No subscribers for event
+12-01 10:47:39.953  1164  4193 W chromium: "assistant.api.events.DeviceStateEvent" from publisher "InitializeInternal"
+12-01 10:47:40.099  1164  4193 W chromium: [FTL:1164:4193:WARNING:publisher.cc(34)] No subscribers for event
+12-01 10:47:40.099  1164  4193 W chromium: "assistant.api.events.DeviceStateEvent" from publisher "InitializeInternal"
+12-01 10:47:40.587  1164  4198 E chromium: [FTL:1164:4198:ERROR:action_processor.cc(537)] Module "feedback" tried to
+12-01 10:47:40.587  1164  4198 E chromium: shadow action_path "feedback.UPLOAD_CRASH_REPORT", but it is already registered
+12-01 10:47:40.587  1164  4198 E chromium: by "android_feedback"
+12-01 10:47:40.587  1164  4198 W chromium: [FTL:1164:4198:WARNING:publisher.cc(34)] No subscribers for event
+12-01 10:47:40.587  1164  4198 W chromium: "assistant.api.events.ConversationEvent" from publisher "S3Session"
