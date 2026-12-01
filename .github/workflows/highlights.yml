@@ -1,0 +1,19 @@
+name: match-highlights
+on:
+  schedule:
+    - cron: "17,47 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: highlights
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/highlights.py
+      - run: |
+          git config user.name "aslive-highlights-bot"
+          git config user.email "aslive-highlights-bot@users.noreply.github.com"
+          git add highlights.json
+          git diff --cached --quiet || (git commit -m "highlights: update" && git pull --rebase && git push)
