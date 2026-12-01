@@ -58,20 +58,13 @@ def main():
     time.sleep(12)
     sh("shell", "am", "start", "-a", "android.intent.action.VIEW", "-d", "aslive://open?t=games", PKG); time.sleep(15)
     shot("g1_games"); report("g1_games")
-    if tap("تحدي كرة القدم", 3):
-        time.sleep(3); shot("g2_quiz_start")
-        sh("shell", "input", "keyevent", "KEYCODE_ENTER"); time.sleep(3); shot("g3_quiz_q")
-        sh("shell", "input", "keyevent", "KEYCODE_DPAD_CENTER"); time.sleep(1); shot("g4_quiz_ans")
-        back(); time.sleep(2)
-    if tap("2048", 3):
-        time.sleep(3)
-        for k in ["DPAD_LEFT", "DPAD_UP", "DPAD_RIGHT", "DPAD_DOWN"]: sh("shell", "input", "keyevent", "KEYCODE_" + k); time.sleep(0.5)
-        shot("g5_2048"); back(); time.sleep(2)
-    if tap("الثعبان", 3):
-        time.sleep(2); sh("shell", "input", "keyevent", "KEYCODE_ENTER"); time.sleep(2); shot("g6_snake"); back(); time.sleep(2)
-    sh("shell", "input", "swipe", "500", "900", "500", "300", "400"); time.sleep(3); shot("g7_online")
-    if tap("Billiards on Ice", 3): time.sleep(20); shot("g8_online_game"); back(); time.sleep(2)
-    shot("g9_after")
+    for name, tag in [("معركة الدبابات", "t"), ("حرب الطيارات", "p"), ("مغامرة القفز", "j")]:
+        if tap(name, 3):
+            time.sleep(3); sh("shell", "input", "keyevent", "KEYCODE_ENTER"); time.sleep(1)
+            for k in ["DPAD_RIGHT"] * 6 + ["DPAD_UP"] * 3 + ["DPAD_CENTER"] * 3:
+                sh("shell", "input", "keyevent", "KEYCODE_" + k)
+            time.sleep(4); shot("r_" + tag + "1"); time.sleep(6); shot("r_" + tag + "2")
+            back(); time.sleep(2)
     sh("shell", "am", "force-stop", PKG); time.sleep(2)
     sh("shell", "am", "start", "-a", "android.intent.action.VIEW", "-d", "aslive://open?t=vip", PKG); time.sleep(15)
     shot("v1_vip"); report("v1_vip")
