@@ -56,6 +56,18 @@ def back(): sh("shell", "input", "keyevent", "4"); time.sleep(2)
 def main():
     sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
     time.sleep(12)
+    sh("shell", "am", "start", "-a", "android.intent.action.VIEW", "-d", "aslive://open?t=matches", PKG); time.sleep(12)
+    if tap("الملخصات", 3):
+        time.sleep(8); shot("h1_list"); report("h1_list")
+        r = dump()
+        cards = [n for n in nodes(r) if n.get("clickable") == "true" and n.get("class", "").endswith("LinearLayout")]
+        big = [c for c in cards if (lambda b: (b[3]-b[1]) > 150)(list(map(int, re.findall(r"\d+", c.get("bounds")))))]
+        if big:
+            x1, y1, x2, y2 = map(int, re.findall(r"\d+", big[0].get("bounds")))
+            sh("shell", "input", "tap", str((x1 + x2) // 2), str((y1 + y2) // 2)); time.sleep(20)
+            shot("h2_play"); time.sleep(10); shot("h3_play")
+            back(); time.sleep(2)
+    sh("shell", "am", "force-stop", PKG); time.sleep(2)
     sh("shell", "am", "start", "-a", "android.intent.action.VIEW", "-d", "aslive://open?t=games", PKG); time.sleep(15)
     shot("g1_games"); report("g1_games")
     for name, tag in [("معركة الدبابات", "t"), ("حرب الطيارات", "p"), ("مغامرة القفز", "j")]:
