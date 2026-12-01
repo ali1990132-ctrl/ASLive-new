@@ -1,0 +1,12 @@
+name: probe
+on:
+  push:
+    branches: [uitest]
+    paths: [.github/workflows/ai.yml]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: uitest}
+      - run: cd probe && python3 highlights.py && python3 -c "import json;d=json.load(open('highlights.json'));[print(i['d'][:10],i['ch'],'|',i['t']) for i in d['items'][:40]]"
