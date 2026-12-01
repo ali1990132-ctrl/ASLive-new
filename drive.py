@@ -66,6 +66,11 @@ def main():
             x1, y1, x2, y2 = map(int, re.findall(r"\d+", big[0].get("bounds")))
             sh("shell", "input", "tap", str((x1 + x2) // 2), str((y1 + y2) // 2)); time.sleep(20)
             shot("h2_play"); time.sleep(10); shot("h3_play")
+            import subprocess
+            with open(os.path.join(OUT, "yt_debug.txt"), "w") as f:
+                f.write(subprocess.run(["curl", "-s", "-o", "/dev/null", "-w", "pages %{http_code}\n", "https://ali1990132-ctrl.github.io/ASLive-new/yt.html?v=x"], capture_output=True, text=True).stdout)
+                f.write(sh("shell", "dumpsys", "package", "com.google.android.webview")[:0] + sh("shell", "dumpsys package com.google.android.webview | grep versionName"))
+                f.write(sh("logcat", "-d", "-s", "chromium:*", "cr_*:*", "Console:*")[-6000:])
             back(); time.sleep(2)
     sh("shell", "am", "force-stop", PKG); time.sleep(2)
     sh("shell", "am", "start", "-a", "android.intent.action.VIEW", "-d", "aslive://open?t=games", PKG); time.sleep(15)
