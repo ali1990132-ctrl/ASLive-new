@@ -1,2 +1,0 @@
-shot n1_menu
-NOT FOUND: بحث

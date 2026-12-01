@@ -59,6 +59,10 @@ def main():
     sh("root"); time.sleep(3)
     sh("shell", "am", "start", "-n", PKG + "/com.mbm_soft.maxshowtv.ui.home.HomeActivity"); time.sleep(14)
     tap("لاحقاً", 3); time.sleep(1); shot("n1_menu"); report("n1_menu")
+    for _ in range(4):
+        if find("بحث", exact=True): break
+        sh("shell", "input", "swipe", "260", "900", "260", "300", "500"); time.sleep(1.5)
+    shot("n1b_menu"); report("n1b_menu")
     if tap("بحث", 3, True):
         time.sleep(3); shot("n2_search"); report("n2_search")
         if tap("🎤", 3): time.sleep(4); shot("n3_voice"); back()
