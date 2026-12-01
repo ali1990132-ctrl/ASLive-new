@@ -1,0 +1,18 @@
+name: probe
+on:
+  push:
+    branches: [uitest]
+    paths: [.github/workflows/ai.yml]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for q in "adhan" "azan" "athan" "call to prayer" "أذان"; do
+          curl -s -A "aslive-probe/1.0 (github actions)" "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&gsrsearch=$(python3 -c "import urllib.parse,sys;print(urllib.parse.quote(sys.argv[1]+' filetype:audio'))" "$q")&prop=imageinfo&iiprop=url|size|mime|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|ImageDescription" | python3 -c "
+          import json,sys,re
+          d=json.load(sys.stdin)
+          for p in (d.get('query',{}).get('pages',{}) or {}).values():
+              ii=p.get('imageinfo',[{}])[0]; m=ii.get('extmetadata',{})
+              print(p['title'][:80],'|',m.get('LicenseShortName',{}).get('value'),'|',ii.get('size'),'|',ii.get('url'),'|',re.sub('<[^>]+>','',m.get('ImageDescription',{}).get('value',''))[:120].replace(chr(10),' '))
+          "; done
