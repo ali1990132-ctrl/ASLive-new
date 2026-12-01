@@ -13,6 +13,6 @@ jobs:
         with: {ref: uitest}
       - run: |
           mkdir -p probe
-          curl -s -m 60 "https://catalog.api.gamedistribution.com/api/v2.0/rss/All/?collection=best&categories=All&tags=All&subType=All&type=all&mobile=all&rewarded=all&amount=100&page=1&format=json" -o probe/gd.json
-          ls -la probe; head -c 1500 probe/gd.json
+          for u in "https://catalog.api.gamedistribution.com/api/v2.0/rss/All/?collection=all&categories=All&type=all&amount=100&page=1&format=json" "https://catalog.api.gamedistribution.com/api/v2.0/rss/All/?collection=best&categories=All&type=all&amount=100&page=1&format=json" "https://feeds.gamepix.com/v2/json?sid=1&pagination=96&page=1" "https://feeds.gamepix.com/v2/json?order=quality&sid=1&pagination=96&page=1"; do echo "== $u"; curl -sL -m 60 -A "Mozilla/5.0" -w "\nHTTP %{http_code}\n" "$u" -o probe/tmp; tail -c 0 probe/tmp; wc -c probe/tmp; head -c 600 probe/tmp; echo; n=$(echo "$u" | md5sum | cut -c1-6); cp probe/tmp probe/$n.json; done
           git config user.name bot; git config user.email bot@x; git add probe; git commit -m probe -q; git push -q
+#
