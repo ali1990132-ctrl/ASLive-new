@@ -1,0 +1,44 @@
+TextView [861,28,1058,93] - 🎮 الألعاب
+TextView [1733,16,1892,105] C ✕  رجوع
+TextView [28,125,1892,174] - ⭐ ألعاب A&S • تشتغل بدون نت
+LinearLayout [1530,190,1882,430] C 
+TextView [1530,218,1882,315] - ⚽
+TextView [1618,323,1793,364] - تحدي كرة القدم
+TextView [1666,368,1745,401] - العب الآن
+LinearLayout [1157,190,1510,430] C 
+TextView [1157,218,1510,315] - ❌
+TextView [1282,323,1385,364] - إكس - أو
+TextView [1294,368,1373,401] - العب الآن
+LinearLayout [784,190,1137,430] C 
+TextView [784,218,1137,315] - 🔢
+TextView [926,323,994,364] - 2048
+TextView [921,368,1000,401] - العب الآن
+LinearLayout [411,190,764,430] C 
+TextView [411,218,764,315] - 🐍
+TextView [549,323,625,364] - الثعبان
+TextView [548,368,627,401] - العب الآن
+LinearLayout [38,190,391,430] C 
+TextView [38,218,391,315] - 🧠
+TextView [149,323,280,364] - لعبة الذاكرة
+TextView [175,368,254,401] - العب الآن
+TextView [28,466,1892,515] - 🌐 ألعاب أونلاين • أغلبها تحتاج لمس
+LinearLayout [1530,535,1882,883] C 
+TextView [1540,802,1872,840] - Prism Match 3D
+TextView [1540,840,1872,873] - مطابقة
+LinearLayout [1157,535,1510,883] C 
+TextView [1167,802,1500,840] - Ancient Armies vs Modern Weapons
+TextView [1167,840,1500,873] - معارك
+LinearLayout [784,535,1137,883] C 
+TextView [794,802,1127,840] - Combat Landing
+TextView [794,840,1127,873] - طيارات
+LinearLayout [411,535,764,883] C 
+TextView [421,802,754,840] - Trap the Convoy
+TextView [421,840,754,873] - دبابات
+LinearLayout [38,535,391,883] C 
+TextView [48,802,381,840] - Billiards on Ice
+TextView [48,840,381,873] - رياضة
+LinearLayout [1530,903,1882,1052] C 
+LinearLayout [1157,903,1510,1052] C 
+LinearLayout [784,903,1137,1052] C 
+LinearLayout [411,903,764,1052] C 
+LinearLayout [38,903,391,1052] C 
