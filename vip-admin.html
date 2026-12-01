@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>لوحة تحكم VIP — A&S Live</title>
+<style>
+:root{--bg:#07142e;--card:#0f2350;--line:#22c7ff44;--gold:#ffd54f;--sub:#a9c4f5;--green:#22c55e;--red:#e53935}
+*{box-sizing:border-box;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+body{margin:0;background:var(--bg);color:#fff}
+header{padding:16px;background:var(--card);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header h1{margin:0;font-size:20px;color:var(--gold);flex:1}
+main{max-width:1000px;margin:auto;padding:14px}
+section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:14px}
+h2{margin:0 0 10px;font-size:17px;color:var(--gold)}
+label{display:block;font-size:13px;color:var(--sub);margin:8px 0 4px}
+input,textarea,select{width:100%;padding:10px;border-radius:10px;border:1px solid var(--line);background:#132a57;color:#fff;font-size:15px}
+textarea{min-height:70px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:640px){.row{grid-template-columns:1fr}}
+button{padding:10px 16px;border:0;border-radius:10px;font-size:15px;font-weight:bold;color:#fff;background:#1e5bb8;cursor:pointer}
+button.g{background:var(--green)}button.r{background:var(--red)}button.o{background:#f59e0b}button.s{padding:6px 10px;font-size:13px}
+.list{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+.item{display:flex;gap:10px;align-items:center;background:#0a1838;border-radius:12px;padding:8px}
+.item img{width:46px;height:69px;object-fit:cover;border-radius:6px;background:#132a57}
+.item .t{flex:1;min-width:0}.item .t b{display:block}.item .t small{color:var(--sub)}
+.tag{font-size:11px;padding:2px 6px;border-radius:6px;background:var(--gold);color:#3b2600;margin-inline-start:6px}
+.tag.f{background:var(--green);color:#fff}.tag.x{background:var(--red);color:#fff}
+#msg{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:#000c;padding:10px 18px;border-radius:12px;display:none}
+.save{position:sticky;bottom:0;background:var(--bg);padding:10px 0}
+.hint{font-size:12px;color:var(--sub)}
+</style>
+</head>
+<body>
+<header><h1>👑 لوحة تحكم أفلام VIP — A&S Live</h1><span id="state" class="hint"></span></header>
+<main>
+<section id="login">
+  <h2>🔑 الدخول</h2>
+  <label>مفتاح GitHub (Fine-grained token بصلاحية Contents: Read and write على مستودع ASLive-new)</label>
+  <input id="tok" type="password" placeholder="github_pat_...">
+  <p class="hint">المفتاح ينحفظ بهذا المتصفح فقط، وما ينرفع لأي مكان.</p>
+  <button class="g" onclick="start()">دخول</button>
+</section>
+
+<div id="app" style="display:none">
+<section>
+  <h2>🎬 إضافة / تعديل فلم</h2>
+  <input type="hidden" id="ei" value="-1">
+  <div class="row">
+    <div><label>اسم الفلم</label><input id="ft"></div>
+    <div><label>رابط البوستر (صورة)</label><input id="fp" placeholder="https://...jpg"></div>
+  </div>
+  <label>رابط الفلم — رابط مباشر mp4 / m3u8، أو فلم من سيرفرك بصيغة movie:12345.mkv</label>
+  <input id="fu" placeholder="https://.../film.mp4">
+  <div class="row">
+    <div><label>السنة</label><input id="fy" placeholder="2026"></div>
+    <div><label>النوع</label><input id="fg" placeholder="أكشن، دراما…"></div>
+  </div>
+  <label>القصة / وصف قصير</label><textarea id="fd"></textarea>
+  <label><input type="checkbox" id="ff" style="width:auto"> مجاني للكل (عرض تجريبي يجذب الزباين)</label>
+  <p><button class="g" onclick="saveItem()">➕ حفظ الفلم بالقائمة</button> <button onclick="clearForm()">تفريغ</button></p>
+  <div id="items" class="list"></div>
+</section>
+
+<section>
+  <h2>👥 المشتركين VIP</h2>
+  <div class="row">
+    <div><label>اسم المستخدم (Username مال اشتراكه)</label><input id="su"></div>
+    <div><label>المدة</label><select id="sm"><option value="1">شهر</option><option value="3">3 أشهر</option><option value="6">6 أشهر</option><option value="12">سنة</option></select></div>
+  </div>
+  <p class="hint">إذا المشترك موجود، المدة تنضاف على الباقي من اشتراكه.</p>
+  <p><button class="g" onclick="addSub()">👑 تفعيل VIP</button></p>
+  <div id="subs" class="list"></div>
+</section>
+
+<section>
+  <h2>⚙️ إعدادات القسم</h2>
+  <label>اسم القسم بالتطبيق</label><input id="ti" placeholder="أفلام حصرية">
+  <label>باقات VIP (كل سطر: الاسم | السعر)</label>
+  <textarea id="pl" placeholder="شهر VIP | 5,000"></textarea>
+</section>
+
+<div class="save"><button class="o" style="width:100%;font-size:18px" onclick="publish()">💾 نشر التغييرات للتطبيق</button>
+<p class="hint" style="text-align:center">بعد النشر توصل التغييرات للتطبيق خلال 5 دقائق تقريباً.</p></div>
+</div>
+</main>
+<div id="msg"></div>
+<script>
+const REPO='ali1990132-ctrl/ASLive-new', PATH='vip.json', KEY='A&S-vip-7d1e';
+let data={title:'أفلام حصرية',plans:[],subs:{},items:[]}, sha=null, dirty=false;
+const $=id=>document.getElementById(id);
+function toast(t){const m=$('msg');m.textContent=t;m.style.display='block';clearTimeout(m._t);m._t=setTimeout(()=>m.style.display='none',3500)}
+function esc(s){return String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function b64e(str){return btoa(unescape(encodeURIComponent(str)))}
+function b64d(str){return decodeURIComponent(escape(atob(str.replace(/\s/g,''))))}
+function enc(u){if(!u||u.startsWith('x:'))return u;const b=new TextEncoder().encode(u),k=new TextEncoder().encode(KEY);for(let i=0;i<b.length;i++)b[i]^=k[i%k.length];let s='';b.forEach(x=>s+=String.fromCharCode(x));return 'x:'+btoa(s)}
+function dec(u){if(!u||!u.startsWith('x:'))return u||'';const s=atob(u.slice(2)),b=new Uint8Array(s.length),k=new TextEncoder().encode(KEY);for(let i=0;i<s.length;i++)b[i]=s.charCodeAt(i)^k[i%k.length];return new TextDecoder().decode(b)}
+async function sha256(s){const h=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s.trim().toLowerCase()));return [...new Uint8Array(h)].map(x=>x.toString(16).padStart(2,'0')).join('')}
+function today(){return new Date(Date.now()+3*3600e3).toISOString().slice(0,10)}
+function addMonths(d,m){const x=new Date(d+'T00:00:00Z');x.setUTCMonth(x.getUTCMonth()+m);return x.toISOString().slice(0,10)}
+function daysLeft(e){return Math.round((new Date(e+'T00:00:00Z')-new Date(today()+'T00:00:00Z'))/864e5)+1}
+function mask(u){u=u.trim();return u.length<=4?u[0]+'…':u.slice(0,3)+'…'+u.slice(-2)}
+async function gh(method,body){
+  const r=await fetch(`https://api.github.com/repos/${REPO}/contents/${PATH}`+(method==='GET'?'?ref=main&t='+Date.now():''),{method,headers:{Authorization:'Bearer '+localStorage.vipTok,Accept:'application/vnd.github+json'},body:body?JSON.stringify(body):undefined});
+  if(method==='GET'&&r.status===404)return null;
+  if(!r.ok)throw new Error(r.status+' '+(await r.text()).slice(0,200));
+  return r.json();
+}
+async function start(){
+  if($('tok').value.trim())localStorage.vipTok=$('tok').value.trim();
+  if(!localStorage.vipTok)return toast('اكتب المفتاح أولاً');
+  try{
+    const f=await gh('GET');
+    if(f){sha=f.sha;data=Object.assign(data,JSON.parse(b64d(f.content)))}
+    $('login').style.display='none';$('app').style.display='block';$('state').textContent='✅ متصل';
+    render();
+  }catch(e){toast('فشل الدخول: تأكد من المفتاح ('+e.message.slice(0,40)+')');delete localStorage.vipTok}
+}
+function render(){
+  $('ti').value=data.title||'';
+  $('pl').value=(data.plans||[]).map(p=>p.name+' | '+p.price).join('\n');
+  $('items').innerHTML=(data.items||[]).map((it,i)=>`<div class="item"><img src="${esc(it.p)}" onerror="this.style.visibility='hidden'"><div class="t"><b>${esc(it.t)}${it.free?'<span class="tag f">مجاني</span>':'<span class="tag">VIP</span>'}</b><small>${esc((it.y||'')+' '+(it.g||''))}</small></div>
+  <button class="s" onclick="mv(${i},-1)">▲</button><button class="s" onclick="mv(${i},1)">▼</button><button class="s o" onclick="edit(${i})">تعديل</button><button class="s r" onclick="delItem(${i})">حذف</button></div>`).join('')||'<p class="hint">ما أكو أفلام بعد.</p>';
+  const subs=Object.entries(data.subs||{}).sort((a,b)=>(b[1].e||'').localeCompare(a[1].e||''));
+  $('subs').innerHTML=subs.map(([h,v])=>{const d=daysLeft(v.e);return `<div class="item"><div class="t"><b>${esc(v.n||h.slice(0,8))}${d>0?`<span class="tag f">باقي ${d} يوم</span>`:'<span class="tag x">منتهي</span>'}</b><small>ينتهي ${esc(v.e)}</small></div><button class="s r" onclick="delSub('${h}')">حذف</button></div>`}).join('')||'<p class="hint">ما أكو مشتركين بعد.</p>';
+}
+function clearForm(){['ft','fp','fu','fy','fg','fd'].forEach(i=>$(i).value='');$('ff').checked=false;$('ei').value=-1}
+function saveItem(){
+  const it={t:$('ft').value.trim(),p:$('fp').value.trim(),u:enc($('fu').value.trim()),y:$('fy').value.trim(),g:$('fg').value.trim(),d:$('fd').value.trim()};
+  if($('ff').checked)it.free=true;
+  if(!it.t||!it.u)return toast('اسم الفلم والرابط ضروريات');
+  const i=+$('ei').value;
+  if(i>=0)data.items[i]=it;else data.items.unshift(it);
+  clearForm();dirty=true;render();toast('✅ انحفظ — لا تنسى تضغط نشر');
+}
+function edit(i){const it=data.items[i];$('ft').value=it.t;$('fp').value=it.p||'';$('fu').value=dec(it.u);$('fy').value=it.y||'';$('fg').value=it.g||'';$('fd').value=it.d||'';$('ff').checked=!!it.free;$('ei').value=i;scrollTo({top:0,behavior:'smooth'})}
+function delItem(i){if(confirm('حذف «'+data.items[i].t+'»؟')){data.items.splice(i,1);dirty=true;render()}}
+function mv(i,d){const j=i+d;if(j<0||j>=data.items.length)return;[data.items[i],data.items[j]]=[data.items[j],data.items[i]];dirty=true;render()}
+async function addSub(){
+  const u=$('su').value.trim();if(!u)return toast('اكتب اسم المستخدم');
+  const h=await sha256(u),m=+$('sm').value,old=data.subs[h];
+  const from=old&&old.e>=today()?old.e:today();
+  data.subs[h]={e:addMonths(from,m),n:mask(u)};
+  $('su').value='';dirty=true;render();toast('👑 تفعّل لـ '+u+' لحد '+data.subs[h].e+' — اضغط نشر');
+}
+function delSub(h){if(confirm('حذف هذا المشترك؟')){delete data.subs[h];dirty=true;render()}}
+async function publish(){
+  data.title=$('ti').value.trim()||'أفلام حصرية';
+  data.plans=$('pl').value.split('\n').map(l=>l.split('|').map(x=>x.trim())).filter(p=>p[0]).map(p=>({name:p[0],price:p[1]||''}));
+  try{
+    const r=await gh('PUT',{message:'VIP: update',content:b64e(JSON.stringify(data,null,1)),sha:sha||undefined,branch:'main'});
+    sha=r.content.sha;dirty=false;toast('✅ انتشر! يوصل للتطبيق خلال دقائق');
+  }catch(e){
+    if(String(e.message).startsWith('409')){toast('صار تعديل من مكان ثاني، أعد فتح الصفحة');}
+    else toast('فشل النشر: '+e.message.slice(0,60));
+  }
+}
+onbeforeunload=()=>dirty?'':undefined;
+if(localStorage.vipTok)start();
+</script>
+</body>
+</html>
