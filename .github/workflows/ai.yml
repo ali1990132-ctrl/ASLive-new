@@ -1,0 +1,15 @@
+name: ai-test
+on:
+  push:
+    branches: [uitest]
+    paths: [.github/workflows/ai.yml]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          B='{"model":"openai","messages":[{"role":"system","content":"أنت مساعد دعم فني لتطبيق IPTV، أجب باللهجة العراقية باختصار"},{"role":"user","content":"شلون افعل الاشتراك؟"}]}'
+          for u in https://text.pollinations.ai/openai https://gen.pollinations.ai/v1/chat/completions https://text.pollinations.ai/openai/chat/completions; do
+            echo "=== $u"; curl -s -m 60 -w '\nHTTP %{http_code}\n' -H 'Content-Type: application/json' -d "$B" "$u" | head -c 1500; echo
+          done
+          echo "=== GET"; curl -s -m 60 -w '\nHTTP %{http_code}\n' "https://text.pollinations.ai/$(python3 -c 'import urllib.parse;print(urllib.parse.quote("قل مرحبا بالعراقي"))')" | head -c 600
