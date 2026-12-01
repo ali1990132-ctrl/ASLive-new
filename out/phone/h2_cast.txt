@@ -1,4 +1,0 @@
-ImageButton [0,63,147,210] C 
-TextView [189,101,297,172] - Cast
-TextView [954,73,1080,199] C 
-TextView [244,210,835,2274] - No nearby devices were found.
