@@ -60,10 +60,11 @@ def main():
     shot("v1_vip"); report("v1_vip")
     if tap("فلم حصري", 3): shot("v2_locked"); report("v2_locked")
     if tap("اشترك VIP حتى", 3): shot("v3_plans"); report("v3_plans")
-    back(); back()
+    back()
+    shot("v3b_after_back")
     if tap("Big Buck", 3):
         shot("v4_free"); report("v4_free")
-        if tap("تشغيل", 20): shot("v5_play")
+        if tap("تشغيل", 25): shot("v5_play"); time.sleep(10); shot("v6_play")
     sh("shell", "am", "force-stop", PKG); time.sleep(2)
     sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1"); time.sleep(15)
     tap("لاحقاً", 3)
