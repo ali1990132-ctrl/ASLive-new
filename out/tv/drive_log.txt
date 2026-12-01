@@ -1,4 +1,0 @@
-shot s1_shop
-shot s3_cart
-shot s4_phone
-shot s5_after

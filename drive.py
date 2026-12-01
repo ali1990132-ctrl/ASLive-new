@@ -56,15 +56,12 @@ def back(): sh("shell", "input", "keyevent", "4"); time.sleep(2)
 def main():
     sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
     time.sleep(12)
-    sh("shell", "am", "start", "-a", "android.intent.action.VIEW", "-d", "aslive://open?t=shop", PKG); time.sleep(12)
-    shot("s1_shop")
-    if tap("أضف للسلة", 3):
-        time.sleep(2)
-        if tap("السلة (", 3):
-            time.sleep(2); shot("s3_cart")
-            if tap("رقم الموبايل", 3):
-                time.sleep(2); sh("shell", "input", "text", "07701234567"); time.sleep(2); shot("s4_phone")
-                sh("shell", "input", "keyevent", "KEYCODE_BACK"); time.sleep(2); shot("s5_after")
+    sh("root"); time.sleep(3)
+    sh("shell", "am", "start", "-n", PKG + "/com.mbm_soft.maxshowtv.ui.home.HomeActivity"); time.sleep(14)
+    tap("لاحقاً", 3); time.sleep(1); shot("n1_menu"); report("n1_menu")
+    if tap("بحث", 3, True):
+        time.sleep(3); shot("n2_search"); report("n2_search")
+        if tap("🎤", 3): time.sleep(4); shot("n3_voice"); back()
     sh("shell", "am", "force-stop", PKG); time.sleep(2)
     with open(os.path.join(OUT, "crash.txt"), "w") as f: f.write(sh("logcat", "-d", "-b", "crash"))
     return
