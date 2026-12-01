@@ -75,15 +75,15 @@ button.g{background:var(--green)}button.r{background:var(--red)}button.o{backgro
     <div><label>القسم</label><select id="pc"></select></div>
   </div>
   <div class="row">
-    <div><label>السعر (دينار)</label><input id="pp" type="number" inputmode="numeric" placeholder="450000"></div>
-    <div><label>السعر قبل الخصم (اختياري)</label><input id="po" type="number" inputmode="numeric" placeholder="500000"></div>
+    <div><label>السعر (دينار)</label><input id="pp" inputmode="numeric" placeholder="450000"></div>
+    <div><label>السعر قبل الخصم (اختياري)</label><input id="po" inputmode="numeric" placeholder="500000"></div>
   </div>
   <label>صورة المنتج</label>
   <div class="row"><div><input type="file" id="pf" accept="image/*"></div><div><input id="pg" placeholder="أو الصق رابط صورة https://…"></div></div>
   <img id="pv" style="max-width:140px;max-height:140px;border-radius:10px;margin-top:8px;display:none;background:#fff">
   <label>الوصف والمواصفات</label><textarea id="pd" placeholder="ضمان سنة • لون فضي • …"></textarea>
   <label><input type="checkbox" id="px" style="width:auto"> نفد من المخزن</label>
-  <p><button class="g" onclick="saveProd()">💾 حفظ المنتج</button> <button onclick="clearProd()">تفريغ</button></p>
+  <p><button class="g" onclick="saveProd()">💾 حفظ ونشر المنتج</button> <button onclick="clearProd()">تفريغ</button></p>
   <div id="prods" class="list"></div>
 </section>
 <section>
@@ -172,19 +172,21 @@ function renderShop(){$('st').value=shop.title||'';$('sc').value=(shop.cats||[])
   <button class="s" onclick="mvp(${i},-1)">▲</button><button class="s" onclick="mvp(${i},1)">▼</button><button class="s o" onclick="editProd(${i})">تعديل</button><button class="s r" onclick="delProd(${i})">حذف</button></div>`).join('')||'<p class="hint">ما أكو منتجات بعد.</p>'}
 function saveShopSettings(){shop.title=$('st').value.trim()||'المتجر';shop.cats=$('sc').value.split('\n').map(x=>x.trim()).filter(Boolean);shop.delivery=$('sd').value.trim();shop.wa=$('sw').value.trim();shop.note=$('sn').value.trim();dirty=true;renderShop();toast('تمام — لا تنسى تنشر')}
 let pendingImg=null;
-$('pf').onchange=async e=>{const f=e.target.files[0];if(!f)return;const img=new Image();img.src=URL.createObjectURL(f);await img.decode();const m=900,s=Math.min(1,m/Math.max(img.width,img.height));const cv=document.createElement('canvas');cv.width=Math.round(img.width*s);cv.height=Math.round(img.height*s);const x=cv.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,cv.width,cv.height);x.drawImage(img,0,0,cv.width,cv.height);pendingImg=cv.toDataURL('image/jpeg',.85);$('pv').src=pendingImg;$('pv').style.display='block'};
+$('pf').onchange=async e=>{const f=e.target.files[0];if(!f)return;const img=new Image();img.src=URL.createObjectURL(f);try{await img.decode()}catch(er){pendingImg=null;return fail('ما گدرنا نقرأ الصورة، جرّب صورة JPG أو PNG')}const m=900,s=Math.min(1,m/Math.max(img.width,img.height));const cv=document.createElement('canvas');cv.width=Math.round(img.width*s);cv.height=Math.round(img.height*s);const x=cv.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,cv.width,cv.height);x.drawImage(img,0,0,cv.width,cv.height);pendingImg=cv.toDataURL('image/jpeg',.85);$('pv').src=pendingImg;$('pv').style.display='block'};
 $('pg').oninput=()=>{if($('pg').value.trim()){pendingImg=null;$('pv').src=$('pg').value.trim();$('pv').style.display='block'}};
 function clearProd(){['pn','pp','po','pg','pd'].forEach(i=>$(i).value='');$('pf').value='';$('px').checked=false;$('pi').value=-1;pendingImg=null;$('pv').style.display='none'}
 function editProd(i){const p=shop.products[i];$('pn').value=p.n;$('pc').value=p.cat;$('pp').value=p.price;$('po').value=p.old||'';$('pg').value=p.img||'';$('pd').value=p.d||'';$('px').checked=!!p.out;$('pi').value=i;pendingImg=null;$('pv').src=p.img;$('pv').style.display=p.img?'block':'none';scrollTo({top:0,behavior:'smooth'})}
-function delProd(i){if(confirm('حذف «'+shop.products[i].n+'»؟')){shop.products.splice(i,1);dirty=true;renderShop()}}
+function delProd(i){if(confirm('حذف «'+shop.products[i].n+'»؟')){shop.products.splice(i,1);renderShop();publishShop()}}
 function mvp(i,d){const j=i+d;if(j<0||j>=shop.products.length)return;[shop.products[i],shop.products[j]]=[shop.products[j],shop.products[i]];dirty=true;renderShop()}
-async function saveProd(){const n=$('pn').value.trim(),price=+$('pp').value;if(!n||!price)return toast('الاسم والسعر ضروريات');
+function num(v){return +String(v||'').replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).replace(/[^0-9]/g,'')||0}
+function fail(m){alert('⚠️ '+m);toast(m)}
+async function saveProd(){if(!shopLoaded){await loadShop()}const n=$('pn').value.trim(),price=num($('pp').value);if(!n)return fail('اكتب اسم المنتج');if(!price)return fail('اكتب السعر أرقام بس، مثل 450000');if(!$('pc').value)return fail('اختار القسم');
   let img=$('pg').value.trim();
-  if(pendingImg){toast('⏳ جاري رفع الصورة…');try{const path='shop/img/'+Date.now()+'.jpg';await ghp(path,'PUT',{message:'shop image',content:pendingImg.split(',')[1],branch:'main'});img=`https://raw.githubusercontent.com/${REPO}/main/${path}`}catch(e){return toast('فشل رفع الصورة: '+e.message.slice(0,40))}}
+  if(pendingImg){toast('⏳ جاري رفع الصورة…');try{const path='shop/img/'+Date.now()+'.jpg';await ghp(path,'PUT',{message:'shop image',content:pendingImg.split(',')[1],branch:'main'});img=`https://raw.githubusercontent.com/${REPO}/main/${path}`}catch(e){return fail('ما ارتفعت الصورة: '+e.message.slice(0,120))}}
   const i=+$('pi').value,old=i>=0?shop.products[i]:null;
-  const p={id:old?old.id:'p'+Date.now().toString(36),n,cat:$('pc').value,price,img,d:$('pd').value.trim()};const o=+$('po').value;if(o>price)p.old=o;if($('px').checked)p.out=true;
-  if(old)shop.products[i]=p;else shop.products.unshift(p);clearProd();dirty=true;renderShop();toast('✅ انحفظ — اضغط نشر المتجر')}
-async function publishShop(){if(shopLoaded){shop.title=$('st').value.trim()||'المتجر';shop.cats=$('sc').value.split('\n').map(x=>x.trim()).filter(Boolean);shop.delivery=$('sd').value.trim();shop.wa=$('sw').value.trim();shop.note=$('sn').value.trim()}try{const f=await ghp('shop.json','GET');if(f)shopSha=f.sha;const r=await ghp('shop.json','PUT',{message:'shop: update',content:b64e(JSON.stringify(shop,null,1)),sha:shopSha||undefined,branch:'main'});shopSha=r.content.sha;dirty=false;toast('✅ انتشر المتجر! يوصل للتطبيق خلال دقائق')}catch(e){toast('فشل النشر: '+e.message.slice(0,60))}}
+  const p={id:old?old.id:'p'+Date.now().toString(36),n,cat:$('pc').value,price,img,d:$('pd').value.trim()};const o=num($('po').value);if(o>price)p.old=o;if($('px').checked)p.out=true;
+  if(old)shop.products[i]=p;else shop.products.unshift(p);clearProd();renderShop();toast('⏳ جاري النشر…');await publishShop()}
+async function publishShop(){if(!shopLoaded)return fail('انتظر يتحمّل المتجر وحاول مرة ثانية');{shop.title=$('st').value.trim()||'المتجر';shop.cats=$('sc').value.split('\n').map(x=>x.trim()).filter(Boolean);shop.delivery=$('sd').value.trim();shop.wa=$('sw').value.trim();shop.note=$('sn').value.trim()}try{const f=await ghp('shop.json','GET');if(f)shopSha=f.sha;const r=await ghp('shop.json','PUT',{message:'shop: update',content:b64e(JSON.stringify(shop,null,1)),sha:shopSha||undefined,branch:'main'});shopSha=r.content.sha;dirty=false;toast('✅ انحفظ وانتشر! يطلع بالتطبيق خلال 5 دقائق تقريباً')}catch(e){fail('فشل النشر: '+e.message.slice(0,120))}}
 function tab(t){document.querySelectorAll('.pane').forEach(p=>p.style.display='none');document.getElementById(t).style.display='block';document.querySelectorAll('#tabs button').forEach(b=>b.classList.remove('g'));document.getElementById('t_'+t).classList.add('g');if(t==='push')loadPush();if(t==='req')loadReq();if(t==='shop')loadShop()}
 let push={items:[]},pushSha=null;
 async function loadPush(){try{const f=await ghp('notify.json','GET');if(f){pushSha=f.sha;push=JSON.parse(b64d(f.content))}}catch(e){toast('تعذر التحميل')}
