@@ -1,0 +1,18 @@
+name: probe
+on:
+  push:
+    branches: [uitest]
+    paths: [.github/workflows/ai.yml]
+permissions:
+  contents: write
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: uitest}
+      - run: |
+          mkdir -p probe
+          curl -s -m 60 "https://catalog.api.gamedistribution.com/api/v2.0/rss/All/?collection=best&categories=All&tags=All&subType=All&type=all&mobile=all&rewarded=all&amount=100&page=1&format=json" -o probe/gd.json
+          ls -la probe; head -c 1500 probe/gd.json
+          git config user.name bot; git config user.email bot@x; git add probe; git commit -m probe -q; git push -q
