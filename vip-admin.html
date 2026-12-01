@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>لوحة تحكم VIP — A&S Live</title>
+<title>لوحة تحكم A&S Live</title>
 <style>
 :root{--bg:#07142e;--card:#0f2350;--line:#22c7ff44;--gold:#ffd54f;--sub:#a9c4f5;--green:#22c55e;--red:#e53935}
 *{box-sizing:border-box;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
@@ -33,7 +33,8 @@ button.g{background:var(--green)}button.r{background:var(--red)}button.o{backgro
 </style>
 </head>
 <body>
-<header><h1>👑 لوحة تحكم أفلام VIP — A&S Live</h1><span id="state" class="hint"></span></header>
+<header><h1>🛠️ لوحة تحكم A&S Live</h1><span id="state" class="hint"></span></header>
+<nav id="tabs" style="display:none;gap:8px;padding:10px 14px;flex-wrap:wrap"><button onclick="tab('app')" id="t_app">👑 أفلام VIP</button><button onclick="tab('push')" id="t_push">🔔 الإشعارات</button><button onclick="tab('req')" id="t_req">🎬 طلبات الأفلام</button></nav>
 <main>
 <section id="login">
   <h2>🔑 الدخول</h2>
@@ -43,7 +44,29 @@ button.g{background:var(--green)}button.r{background:var(--red)}button.o{backgro
   <button class="g" onclick="start()">دخول</button>
 </section>
 
-<div id="app" style="display:none">
+<div id="push" class="pane" style="display:none">
+<section>
+  <h2>🔔 إشعار لكل المستخدمين</h2>
+  <p class="hint">يوصل لكل اللي عندهم التطبيق خلال ساعتين تقريباً، أو فوراً لما يفتحون التطبيق.</p>
+  <label>العنوان</label><input id="nt" placeholder="🎬 نزل فلم جديد بقسم VIP">
+  <label>النص</label><textarea id="nb" placeholder="ادخل لقسم أفلام حصرية وشوفه هسه"></textarea>
+  <div class="row">
+    <div><label>لما يضغط عليه يفتح</label><select id="ng"><option value="">التطبيق</option><option value="vip">أفلام حصرية</option><option value="matches">المباريات</option><option value="games">الألعاب</option><option value="pray">مواقيت الصلاة</option><option value="req">اطلب فلم</option></select></div>
+    <div><label>ينتهي بعد (اختياري)</label><select id="nu"><option value="0">بدون</option><option value="1">يوم</option><option value="3">3 أيام</option><option value="7">أسبوع</option></select></div>
+  </div>
+  <p><button class="g" onclick="sendPush()">📣 أرسل الإشعار</button></p>
+  <div id="pushes" class="list"></div>
+</section>
+</div>
+<div id="req" class="pane" style="display:none">
+<section>
+  <h2>🎬 طلبات الزبائن</h2>
+  <p class="hint">مرتبة حسب عدد اللي طلبوا. بعد ما تضيف الفلم اضغط «تم» حتى ينشال من القائمة.</p>
+  <p><button onclick="loadReq()">🔄 تحديث</button></p>
+  <div id="reqs" class="list"></div>
+</section>
+</div>
+<div id="app" class="pane" style="display:none">
 <section>
   <h2>🎬 إضافة / تعديل فلم</h2>
   <input type="hidden" id="ei" value="-1">
@@ -101,19 +124,36 @@ function today(){return new Date(Date.now()+3*3600e3).toISOString().slice(0,10)}
 function addMonths(d,m){const x=new Date(d+'T00:00:00Z');x.setUTCMonth(x.getUTCMonth()+m);return x.toISOString().slice(0,10)}
 function daysLeft(e){return Math.round((new Date(e+'T00:00:00Z')-new Date(today()+'T00:00:00Z'))/864e5)+1}
 function mask(u){u=u.trim();return u.length<=4?u[0]+'…':u.slice(0,3)+'…'+u.slice(-2)}
-async function gh(method,body){
-  const r=await fetch(`https://api.github.com/repos/${REPO}/contents/${PATH}`+(method==='GET'?'?ref=main&t='+Date.now():''),{method,headers:{Authorization:'Bearer '+localStorage.vipTok,Accept:'application/vnd.github+json'},body:body?JSON.stringify(body):undefined});
+async function ghp(path,method,body){
+  const r=await fetch(`https://api.github.com/repos/${REPO}/contents/${path}`+(method==='GET'?'?ref=main&t='+Date.now():''),{method,headers:{Authorization:'Bearer '+localStorage.vipTok,Accept:'application/vnd.github+json'},body:body?JSON.stringify(body):undefined});
   if(method==='GET'&&r.status===404)return null;
   if(!r.ok)throw new Error(r.status+' '+(await r.text()).slice(0,200));
   return r.json();
 }
+function gh(method,body){return ghp(PATH,method,body)}
+function tab(t){document.querySelectorAll('.pane').forEach(p=>p.style.display='none');document.getElementById(t).style.display='block';document.querySelectorAll('#tabs button').forEach(b=>b.classList.remove('g'));document.getElementById('t_'+t).classList.add('g');if(t==='push')loadPush();if(t==='req')loadReq()}
+let push={items:[]},pushSha=null;
+async function loadPush(){try{const f=await ghp('notify.json','GET');if(f){pushSha=f.sha;push=JSON.parse(b64d(f.content))}}catch(e){toast('تعذر التحميل')}
+  $('pushes').innerHTML=(push.items||[]).slice().reverse().map(p=>`<div class="item"><div class="t"><b>${esc(p.t)}</b><small>${esc(p.b)} • ${new Date(p.id).toLocaleString('ar-IQ')}</small></div></div>`).join('')||'<p class="hint">ما أرسلت إشعارات بعد.</p>'}
+async function sendPush(){const t=$('nt').value.trim(),b=$('nb').value.trim();if(!t)return toast('اكتب العنوان');
+  if(!confirm('يوصل الإشعار لكل المستخدمين، متأكد؟'))return;
+  const it={id:Date.now(),t,b,go:$('ng').value};const d=+$('nu').value;if(d)it.until=Date.now()+d*864e5;
+  try{const f=await ghp('notify.json','GET');if(f){pushSha=f.sha;push=JSON.parse(b64d(f.content))}
+    push.items=(push.items||[]).concat([it]).slice(-20);
+    const r=await ghp('notify.json','PUT',{message:'notify: '+t.slice(0,40),content:b64e(JSON.stringify(push,null,1)),sha:pushSha||undefined,branch:'main'});pushSha=r.content.sha;
+    $('nt').value='';$('nb').value='';toast('✅ انرسل');loadPush()}catch(e){toast('فشل: '+e.message.slice(0,60))}}
+let reqs=null,reqSha=null;
+async function loadReq(){try{const f=await ghp('requests.json','GET');if(f){reqSha=f.sha;reqs=JSON.parse(b64d(f.content))}}catch(e){return toast('تعذر التحميل')}
+  $('reqs').innerHTML=(reqs&&reqs.items||[]).map((i,n)=>`<div class="item"><div class="t"><b>${esc(i.t)}<span class="tag">${esc(i.k)}</span><span class="tag f">${i.c} طلب</span></b><small>آخر طلب: ${new Date(i.last*1000).toLocaleString('ar-IQ')}</small></div><button class="s g" onclick="doneReq(${n})">تم ✓</button></div>`).join('')||'<p class="hint">ما أكو طلبات بعد.</p>'}
+async function doneReq(n){try{const f=await ghp('requests.json','GET');reqSha=f.sha;reqs=JSON.parse(b64d(f.content));const it=reqs.items.splice(n,1)[0];
+  await ghp('requests.json','PUT',{message:'requests: done '+(it?it.t:'').slice(0,40),content:b64e(JSON.stringify(reqs,null,1)),sha:reqSha,branch:'main'});toast('✅ انشال');loadReq()}catch(e){toast('فشل: '+e.message.slice(0,60))}}
 async function start(){
   if($('tok').value.trim())localStorage.vipTok=$('tok').value.trim();
   if(!localStorage.vipTok)return toast('اكتب المفتاح أولاً');
   try{
     const f=await gh('GET');
     if(f){sha=f.sha;data=Object.assign(data,JSON.parse(b64d(f.content)))}
-    $('login').style.display='none';$('app').style.display='block';$('state').textContent='✅ متصل';
+    $('login').style.display='none';$('tabs').style.display='flex';tab('app');$('state').textContent='✅ متصل';
     render();
   }catch(e){toast('فشل الدخول: تأكد من المفتاح ('+e.message.slice(0,40)+')');delete localStorage.vipTok}
 }

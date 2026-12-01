@@ -1,0 +1,19 @@
+name: community
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: community
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/community.py
+      - run: |
+          git config user.name "aslive-community-bot"
+          git config user.email "aslive-community-bot@users.noreply.github.com"
+          git add preds_state.json leaderboard.json requests.json
+          git diff --cached --quiet || (git commit -m "community: update" && git pull --rebase && git push)

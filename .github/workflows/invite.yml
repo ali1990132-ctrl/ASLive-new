@@ -4,7 +4,7 @@ on:
     - cron: "*/5 * * * *"
   push:
     branches: [main]
-    paths-ignore: [coins.json, credits.json, discount_uses.json, owners.json, highlights.json]
+    paths-ignore: [coins.json, credits.json, discount_uses.json, owners.json, highlights.json, preds_state.json, leaderboard.json, requests.json, notify.json, vip.json, games.json]
   workflow_dispatch:
 permissions:
   contents: write
