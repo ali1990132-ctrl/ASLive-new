@@ -64,7 +64,7 @@ def main():
     shot("v3b_after_back")
     if tap("Big Buck", 3):
         shot("v4_free"); report("v4_free")
-        if tap("تشغيل", 25): shot("v5_play"); time.sleep(10); shot("v6_play")
+        if tap("▶  تشغيل", 25, True): shot("v5_play"); time.sleep(10); shot("v6_play")
     sh("shell", "am", "force-stop", PKG); time.sleep(2)
     sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1"); time.sleep(15)
     tap("لاحقاً", 3)
