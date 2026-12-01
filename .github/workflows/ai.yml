@@ -3,16 +3,26 @@ on:
   push:
     branches: [uitest]
     paths: [.github/workflows/ai.yml]
+permissions:
+  contents: write
 jobs:
   t:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+        with: {ref: uitest}
       - run: |
-          for q in "adhan" "azan" "athan" "call to prayer" "أذان"; do
-          curl -s -A "aslive-probe/1.0 (github actions)" "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&gsrsearch=$(python3 -c "import urllib.parse,sys;print(urllib.parse.quote(sys.argv[1]+' filetype:audio'))" "$q")&prop=imageinfo&iiprop=url|size|mime|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|ImageDescription" | python3 -c "
-          import json,sys,re
-          d=json.load(sys.stdin)
-          for p in (d.get('query',{}).get('pages',{}) or {}).values():
-              ii=p.get('imageinfo',[{}])[0]; m=ii.get('extmetadata',{})
-              print(p['title'][:80],'|',m.get('LicenseShortName',{}).get('value'),'|',ii.get('size'),'|',ii.get('url'),'|',re.sub('<[^>]+>','',m.get('ImageDescription',{}).get('value',''))[:120].replace(chr(10),' '))
-          "; done
+          mkdir -p probe/adhan; cd probe/adhan
+          UA="aslive-probe/1.0 (https://github.com/ali1990132-ctrl/ASLive-new)"
+          curl -sL -A "$UA" -o sunni1.ogg "https://upload.wikimedia.org/wikipedia/commons/b/b0/Beautiful_adhan.ogg"
+          curl -sL -A "$UA" -o sunni2.ogg "https://upload.wikimedia.org/wikipedia/commons/e/e7/Adhan.ogg"
+          curl -sL -A "$UA" -o maahur.ogg "https://upload.wikimedia.org/wikipedia/commons/a/ae/AzaanMaahur.ogg"
+          curl -sL -A "$UA" -o aaqib.mp3 "https://upload.wikimedia.org/wikipedia/commons/7/7d/The_Adhan_-_Muslim_Call_to_Prayer_-_Aaqib_Azeez.mp3"
+          sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || true
+          for f in *; do echo "$f $(stat -c%s $f) $(ffprobe -v error -show_entries format=duration -of csv=p=0 $f)"; done
+          for f in *; do ffmpeg -v error -i $f -ac 1 -ar 8000 -f s16le - | python3 -c "
+          import sys,struct
+          d=sys.stdin.buffer.read(); n=len(d)//2; s=struct.unpack('<%dh'%n,d)
+          # loudness envelope per second
+          print('$f', ' '.join(str(int(max(abs(x) for x in s[i:i+8000])/327)) for i in range(0,n,8000)))"; done
+          cd ../..; git config user.name bot; git config user.email bot@x; git add probe; git commit -qm adhan; git push -q
