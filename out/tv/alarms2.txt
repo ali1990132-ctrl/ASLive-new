@@ -1,2 +1,0 @@
-    RTC_WAKEUP #0: Alarm{b17f8c6 type 0 when 1796134295671 com.alijamal.aslive2}
-      operation=PendingIntent{6257087: PendingIntentRecord{5a43bb4 com.alijamal.aslive2 broadcastIntent}}
