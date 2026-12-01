@@ -1,8 +1,0 @@
-  AudioPlaybackConfiguration piid:31 type:android.media.MediaPlayer u/pid:10167/5213 state:started attr:AudioAttributes: usage=USAGE_ALARM content=CONTENT_TYPE_SPEECH flags=0x800 tags= bundle=null
-12-01 14:54:33:119 player piid:15 state:started
-12-01 14:54:33:172 player piid:31 new AudioAttributes:AudioAttributes: usage=USAGE_ALARM content=CONTENT_TYPE_SPEECH flags=0x800 tags= bundle=null
-12-01 14:54:33:224 player piid:31 state:started
----services
-  * ServiceRecord{eccc3a4 u0 com.alijamal.aslive2/com.kara.xt.Adhan}
-    isForeground=true foregroundId=7403 foregroundNoti=Notification(channel=kx_adhan_play shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x62 color=0x00000000 actions=1 vis=PRIVATE)
----files
