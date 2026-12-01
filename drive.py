@@ -57,14 +57,17 @@ def main():
     sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
     time.sleep(12)
     sh("shell", "am", "start", "-a", "android.intent.action.VIEW", "-d", "aslive://open?t=shop", PKG); time.sleep(12)
-    shot("s1_shop"); report("s1_shop")
-    if tap("تلفزيون ذكي", 3):
-        time.sleep(2); shot("s2_detail")
-        if tap("أضف للسلة", 3):
-            time.sleep(2)
-            if tap("السلة", 3): time.sleep(2); shot("s3_cart"); back()
-    if tap("أجهزة منزلية", 3): time.sleep(2); shot("s4_cat")
+    shot("s1_shop")
+    if tap("أضف للسلة", 3):
+        time.sleep(2)
+        if tap("السلة (", 3):
+            time.sleep(2); shot("s3_cart")
+            if tap("رقم الموبايل", 3):
+                time.sleep(2); sh("shell", "input", "text", "07701234567"); time.sleep(2); shot("s4_phone")
+                sh("shell", "input", "keyevent", "KEYCODE_BACK"); time.sleep(2); shot("s5_after")
     sh("shell", "am", "force-stop", PKG); time.sleep(2)
+    with open(os.path.join(OUT, "crash.txt"), "w") as f: f.write(sh("logcat", "-d", "-b", "crash"))
+    return
     sh("shell", "am", "start", "-a", "android.intent.action.VIEW", "-d", "aslive://open?t=games", PKG); time.sleep(15)
     shot("g1_games"); report("g1_games")
     for name, tag in [("معركة الدبابات", "t"), ("حرب الطيارات", "p"), ("مغامرة القفز", "j")]:
