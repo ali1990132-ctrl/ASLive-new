@@ -4,34 +4,8 @@
   "أجهزة إلكترونية",
   "أجهزة منزلية"
  ],
- "products": [
-  {
-   "id": "t1",
-   "n": "تلفزيون ذكي 55 بوصة (تجربة)",
-   "cat": "أجهزة إلكترونية",
-   "price": 450000,
-   "old": 520000,
-   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Samsung_Smart_TV.jpg/320px-Samsung_Smart_TV.jpg",
-   "d": "منتج تجريبي للاختبار"
-  },
-  {
-   "id": "t2",
-   "n": "ثلاجة 18 قدم (تجربة)",
-   "cat": "أجهزة منزلية",
-   "price": 600000,
-   "img": "",
-   "d": "منتج تجريبي"
-  },
-  {
-   "id": "t3",
-   "n": "سماعات بلوتوث (تجربة)",
-   "cat": "أجهزة إلكترونية",
-   "price": 25000,
-   "out": true,
-   "img": ""
-  }
- ],
- "delivery": "5,000 د.ع",
+ "products": [],
+ "delivery": "",
  "wa": "",
  "note": ""
 }
