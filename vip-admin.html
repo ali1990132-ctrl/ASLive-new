@@ -166,8 +166,13 @@ button.g{background:var(--green)}button.r{background:var(--red)}button.o{backgro
   <p class="hint">غيّر قارئ شاشة القرآن بلصق رابط يوتيوب (فيديو أو تلاوة). يطبّق فوراً بدون تحديث تطبيق.</p>
   <label>اسم القارئ</label><input id="qName" placeholder="نامق مصطفى">
   <label>رابط يوتيوب للتلاوة</label><input id="qLink" placeholder="https://youtu.be/XXXXXXXXXXX">
+  <hr style="border-color:#243b5e;margin:12px 0">
+  <label>🌄 فيديو المنظر الطبيعي (اختياري — يستبدل المشهد المتحرك)</label>
+  <p class="hint">الصق رابط (يوتيوب أو mp4)، أو ارفع فيديو من جهازك (يرفع على Bunny). خلّيه فاضي للرجوع للمشهد المتحرك الافتراضي.</p>
+  <input id="qBg" placeholder="https://… (يوتيوب أو mp4)">
+  <p><input type="file" id="qBgFile" accept="video/*"> <button onclick="uploadBg()">⬆️ رفع فيديو المنظر</button></p>
   <p id="qState" class="hint"></p>
-  <p><button class="g" onclick="saveQuran()">💾 حفظ ونشر القارئ</button></p>
+  <p><button class="g" onclick="saveQuran()">💾 حفظ ونشر</button></p>
 </section>
 </div>
 
@@ -489,15 +494,17 @@ async function saveCtrl(){try{
 // ---- شاشة القرآن: القارئ ----
 function ytId(u){if(!u)return'';u=u.trim();var m=u.match(/(?:v=|youtu\.be\/|\/embed\/|\/shorts\/|\/live\/)([\w-]{11})/);if(m)return m[1];if(/^[\w-]{11}$/.test(u))return u;return'';}
 let qSha=null;
-async function loadQuran(){try{const f=await ghp('quran.json','GET');if(f){qSha=f.sha;const q=JSON.parse(b64d(f.content));$('qName').value=q.name||'';$('qLink').value=q.v?('https://youtu.be/'+q.v):'';$('qState').textContent=q.v?('الحالي: '+q.v):'';}}catch(e){$('qState').textContent='ما كو ملف بعد — احفظ لإنشائه'}}
+async function loadQuran(){try{const f=await ghp('quran.json','GET');if(f){qSha=f.sha;const q=JSON.parse(b64d(f.content));$('qName').value=q.name||'';$('qLink').value=q.v?('https://youtu.be/'+q.v):'';$('qBg').value=q.bg||'';$('qState').textContent=q.v?('الحالي: '+q.v):'';}}catch(e){$('qState').textContent='ما كو ملف بعد — احفظ لإنشائه'}}
+async function uploadBg(){try{const vf=$('qBgFile').files[0];if(!vf)return toast('اختر ملف فيديو أول');toast('⏳ رفع فيديو المنظر… لا تسكّر الصفحة');const url=await bunnyUpload(vf,'quran-bg');$('qBg').value=url;toast('✅ انرفع — اضغط حفظ ونشر')}catch(e){toast('فشل الرفع: '+e.message.slice(0,80))}}
 async function saveQuran(){try{
   const id=ytId($('qLink').value);
-  if(!id)return toast('رابط يوتيوب غير صحيح');
+  if(!id)return toast('رابط يوتيوب للتلاوة غير صحيح');
   const obj={v:id,name:$('qName').value.trim()||'القرآن الكريم'};
+  const bg=$('qBg').value.trim(); if(bg)obj.bg=bg;
   const f=await ghp('quran.json','GET');if(f)qSha=f.sha;
-  const r=await ghp('quran.json','PUT',{message:'quran: reciter',content:b64e(JSON.stringify(obj)),sha:qSha||undefined,branch:'main'});qSha=r.content.sha;
-  $('qState').textContent='✅ الحالي: '+id;
-  toast('✅ انحفظ القارئ — يطبّق عند فتح الشاشة')}catch(e){toast('فشل: '+e.message.slice(0,80))}}
+  const r=await ghp('quran.json','PUT',{message:'quran: reciter+bg',content:b64e(JSON.stringify(obj)),sha:qSha||undefined,branch:'main'});qSha=r.content.sha;
+  $('qState').textContent='✅ الحالي: '+id+(bg?' + فيديو منظر':'');
+  toast('✅ انحفظ — يطبّق عند فتح الشاشة')}catch(e){toast('فشل: '+e.message.slice(0,80))}}
 
 // ---- محتوى السيرفر → VIP ----
 let catData={movies:[],cats:{},ready:false};

@@ -6,32 +6,30 @@
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{height:100%;overflow:hidden;font-family:system-ui,Tahoma,sans-serif;background:#07131f}
 #yt{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;border:0}
-#sky{position:fixed;inset:0;z-index:1;background:linear-gradient(180deg,#0b2545 0%,#13315c 30%,#3a6ea5 60%,#c9a66b 100%);
-  animation:day 90s ease-in-out infinite alternate}
+#bg{position:fixed;inset:0;z-index:1;display:none;background:#000}
+#bg video,#bg iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0;pointer-events:none}
+#scene{position:fixed;inset:0;z-index:1}
+#sky{position:fixed;inset:0;background:linear-gradient(180deg,#0b2545 0%,#13315c 30%,#3a6ea5 60%,#c9a66b 100%);animation:day 90s ease-in-out infinite alternate}
 @keyframes day{0%{filter:brightness(.55) saturate(.9)}50%{filter:brightness(1) saturate(1)}100%{filter:brightness(.6) saturate(.95)}}
-.sun{position:fixed;z-index:2;width:120px;height:120px;border-radius:50%;
-  background:radial-gradient(circle,#fff6d8 0%,#ffd98a 45%,rgba(255,200,120,0) 70%);
-  left:12%;top:60%;animation:arc 90s ease-in-out infinite alternate;filter:blur(1px)}
+.sun{position:fixed;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,#fff6d8 0%,#ffd98a 45%,rgba(255,200,120,0) 70%);left:12%;top:60%;animation:arc 90s ease-in-out infinite alternate;filter:blur(1px)}
 @keyframes arc{0%{top:72%;left:8%}50%{top:14%;left:50%}100%{top:70%;left:88%}}
-.stars{position:fixed;inset:0;z-index:2;opacity:0;animation:night 90s ease-in-out infinite alternate}
+.stars{position:fixed;inset:0;opacity:0;animation:night 90s ease-in-out infinite alternate}
 @keyframes night{0%{opacity:.8}45%{opacity:0}100%{opacity:.7}}
 .star{position:absolute;width:2px;height:2px;background:#fff;border-radius:50%;animation:tw 3s infinite alternate}
 @keyframes tw{from{opacity:.2}to{opacity:1}}
-.cloud{position:fixed;z-index:2;background:rgba(255,255,255,.75);border-radius:100px;filter:blur(6px)}
+.cloud{position:fixed;background:rgba(255,255,255,.75);border-radius:100px;filter:blur(6px)}
 .cloud:before,.cloud:after{content:"";position:absolute;background:inherit;border-radius:50%}
 .c1{width:180px;height:46px;top:18%;animation:drift 70s linear infinite}
 .c2{width:120px;height:34px;top:30%;opacity:.6;animation:drift 110s linear infinite}
 .c3{width:220px;height:54px;top:10%;opacity:.5;animation:drift 95s linear infinite}
-.cloud:before{width:60%;height:160%;top:-60%;left:12%}
-.cloud:after{width:45%;height:150%;top:-55%;right:14%}
+.cloud:before{width:60%;height:160%;top:-60%;left:12%}.cloud:after{width:45%;height:150%;top:-55%;right:14%}
 @keyframes drift{from{left:-260px}to{left:110%}}
-.hills{position:fixed;z-index:2;bottom:0;left:0;right:0;height:34%}
-.palm{position:fixed;z-index:2;bottom:30%;font-size:70px;animation:sway 6s ease-in-out infinite alternate;filter:brightness(.25)}
+.hills{position:fixed;bottom:0;left:0;right:0;height:34%}
+.palm{position:fixed;bottom:30%;font-size:70px;animation:sway 6s ease-in-out infinite alternate;filter:brightness(.25)}
 @keyframes sway{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
-.firefly{position:fixed;z-index:2;width:4px;height:4px;border-radius:50%;background:#ffe9a8;box-shadow:0 0 8px 2px #ffe9a8;opacity:0;animation:fly 12s ease-in-out infinite}
+.firefly{position:fixed;width:4px;height:4px;border-radius:50%;background:#ffe9a8;box-shadow:0 0 8px 2px #ffe9a8;opacity:0;animation:fly 12s ease-in-out infinite}
 @keyframes fly{0%{opacity:0;transform:translate(0,0)}25%{opacity:.9}50%{transform:translate(40px,-30px)}75%{opacity:.6}100%{opacity:0;transform:translate(-20px,-60px)}}
-.card{position:fixed;z-index:3;left:50%;bottom:7%;transform:translateX(-50%);text-align:center;color:#fff;
-  background:rgba(6,16,28,.45);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:14px 26px;min-width:260px}
+.card{position:fixed;z-index:3;left:50%;bottom:7%;transform:translateX(-50%);text-align:center;color:#fff;background:rgba(6,16,28,.45);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:14px 26px;min-width:260px}
 .card img{width:60px;height:60px;border-radius:50%;margin-bottom:6px}
 .t{font-size:22px;font-weight:bold;color:#ffe9b8;text-shadow:0 2px 8px #000}
 .s{font-size:16px;color:#dfeafc;margin-top:4px;min-height:20px}
@@ -43,13 +41,16 @@ html,body{height:100%;overflow:hidden;font-family:system-ui,Tahoma,sans-serif;ba
 </style></head>
 <body>
 <div id="yt"></div>
-<div id="sky"></div>
-<div class="sun"></div>
-<div class="stars" id="stars"></div>
-<div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div>
-<svg class="hills" viewBox="0 0 1440 320" preserveAspectRatio="none"><path fill="#0a1a12" d="M0,180 C240,120 480,220 720,180 C960,140 1200,220 1440,170 L1440,320 L0,320 Z"></path><path fill="#06110b" d="M0,240 C300,200 600,280 900,240 C1140,210 1320,270 1440,240 L1440,320 L0,320 Z"></path></svg>
-<div class="palm" style="right:8%">🌴</div>
-<div class="palm" style="left:10%;animation-delay:1.5s">🌴</div>
+<div id="bg"></div>
+<div id="scene">
+  <div id="sky"></div>
+  <div class="sun"></div>
+  <div class="stars" id="stars"></div>
+  <div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div>
+  <svg class="hills" viewBox="0 0 1440 320" preserveAspectRatio="none"><path fill="#0a1a12" d="M0,180 C240,120 480,220 720,180 C960,140 1200,220 1440,170 L1440,320 L0,320 Z"></path><path fill="#06110b" d="M0,240 C300,200 600,280 900,240 C1140,210 1320,270 1440,240 L1440,320 L0,320 Z"></path></svg>
+  <div class="palm" style="right:8%">🌴</div>
+  <div class="palm" style="left:10%;animation-delay:1.5s">🌴</div>
+</div>
 
 <div class="card">
   <img src="https://ali1990132-ctrl.github.io/ASLive-new/logo.png" onerror="this.style.display='none'">
@@ -68,7 +69,15 @@ var now=document.getElementById('now'), tap=document.getElementById('tap'), a=do
 var VID="fCXxJezF8Xo", NAME="نامق مصطفى", apiReady=false, cfgReady=false, player=null, started=false;
 var FB=["https://Qurango.net/radio/mix","https://Qurango.net/radio/tarateel","https://backup.qurango.net/radio/mix"];
 
-// radio fallback if YouTube embedding is blocked
+function ytId(u){if(!u)return'';u=(''+u).trim();var m=u.match(/(?:v=|youtu\.be\/|\/embed\/|\/shorts\/|\/live\/)([\w-]{11})/);if(m)return m[1];if(/^[\w-]{11}$/.test(u))return u;return'';}
+
+// background nature video (optional): replaces the animated scene
+function setBg(bg){ if(!bg)return; var box=document.getElementById('bg'); var yid=ytId(bg);
+  if(yid){ box.innerHTML='<iframe src="https://www.youtube.com/embed/'+yid+'?autoplay=1&mute=1&loop=1&playlist='+yid+'&controls=0&modestbranding=1&playsinline=1&rel=0&iv_load_policy=3" allow="autoplay"></iframe>'; }
+  else { box.innerHTML='<video src="'+bg+'" autoplay muted loop playsinline></video>'; }
+  document.getElementById('scene').style.display='none'; box.style.display='block';
+}
+
 function radio(){ var qi=0; a.onerror=function(){ if(qi<FB.length){a.src=FB[qi++];a.play().catch(function(){});} else now.textContent="تعذّر تشغيل التلاوة"; };
   now.textContent=NAME+" — (إذاعة بديلة)"; a.src=FB[qi++]; a.play().catch(function(){ tap.style.display='flex'; }); }
 
@@ -79,12 +88,11 @@ function tryInit(){ if(!(apiReady&&cfgReady)||player) return;
       onStateChange:function(e){ if(e.data==1){started=true;tap.style.display='none';} },
       onError:function(){ if(!started){ try{player.destroy();}catch(x){} radio(); } }
     }});
-  setTimeout(function(){ if(!started){ // autoplay blocked or embed failed
-      if(player&&player.getPlayerState&&player.getPlayerState()!==1){ tap.style.display='flex'; } } },2500);
+  setTimeout(function(){ if(!started&&player&&player.getPlayerState&&player.getPlayerState()!==1){ tap.style.display='flex'; } },2500);
 }
 tap.addEventListener('click',function(){ tap.style.display='none'; try{ if(player){player.unMute();player.playVideo();} else a.play(); }catch(x){} });
 
 window.onYouTubeIframeAPIReady=function(){ apiReady=true; tryInit(); };
-fetch('quran.json?t='+Date.now()).then(function(r){return r.json()}).then(function(c){ if(c.v)VID=c.v; if(c.name){NAME=c.name;now.textContent="القارئ: "+c.name;} }).catch(function(){}).then(function(){ cfgReady=true; tryInit(); });
+fetch('quran.json?t='+Date.now()).then(function(r){return r.json()}).then(function(c){ if(c.v)VID=c.v; if(c.name){NAME=c.name;now.textContent="القارئ: "+c.name;} if(c.bg)setBg(c.bg); }).catch(function(){}).then(function(){ cfgReady=true; tryInit(); });
 var s2=document.createElement('script'); s2.src="https://www.youtube.com/iframe_api"; document.body.appendChild(s2);
 </script></body></html>
