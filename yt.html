@@ -4,7 +4,11 @@
 <style>html,body{margin:0;height:100%;background:#000}#p{position:fixed;top:0;left:0;right:0;bottom:0}iframe{width:100%;height:100%;border:0}</style></head>
 <body><div id="p"></div>
 <script>
-// plays one video in YouTube's own embedded player (nothing drawn over it)
+// plays a video, or a whole playlist (series), in YouTube's own embedded player
 var v=(location.search.match(/[?&]v=([\w-]{11})/)||[])[1];
-if(v){var f=document.createElement('iframe');f.src='https://www.youtube.com/embed/'+v+'?autoplay=1&playsinline=1&rel=0&modestbranding=1';f.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';f.allowFullscreen=true;document.getElementById('p').appendChild(f)}
+var list=(location.search.match(/[?&]list=([\w-]+)/)||[])[1];
+var src=null;
+if(list)      src='https://www.youtube.com/embed/videoseries?list='+list+'&autoplay=1&playsinline=1&rel=0&modestbranding=1';
+else if(v)    src='https://www.youtube.com/embed/'+v+'?autoplay=1&playsinline=1&rel=0&modestbranding=1';
+if(src){var f=document.createElement('iframe');f.src=src;f.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';f.allowFullscreen=true;document.getElementById('p').appendChild(f)}
 </script></body></html>
