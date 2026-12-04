@@ -34,7 +34,7 @@ button.g{background:var(--green)}button.r{background:var(--red)}button.o{backgro
 </head>
 <body>
 <header><h1>🛠️ لوحة تحكم A&S Live</h1><span id="state" class="hint"></span></header>
-<nav id="tabs" style="display:none;gap:8px;padding:10px 14px;flex-wrap:wrap"><button onclick="tab('app')" id="t_app">👑 أفلام VIP</button><button onclick="tab('push')" id="t_push">🔔 الإشعارات</button><button onclick="tab('req')" id="t_req">🎬 طلبات الأفلام</button><button onclick="tab('shop')" id="t_shop">🛒 المتجر</button><button onclick="tab('news')" id="t_news">📰 شريط الأخبار</button><button onclick="tab('promo')" id="t_promo">📢 الإعلان المنبثق</button><button onclick="tab('prices')" id="t_prices">💳 الأسعار والخصومات</button><button onclick="tab('matches')" id="t_matches">⚽ المباريات</button><button onclick="tab('gms')" id="t_gms">🎮 الألعاب</button><button onclick="tab('hl')" id="t_hl">🎬 مصادر الملخصات</button><button onclick="tab('comm')" id="t_comm">💬 إدارة المجتمع</button><button onclick="tab('ctrl')" id="t_ctrl">🎛️ الأقسام والطوارئ</button></nav>
+<nav id="tabs" style="display:none;gap:8px;padding:10px 14px;flex-wrap:wrap"><button onclick="tab('app')" id="t_app">👑 أفلام VIP</button><button onclick="tab('push')" id="t_push">🔔 الإشعارات</button><button onclick="tab('req')" id="t_req">🎬 طلبات الأفلام</button><button onclick="tab('shop')" id="t_shop">🛒 المتجر</button><button onclick="tab('news')" id="t_news">📰 شريط الأخبار</button><button onclick="tab('promo')" id="t_promo">📢 الإعلان المنبثق</button><button onclick="tab('prices')" id="t_prices">💳 الأسعار والخصومات</button><button onclick="tab('matches')" id="t_matches">⚽ المباريات</button><button onclick="tab('gms')" id="t_gms">🎮 الألعاب</button><button onclick="tab('hl')" id="t_hl">🎬 مصادر الملخصات</button><button onclick="tab('comm')" id="t_comm">💬 إدارة المجتمع</button><button onclick="tab('ctrl')" id="t_ctrl">🎛️ الأقسام والطوارئ</button><button onclick="tab('cat')" id="t_cat">🎞️ من السيرفر → VIP</button></nav>
 <main>
 <section id="login">
   <h2>🔑 الدخول</h2>
@@ -160,6 +160,17 @@ button.g{background:var(--green)}button.r{background:var(--red)}button.o{backgro
   <label style="margin-top:8px">رقم الدعم (واتساب)</label><input id="ctSupport" placeholder="07711608207">
   <label>رابط كروب الواتساب</label><input id="ctGroup" placeholder="https://chat.whatsapp.com/…">
   <p><button class="g" onclick="saveCtrl()">💾 حفظ ونشر</button></p>
+</section>
+</div>
+
+<div id="cat" class="pane" style="display:none">
+<section>
+  <h2>🎞️ محتوى السيرفر → أفلام حصرية (VIP)</h2>
+  <p class="hint">يختار من أفلام سيرفرك الموجودة ويضيفها لقسم VIP <b>بالإشارة للرقم بدون رفع</b>. تحتاج تضيف بيانات Xtream كـ GitHub Secrets (XTREAM_URL/USER/PASS) حتى يمتلئ.</p>
+  <p class="hint">⚠️ الإضافة لـVIP تخفيها بقسم VIP فقط داخل التطبيق — مو حصرية حقيقية على السيرفر. للحصرية الفعلية استخدم باقات (bouquets) البانل.</p>
+  <input id="catSearch" placeholder="بحث عن فلم…" oninput="renderCat()">
+  <p id="catState" class="hint"></p>
+  <div id="catList" class="list"></div>
 </section>
 </div>
 <div id="req" class="pane" style="display:none">
@@ -366,7 +377,7 @@ async function saveProd(){if(!shopLoaded){await loadShop()}const n=$('pn').value
   const p={id:old?old.id:'p'+Date.now().toString(36),n,cat:$('pc').value,price,img,d:$('pd').value.trim()};const o=num($('po').value);if(o>price)p.old=o;if($('px').checked)p.out=true;
   if(old)shop.products[i]=p;else shop.products.unshift(p);clearProd();renderShop();toast('⏳ جاري النشر…');await publishShop()}
 async function publishShop(){if(!shopLoaded)return fail('انتظر يتحمّل المتجر وحاول مرة ثانية');{shop.title=$('st').value.trim()||'المتجر';shop.cats=$('sc').value.split('\n').map(x=>x.trim()).filter(Boolean);shop.delivery=$('sd').value.trim();shop.wa=$('sw').value.trim();shop.note=$('sn').value.trim()}try{const f=await ghp('shop.json','GET');if(f)shopSha=f.sha;const r=await ghp('shop.json','PUT',{message:'shop: update',content:b64e(JSON.stringify(shop,null,1)),sha:shopSha||undefined,branch:'main'});shopSha=r.content.sha;dirty=false;toast('✅ انحفظ وانتشر! يطلع بالتطبيق خلال 5 دقائق تقريباً')}catch(e){fail('فشل النشر: '+e.message.slice(0,120))}}
-function tab(t){document.querySelectorAll('.pane').forEach(p=>p.style.display='none');document.getElementById(t).style.display='block';document.querySelectorAll('#tabs button').forEach(b=>b.classList.remove('g'));document.getElementById('t_'+t).classList.add('g');if(t==='push')loadPush();if(t==='req')loadReq();if(t==='shop')loadShop();if(t==='news')loadNews();if(t==='promo')loadPromo();if(t==='prices')loadPrices();if(t==='matches')loadMatches();if(t==='gms')loadGames();if(t==='hl')loadHl();if(t==='comm')loadComm();if(t==='ctrl')loadCtrl()}
+function tab(t){document.querySelectorAll('.pane').forEach(p=>p.style.display='none');document.getElementById(t).style.display='block';document.querySelectorAll('#tabs button').forEach(b=>b.classList.remove('g'));document.getElementById('t_'+t).classList.add('g');if(t==='push')loadPush();if(t==='req')loadReq();if(t==='shop')loadShop();if(t==='news')loadNews();if(t==='promo')loadPromo();if(t==='prices')loadPrices();if(t==='matches')loadMatches();if(t==='gms')loadGames();if(t==='hl')loadHl();if(t==='comm')loadComm();if(t==='ctrl')loadCtrl();if(t==='cat')loadCat()}
 
 let newsSha=null;
 async function loadNews(){try{const f=await ghp('news.json','GET');if(f){newsSha=f.sha;const n=JSON.parse(b64d(f.content));$('newsOn').checked=n.enabled!==false;$('newsList').value=(n.news||[]).join('\n')}}catch(e){toast('تعذر تحميل الأخبار')}}
@@ -466,6 +477,23 @@ async function saveCtrl(){try{
   const f=await ghp('control.json','GET');if(f)ctSha=f.sha;
   const r=await ghp('control.json','PUT',{message:'control: update',content:b64e(JSON.stringify(obj,null,1)),sha:ctSha||undefined,branch:'main'});ctSha=r.content.sha;ctRaw=obj;
   toast('✅ انحفظ — يبيّن عند الزبون لما يفتح التطبيق')}catch(e){toast('فشل: '+e.message.slice(0,80))}}
+
+// ---- محتوى السيرفر → VIP ----
+let catData={movies:[],cats:{},ready:false};
+async function loadCat(){try{const f=await ghp('catalog.json','GET');if(f)catData=JSON.parse(b64d(f.content))}catch(e){catData={movies:[]}}
+  $('catState').textContent=catData.ready?`عدد الأفلام: ${catData.count}`:(catData.note||'القائمة فارغة — أضف بيانات Xtream كـ Secrets وشغّل بوت catalog.');
+  renderCat()}
+function renderCat(){const q=($('catSearch').value||'').trim().toLowerCase();const ms=(catData.movies||[]);let shown=0,html='';
+  for(let i=0;i<ms.length&&shown<400;i++){const m=ms[i];if(q&&!(m.n||'').toLowerCase().includes(q))continue;
+    html+=`<div class="item"><img src="${esc(m.p||'')}" onerror="this.style.visibility='hidden'"><div class="t"><b>${esc(m.n)}</b><small>${esc(catData.cats[m.c]||'')}</small></div><button class="s g" onclick="addVipSrv('${esc(m.id)}','${esc((m.n||'').replace(/'/g,''))}','${esc(m.e||'mp4')}')">+ أضف لـVIP</button></div>`;shown++}
+  $('catList').innerHTML=html||'<p class=hint>ما كو نتائج</p>'}
+async function addVipSrv(id,name,ext){try{
+  const f=await gh('GET');if(f){sha=f.sha;data=JSON.parse(b64d(f.content))}
+  const ref='movie:'+id+'.'+ext;
+  if((data.items||[]).some(it=>dec(it.u)===ref))return toast('مضاف مسبقاً');
+  data.items=data.items||[];data.items.unshift({t:name||('فلم '+id),p:'',u:enc(ref),g:'',y:'',d:'',free:false});
+  const r=await gh('PUT',{message:'VIP: add server '+id,content:b64e(JSON.stringify(data,null,1)),sha:sha||undefined,branch:'main'});
+  sha=r.content.sha;toast('✅ انضاف لـVIP: '+(name||id))}catch(e){toast('فشل: '+e.message.slice(0,80))}}
 let push={items:[]},pushSha=null;
 async function loadPush(){try{const f=await ghp('notify.json','GET');if(f){pushSha=f.sha;push=JSON.parse(b64d(f.content))}}catch(e){toast('تعذر التحميل')}
   $('pushes').innerHTML=(push.items||[]).slice().reverse().map(p=>`<div class="item"><div class="t"><b>${esc(p.t)}</b><small>${esc(p.b)} • ${new Date(p.id).toLocaleString('ar-IQ')}</small></div></div>`).join('')||'<p class="hint">ما أرسلت إشعارات بعد.</p>'}

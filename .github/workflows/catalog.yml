@@ -1,0 +1,23 @@
+name: catalog
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: catalog
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/catalog.py
+        env:
+          XTREAM_URL: ${{ secrets.XTREAM_URL }}
+          XTREAM_USER: ${{ secrets.XTREAM_USER }}
+          XTREAM_PASS: ${{ secrets.XTREAM_PASS }}
+      - run: |
+          git config user.name "aslive-catalog-bot"
+          git config user.email "aslive-catalog-bot@users.noreply.github.com"
+          git add catalog.json
+          git diff --cached --quiet || (git commit -m "catalog: update" && git pull --rebase && git push)
