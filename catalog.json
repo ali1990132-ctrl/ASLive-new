@@ -2,5 +2,11 @@
 "ready": false,
 "movies": [],
 "cats": {},
-"count": 0
+"count": 0,
+"diag": {
+"url_set": true,
+"user_set": true,
+"pass_set": true
+},
+"note": "تعذّر الاتصال بالسيرفر (http://karaali.online:2052): HTTP Error 403: Forbidden"
 }
