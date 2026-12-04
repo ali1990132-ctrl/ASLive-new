@@ -462,7 +462,7 @@ function cBan(u){if(!confirm('حظر الناشر وحذف منشوراته؟'))
 function cUnban(u){soData.banned=(soData.banned||[]).filter(x=>x!==u);saveComm('social: unban')}
 
 // ---- التحكم بالأقسام + الطوارئ ----
-const SECS={matches:'المباريات',party:'مشاهدة سوا',social:'مشتركين A&S',shop:'المتجر',games:'الألعاب',pray:'مواقيت الصلاة',req:'اطلب فلم',kids:'قفل الأطفال'};
+const SECS={matches:'المباريات',party:'مشاهدة سوا',social:'مشتركين A&S',shop:'المتجر',games:'الألعاب',pray:'مواقيت الصلاة',req:'اطلب فلم',kids:'قفل الأطفال',quran_home:'🕋 شاشة القرآن عند فتح التطبيق'};
 let ctSha=null,ctRaw={};
 async function loadCtrl(){try{const f=await ghp('control.json','GET');if(f){ctSha=f.sha;ctRaw=JSON.parse(b64d(f.content))}}catch(e){ctRaw={}}
   const s=ctRaw.sections||{};
