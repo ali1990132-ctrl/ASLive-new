@@ -161,6 +161,14 @@ button.g{background:var(--green)}button.r{background:var(--red)}button.o{backgro
   <label>رابط كروب الواتساب</label><input id="ctGroup" placeholder="https://chat.whatsapp.com/…">
   <p><button class="g" onclick="saveCtrl()">💾 حفظ ونشر</button></p>
 </section>
+<section>
+  <h2>🕋 شاشة القرآن — القارئ</h2>
+  <p class="hint">غيّر قارئ شاشة القرآن بلصق رابط يوتيوب (فيديو أو تلاوة). يطبّق فوراً بدون تحديث تطبيق.</p>
+  <label>اسم القارئ</label><input id="qName" placeholder="نامق مصطفى">
+  <label>رابط يوتيوب للتلاوة</label><input id="qLink" placeholder="https://youtu.be/XXXXXXXXXXX">
+  <p id="qState" class="hint"></p>
+  <p><button class="g" onclick="saveQuran()">💾 حفظ ونشر القارئ</button></p>
+</section>
 </div>
 
 <div id="cat" class="pane" style="display:none">
@@ -377,7 +385,7 @@ async function saveProd(){if(!shopLoaded){await loadShop()}const n=$('pn').value
   const p={id:old?old.id:'p'+Date.now().toString(36),n,cat:$('pc').value,price,img,d:$('pd').value.trim()};const o=num($('po').value);if(o>price)p.old=o;if($('px').checked)p.out=true;
   if(old)shop.products[i]=p;else shop.products.unshift(p);clearProd();renderShop();toast('⏳ جاري النشر…');await publishShop()}
 async function publishShop(){if(!shopLoaded)return fail('انتظر يتحمّل المتجر وحاول مرة ثانية');{shop.title=$('st').value.trim()||'المتجر';shop.cats=$('sc').value.split('\n').map(x=>x.trim()).filter(Boolean);shop.delivery=$('sd').value.trim();shop.wa=$('sw').value.trim();shop.note=$('sn').value.trim()}try{const f=await ghp('shop.json','GET');if(f)shopSha=f.sha;const r=await ghp('shop.json','PUT',{message:'shop: update',content:b64e(JSON.stringify(shop,null,1)),sha:shopSha||undefined,branch:'main'});shopSha=r.content.sha;dirty=false;toast('✅ انحفظ وانتشر! يطلع بالتطبيق خلال 5 دقائق تقريباً')}catch(e){fail('فشل النشر: '+e.message.slice(0,120))}}
-function tab(t){document.querySelectorAll('.pane').forEach(p=>p.style.display='none');document.getElementById(t).style.display='block';document.querySelectorAll('#tabs button').forEach(b=>b.classList.remove('g'));document.getElementById('t_'+t).classList.add('g');if(t==='push')loadPush();if(t==='req')loadReq();if(t==='shop')loadShop();if(t==='news')loadNews();if(t==='promo')loadPromo();if(t==='prices')loadPrices();if(t==='matches')loadMatches();if(t==='gms')loadGames();if(t==='hl')loadHl();if(t==='comm')loadComm();if(t==='ctrl')loadCtrl();if(t==='cat')loadCat()}
+function tab(t){document.querySelectorAll('.pane').forEach(p=>p.style.display='none');document.getElementById(t).style.display='block';document.querySelectorAll('#tabs button').forEach(b=>b.classList.remove('g'));document.getElementById('t_'+t).classList.add('g');if(t==='push')loadPush();if(t==='req')loadReq();if(t==='shop')loadShop();if(t==='news')loadNews();if(t==='promo')loadPromo();if(t==='prices')loadPrices();if(t==='matches')loadMatches();if(t==='gms')loadGames();if(t==='hl')loadHl();if(t==='comm')loadComm();if(t==='ctrl')loadCtrl();if(t==='cat')loadCat();if(t==='ctrl')loadQuran()}
 
 let newsSha=null;
 async function loadNews(){try{const f=await ghp('news.json','GET');if(f){newsSha=f.sha;const n=JSON.parse(b64d(f.content));$('newsOn').checked=n.enabled!==false;$('newsList').value=(n.news||[]).join('\n')}}catch(e){toast('تعذر تحميل الأخبار')}}
@@ -477,6 +485,19 @@ async function saveCtrl(){try{
   const f=await ghp('control.json','GET');if(f)ctSha=f.sha;
   const r=await ghp('control.json','PUT',{message:'control: update',content:b64e(JSON.stringify(obj,null,1)),sha:ctSha||undefined,branch:'main'});ctSha=r.content.sha;ctRaw=obj;
   toast('✅ انحفظ — يبيّن عند الزبون لما يفتح التطبيق')}catch(e){toast('فشل: '+e.message.slice(0,80))}}
+
+// ---- شاشة القرآن: القارئ ----
+function ytId(u){if(!u)return'';u=u.trim();var m=u.match(/(?:v=|youtu\.be\/|\/embed\/|\/shorts\/|\/live\/)([\w-]{11})/);if(m)return m[1];if(/^[\w-]{11}$/.test(u))return u;return'';}
+let qSha=null;
+async function loadQuran(){try{const f=await ghp('quran.json','GET');if(f){qSha=f.sha;const q=JSON.parse(b64d(f.content));$('qName').value=q.name||'';$('qLink').value=q.v?('https://youtu.be/'+q.v):'';$('qState').textContent=q.v?('الحالي: '+q.v):'';}}catch(e){$('qState').textContent='ما كو ملف بعد — احفظ لإنشائه'}}
+async function saveQuran(){try{
+  const id=ytId($('qLink').value);
+  if(!id)return toast('رابط يوتيوب غير صحيح');
+  const obj={v:id,name:$('qName').value.trim()||'القرآن الكريم'};
+  const f=await ghp('quran.json','GET');if(f)qSha=f.sha;
+  const r=await ghp('quran.json','PUT',{message:'quran: reciter',content:b64e(JSON.stringify(obj)),sha:qSha||undefined,branch:'main'});qSha=r.content.sha;
+  $('qState').textContent='✅ الحالي: '+id;
+  toast('✅ انحفظ القارئ — يطبّق عند فتح الشاشة')}catch(e){toast('فشل: '+e.message.slice(0,80))}}
 
 // ---- محتوى السيرفر → VIP ----
 let catData={movies:[],cats:{},ready:false};
