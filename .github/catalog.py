@@ -9,11 +9,34 @@ PASS = os.environ.get("XTREAM_PASS", "").strip()
 MAX = 6000
 
 
+UAS = [
+    "IPTVSmartersPro",
+    "VLC/3.0.20 LibVLC/3.0.20",
+    "okhttp/4.9.3",
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36",
+    "Lavf/58.76.100",
+]
+GOOD_UA = [None]  # the first UA that worked
+
+
+def fetch(url):
+    uas = ([GOOD_UA[0]] if GOOD_UA[0] else []) + [u for u in UAS if u != GOOD_UA[0]]
+    last = None
+    for ua in uas:
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": ua})
+            with urllib.request.urlopen(req, timeout=90) as r:
+                data = r.read().decode("utf-8", "replace")
+            GOOD_UA[0] = ua
+            return data
+        except Exception as e:
+            last = e
+    raise last
+
+
 def api(action, extra=""):
     url = f"{BASE}/player_api.php?username={urllib.parse.quote(USER)}&password={urllib.parse.quote(PASS)}&action={action}{extra}"
-    req = urllib.request.Request(url, headers={"User-Agent": "aslive-catalog"})
-    with urllib.request.urlopen(req, timeout=90) as r:
-        return json.loads(r.read().decode("utf-8", "replace"))
+    return json.loads(fetch(url))
 
 
 def save(out):
@@ -35,6 +58,7 @@ def run():
     try:
         info = api("")
         ui = info.get("user_info", {}) if isinstance(info, dict) else {}
+        out["diag"]["ua"] = GOOD_UA[0]
         out["diag"]["auth"] = ui.get("auth")
         out["diag"]["status"] = ui.get("status")
         out["diag"]["active_cons"] = ui.get("active_cons")
