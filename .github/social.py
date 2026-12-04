@@ -8,9 +8,8 @@ MAX_POSTS = 200
 REPORTS_HIDE = 3           # auto-hide a post after this many distinct reports
 BLOCK = ["كلب", "حمار", "عرص", "منيوك", "قحبة", "شرموط", "خول", "زق", "طيز",
          "كس", "لوطي", "نجس", "منياك", "واطي"]
-# obvious spam / suspicious links
-SPAM = re.compile(r"(https?://\S+)", re.I)
-ALLOW_LINKS = ("ali1990132-ctrl.github.io", "youtube.com", "youtu.be")
+# links are not allowed at all in posts/comments
+LINK = re.compile(r"(https?://|www\.|t\.me/|wa\.me/|@[\w.]+|[\w-]+\.(com|net|org|io|me|tv|co|ly|info|link|xyz|ir|iq|ru|app|site|online|store|shop|click|vip|live|cc|biz))", re.I)
 
 
 def load():
@@ -42,13 +41,13 @@ def poll(since):
     return out
 
 
-def dirty(t):
-    t = (t or "").lower()
-    if any(w in t for w in BLOCK):
+def blocked(t):
+    """reject outright: profanity or any link."""
+    t = t or ""
+    if any(w in t.lower() for w in BLOCK):
         return True
-    for link in SPAM.findall(t):
-        if not any(d in link.lower() for d in ALLOW_LINKS):
-            return True          # unknown link -> hold for review
+    if LINK.search(t):
+        return True
     return False
 
 
@@ -82,12 +81,12 @@ def run():
         t = p.get("t")
         if t == "post":
             x = str(p.get("x", ""))[:500].strip()
-            if len(x) < 2:
-                continue
+            if len(x) < 2 or blocked(x):
+                continue          # links / profanity rejected outright
             pid = f"{m['time']}-{u[:4]}"
             posts.insert(0, {"id": pid, "u": u, "n": clean_name(p.get("n")),
                              "x": x, "t": m["time"], "l": 0, "lb": [], "c": [],
-                             "reports": [], "h": dirty(x)})
+                             "reports": [], "h": False})
         elif t == "like":
             po = find(posts, str(p.get("id", "")))
             if po and u not in po.get("lb", []):
@@ -96,7 +95,7 @@ def run():
         elif t == "comment":
             po = find(posts, str(p.get("id", "")))
             x = str(p.get("x", ""))[:300].strip()
-            if po and x and not dirty(x):
+            if po and x and not blocked(x):
                 po.setdefault("c", []).append({"u": u, "n": clean_name(p.get("n")),
                                                "x": x, "t": m["time"]})
                 po["c"] = po["c"][-100:]
