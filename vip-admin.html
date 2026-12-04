@@ -113,7 +113,7 @@ button.g{background:var(--green)}button.r{background:var(--red)}button.o{backgro
   <p class="hint" id="funame" style="margin:4px 0 0"></p>
   <label>أو الصق رابط مباشر (mp4 / m3u8)، أو فلم من سيرفرك بصيغة movie:12345.mkv</label>
   <input id="fu" placeholder="https://.../film.mp4">
-  <p class="hint">الفلم المرفوع ينحفظ بمساحة التطبيق على GitHub (لحد 2 گيگا للفلم) ويشتغل مباشرة بالتطبيق بدون سيرفر.</p>
+  <p class="hint">الفلم يرتفع لمساحتك على Bunny (تضبطها مرة وحدة بقسم «⚙️ إعداد رفع الأفلام» تحت)، ويشتغل مباشرة بالتطبيق. البوستر يرتفع مجاناً على GitHub.</p>
   <div class="row">
     <div><label>السنة</label><input id="fy" placeholder="2026"></div>
     <div><label>النوع</label><input id="fg" placeholder="أكشن، دراما…"></div>
@@ -133,6 +133,41 @@ button.g{background:var(--green)}button.r{background:var(--red)}button.o{backgro
   <p class="hint">إذا المشترك موجود، المدة تنضاف على الباقي من اشتراكه.</p>
   <p><button class="g" onclick="addSub()">👑 تفعيل VIP</button></p>
   <div id="subs" class="list"></div>
+</section>
+
+<section id="bunnybox">
+  <h2>⚙️ إعداد رفع الأفلام (Bunny)</h2>
+  <p class="hint">مساحة رفع الأفلام تحتاج حساب <b>Bunny.net</b> (رخيص: تقريباً سنت لكل گيگا). تضبطه مرة وحدة وينحفظ بهذا المتصفح فقط.</p>
+  <details style="margin:6px 0 10px"><summary style="cursor:pointer;color:#67e8f9">📋 خطوات الإعداد (اضغط)</summary>
+  <ol class="hint" style="line-height:1.9;padding-inline-start:18px">
+    <li>افتح <b>bunny.net</b> وسجّل حساب.</li>
+    <li>من <b>Storage</b> اضغط <b>Add Storage Zone</b>، سمّه (مثلاً aslive)، واختار أقرب منطقة إلك.</li>
+    <li>افتح المخزن ← <b>FTP & API Access</b>: انسخ <b>Password</b> و اسم المنطقة (الـ Hostname مثل storage.bunnycdn.com).</li>
+    <li>من <b>CDN</b> اضغط <b>Add Pull Zone</b>، واربطه بنفس المخزن (Origin Type = Storage Zone). راح ياخذ رابط مثل <b>aslive.b-cdn.net</b>.</li>
+    <li>احط القيم بالخانات تحت واضغط حفظ.</li>
+  </ol></details>
+  <div class="row">
+    <div><label>منطقة التخزين (Storage Hostname)</label>
+      <select id="bep">
+        <option value="storage.bunnycdn.com">الرئيسية — أوروبا (storage.bunnycdn.com)</option>
+        <option value="uk.storage.bunnycdn.com">بريطانيا (uk)</option>
+        <option value="se.storage.bunnycdn.com">السويد (se)</option>
+        <option value="ny.storage.bunnycdn.com">أمريكا شرق (ny)</option>
+        <option value="la.storage.bunnycdn.com">أمريكا غرب (la)</option>
+        <option value="sg.storage.bunnycdn.com">سنغافورة (sg)</option>
+        <option value="syd.storage.bunnycdn.com">أستراليا (syd)</option>
+        <option value="jh.storage.bunnycdn.com">جنوب أفريقيا (jh)</option>
+        <option value="br.storage.bunnycdn.com">البرازيل (br)</option>
+      </select>
+    </div>
+    <div><label>اسم مخزن التخزين (Storage Zone)</label><input id="bzone" placeholder="aslive"></div>
+  </div>
+  <div class="row">
+    <div><label>كلمة مرور التخزين (Password)</label><input id="bkey" type="password" placeholder="من FTP & API Access"></div>
+    <div><label>رابط النطاق (Pull Zone Hostname)</label><input id="bhost" placeholder="aslive.b-cdn.net"></div>
+  </div>
+  <p><button class="g" onclick="saveBunny()">💾 حفظ الإعدادات</button> <button onclick="testBunny()">🧪 اختبار الرفع</button></p>
+  <p class="hint" id="bstate"></p>
 </section>
 
 <section>
@@ -169,32 +204,29 @@ async function ghp(path,method,body){
   return r.json();
 }
 function gh(method,body){return ghp(PATH,method,body)}
-let vipRelId=null;
-async function ensureRelease(){
-  if(vipRelId)return vipRelId;
-  let r=await fetch(`https://api.github.com/repos/${REPO}/releases/tags/vip-media`,{headers:{Authorization:'Bearer '+localStorage.vipTok,Accept:'application/vnd.github+json'}});
-  if(r.status===404){
-    r=await fetch(`https://api.github.com/repos/${REPO}/releases`,{method:'POST',headers:{Authorization:'Bearer '+localStorage.vipTok,Accept:'application/vnd.github+json'},body:JSON.stringify({tag_name:'vip-media',name:'A&S Media',prerelease:true,body:'ملفات الأفلام الحصرية'})});
-  }
-  if(!r.ok)throw new Error('release '+r.status+' '+(await r.text()).slice(0,100));
-  return vipRelId=(await r.json()).id;
-}
-function uploadRelease(file){
-  return new Promise(async(resolve,reject)=>{
-    try{
-      const id=await ensureRelease();
-      const ext=(String(file.name).match(/\.[a-z0-9]+$/i)||['.mp4'])[0].toLowerCase();
-      const name='vip_'+Date.now().toString(36)+ext;
-      const xhr=new XMLHttpRequest();
-      xhr.open('POST',`https://uploads.github.com/repos/${REPO}/releases/${id}/assets?name=${encodeURIComponent(name)}`);
-      xhr.setRequestHeader('Authorization','Bearer '+localStorage.vipTok);
-      xhr.setRequestHeader('Content-Type',file.type||'application/octet-stream');
-      xhr.upload.onprogress=e=>{if(e.lengthComputable)toast('⏳ رفع الفلم '+Math.round(e.loaded/e.total*100)+'% — لا تسكّر الصفحة')};
-      xhr.onload=()=>{try{const j=JSON.parse(xhr.responseText);if(xhr.status>=200&&xhr.status<300&&j.browser_download_url)resolve(j.browser_download_url);else reject(new Error((j.errors&&j.errors[0]&&j.errors[0].code==='already_exists'?'نفس الاسم موجود، جرّب مرة ثانية':('رفع '+xhr.status+' '+(xhr.responseText||'').slice(0,120)))))}catch(e){reject(new Error('رفع '+xhr.status))}};
-      xhr.onerror=()=>reject(new Error('انقطع الاتصال أثناء الرفع'));
-      xhr.send(file);
-    }catch(e){reject(e)}
+function bunnyCfg(){return{ep:localStorage.bunnyEp||'storage.bunnycdn.com',z:localStorage.bunnyZone||'',k:localStorage.bunnyKey||'',host:(localStorage.bunnyHost||'').replace(/^https?:\/\//,'').replace(/\/+$/,'')};}
+function loadBunny(){const c=bunnyCfg();if($('bep'))$('bep').value=c.ep;if($('bzone'))$('bzone').value=c.z;if($('bkey'))$('bkey').value=c.k;if($('bhost'))$('bhost').value=c.host;if($('bstate'))$('bstate').textContent=c.z&&c.k&&c.host?'✅ Bunny مضبوط':'⚠️ ما ضبطت Bunny بعد — الرفع ما يشتغل بدونه';}
+function saveBunny(){localStorage.bunnyEp=$('bep').value;localStorage.bunnyZone=$('bzone').value.trim();localStorage.bunnyKey=$('bkey').value.trim();localStorage.bunnyHost=$('bhost').value.trim().replace(/^https?:\/\//,'').replace(/\/+$/,'');loadBunny();toast('✅ انحفظت إعدادات Bunny');}
+function bunnyUpload(file,onName){
+  const c=bunnyCfg();
+  if(!c.z||!c.k||!c.host)return Promise.reject(new Error('ما ضبطت إعدادات Bunny — افتح «⚙️ إعداد رفع الأفلام»'));
+  const ext=(String(file.name).match(/\.[a-z0-9]+$/i)||['.mp4'])[0].toLowerCase();
+  const name=(onName||'vip')+'_'+Date.now().toString(36)+ext;
+  return new Promise((resolve,reject)=>{
+    const xhr=new XMLHttpRequest();
+    xhr.open('PUT',`https://${c.ep}/${c.z}/aslive/${name}`);
+    xhr.setRequestHeader('AccessKey',c.k);
+    xhr.setRequestHeader('Content-Type','application/octet-stream');
+    xhr.upload.onprogress=e=>{if(e.lengthComputable)toast('⏳ رفع الفلم '+Math.round(e.loaded/e.total*100)+'% — لا تسكّر الصفحة');};
+    xhr.onload=()=>{(xhr.status>=200&&xhr.status<300)?resolve(`https://${c.host}/aslive/${name}`):reject(new Error('Bunny رفض الرفع ('+xhr.status+') — تأكد من اسم المخزن وكلمة المرور'));};
+    xhr.onerror=()=>reject(new Error('انقطع الاتصال — تأكد من إعدادات Bunny والنت'));
+    xhr.send(file);
   });
+}
+async function testBunny(){
+  try{saveBunny();const b=new Blob([new Uint8Array(1024)],{type:'application/octet-stream'});b.name='test.bin';
+    const u=await bunnyUpload(b,'test');toast('✅ نجح الرفع التجريبي');$('bstate').textContent='✅ Bunny يشتغل — جرّبت الرفع بنجاح';
+  }catch(e){fail('فشل الاختبار: '+e.message.slice(0,140));}
 }
 async function uploadImg(file){
   const img=new Image();img.src=URL.createObjectURL(file);
@@ -274,7 +306,7 @@ async function saveItem(){
   try{
     if(btn){btn.disabled=true;btn.textContent='⏳ جاري الرفع…'}
     if(pf){toast('⏳ رفع البوستر…');p=await uploadImg(pf);}
-    if(vf){toast('⏳ رفع الفلم… لا تسكّر الصفحة');src=await uploadRelease(vf);}
+    if(vf){toast('⏳ رفع الفلم… لا تسكّر الصفحة');src=await bunnyUpload(vf);}
   }catch(e){if(btn){btn.disabled=false;btn.textContent='💾 حفظ ونشر الفلم'}return fail('فشل الرفع: '+e.message.slice(0,140))}
   if(btn){btn.disabled=false;btn.textContent='💾 حفظ ونشر الفلم'}
   if(!src)return fail('ارفع الفلم من جهازك أو الصق رابط الفلم');
@@ -313,6 +345,7 @@ if(localStorage.vipTok)start();
 
 if($('fpf'))$('fpf').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const u=URL.createObjectURL(f);$('fpv').src=u;$('fpv').style.display='block'}catch(_){}}
 if($('fuf'))$('fuf').onchange=e=>{const f=e.target.files[0];$('funame').textContent=f?('📁 '+f.name+' ('+(f.size/1048576).toFixed(1)+' ميگا)'):''}
+try{loadBunny()}catch(_){}
 </script>
 </body>
 </html>
