@@ -34,7 +34,7 @@ button.g{background:var(--green)}button.r{background:var(--red)}button.o{backgro
 </head>
 <body>
 <header><h1>🛠️ لوحة تحكم A&S Live</h1><span id="state" class="hint"></span></header>
-<nav id="tabs" style="display:none;gap:8px;padding:10px 14px;flex-wrap:wrap"><button onclick="tab('app')" id="t_app">👑 أفلام VIP</button><button onclick="tab('push')" id="t_push">🔔 الإشعارات</button><button onclick="tab('req')" id="t_req">🎬 طلبات الأفلام</button><button onclick="tab('shop')" id="t_shop">🛒 المتجر</button><button onclick="tab('news')" id="t_news">📰 شريط الأخبار</button><button onclick="tab('promo')" id="t_promo">📢 الإعلان المنبثق</button></nav>
+<nav id="tabs" style="display:none;gap:8px;padding:10px 14px;flex-wrap:wrap"><button onclick="tab('app')" id="t_app">👑 أفلام VIP</button><button onclick="tab('push')" id="t_push">🔔 الإشعارات</button><button onclick="tab('req')" id="t_req">🎬 طلبات الأفلام</button><button onclick="tab('shop')" id="t_shop">🛒 المتجر</button><button onclick="tab('news')" id="t_news">📰 شريط الأخبار</button><button onclick="tab('promo')" id="t_promo">📢 الإعلان المنبثق</button><button onclick="tab('prices')" id="t_prices">💳 الأسعار والخصومات</button><button onclick="tab('matches')" id="t_matches">⚽ المباريات</button><button onclick="tab('gms')" id="t_gms">🎮 الألعاب</button><button onclick="tab('hl')" id="t_hl">🎬 مصادر الملخصات</button><button onclick="tab('comm')" id="t_comm">💬 إدارة المجتمع</button></nav>
 <main>
 <section id="login">
   <h2>🔑 الدخول</h2>
@@ -84,6 +84,63 @@ button.g{background:var(--green)}button.r{background:var(--red)}button.o{backgro
     <div><label><input type="checkbox" id="promoHide"> يختفي بعد ما ينضم</label></div>
   </div>
   <p><button class="g" onclick="savePromo()">💾 حفظ ونشر الإعلان</button></p>
+</section>
+</div>
+
+<div id="prices" class="pane" style="display:none">
+<section>
+  <h2>💳 الأسعار والخصومات</h2>
+  <label>الباقات (كل سطر: الاسم | السعر)</label>
+  <textarea id="prPlans" rows="6" placeholder="شهر واحد | 5,000&#10;3 أشهر | 10,000"></textarea>
+  <label>طرق الدفع (كل طريقة بسطر)</label>
+  <textarea id="prPay" rows="4" placeholder="زين كاش&#10;كرت آسيا"></textarea>
+  <label>أكواد الخصم (كل سطر: الكود | المبلغ | الباقات بينها فاصلة | عدد الأجهزة)</label>
+  <p class="hint">مثال: AS5000 | 5000 | 6 أشهر,سنة كاملة | 100 — خلّي الباقات فاضية حتى ينطبق على الكل.</p>
+  <textarea id="prDisc" rows="4" placeholder="AS5000 | 5000 | 6 أشهر,سنة كاملة | 100"></textarea>
+  <p><button class="g" onclick="savePrices()">💾 حفظ ونشر الأسعار</button></p>
+</section>
+</div>
+
+<div id="matches" class="pane" style="display:none">
+<section>
+  <h2>⚽ المباريات — ترجمة أسماء الفرق</h2>
+  <p class="hint">المباريات تنجلب تلقائياً. هنا تضيف ترجمة أسماء الفرق اللي تطلع إنگليزي. كل سطر: الاسم الإنگليزي | العربي</p>
+  <textarea id="mtTeams" rows="10" placeholder="Al Zawraa | الزوراء&#10;Al Shorta | الشرطة"></textarea>
+  <p><button class="g" onclick="saveMatches()">💾 حفظ الترجمات</button></p>
+</section>
+</div>
+
+<div id="gms" class="pane" style="display:none">
+<section>
+  <h2>🎮 الألعاب</h2>
+  <label>رقم ناشر GamePix (sid) — لأرباح الإعلانات</label>
+  <input id="gmSid" placeholder="1">
+  <label>الألعاب (كل سطر: العنوان | التصنيف | رابط الصورة | رابط اللعبة)</label>
+  <textarea id="gmList" rows="10" placeholder="لعبة | أكشن | https://img… | https://play.gamepix.com/…/embed?sid=1"></textarea>
+  <p><button class="g" onclick="saveGames()">💾 حفظ ونشر الألعاب</button></p>
+</section>
+</div>
+
+<div id="hl" class="pane" style="display:none">
+<section>
+  <h2>🎬 مصادر الملخصات</h2>
+  <p class="hint">قنوات يوتيوب الرسمية اللي تنسحب منها الملخصات. كل سطر: @المعرّف | اسم الدوري</p>
+  <textarea id="hlList" rows="10" placeholder="@LaLiga | الدوري الإسباني&#10;@premierleague | الدوري الإنجليزي"></textarea>
+  <p><button class="g" onclick="saveHl()">💾 حفظ ونشر المصادر</button></p>
+</section>
+</div>
+
+<div id="comm" class="pane" style="display:none">
+<section>
+  <h2>💬 إدارة مجتمع مشتركين A&S</h2>
+  <div style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0">
+    <button onclick="cTab('rev')" id="c_rev">🕵️ قيد المراجعة (<span id="cn_rev">0</span>)</button>
+    <button onclick="cTab('rep')" id="c_rep">🚩 بلاغات (<span id="cn_rep">0</span>)</button>
+    <button onclick="cTab('all')" id="c_all">📋 الكل (<span id="cn_all">0</span>)</button>
+    <button onclick="cTab('ban')" id="c_ban">⛔ المحظورين (<span id="cn_ban">0</span>)</button>
+    <button class="g" onclick="loadComm()">🔄 تحديث</button>
+  </div>
+  <div id="commList" class="list"></div>
 </section>
 </div>
 <div id="req" class="pane" style="display:none">
@@ -290,7 +347,7 @@ async function saveProd(){if(!shopLoaded){await loadShop()}const n=$('pn').value
   const p={id:old?old.id:'p'+Date.now().toString(36),n,cat:$('pc').value,price,img,d:$('pd').value.trim()};const o=num($('po').value);if(o>price)p.old=o;if($('px').checked)p.out=true;
   if(old)shop.products[i]=p;else shop.products.unshift(p);clearProd();renderShop();toast('⏳ جاري النشر…');await publishShop()}
 async function publishShop(){if(!shopLoaded)return fail('انتظر يتحمّل المتجر وحاول مرة ثانية');{shop.title=$('st').value.trim()||'المتجر';shop.cats=$('sc').value.split('\n').map(x=>x.trim()).filter(Boolean);shop.delivery=$('sd').value.trim();shop.wa=$('sw').value.trim();shop.note=$('sn').value.trim()}try{const f=await ghp('shop.json','GET');if(f)shopSha=f.sha;const r=await ghp('shop.json','PUT',{message:'shop: update',content:b64e(JSON.stringify(shop,null,1)),sha:shopSha||undefined,branch:'main'});shopSha=r.content.sha;dirty=false;toast('✅ انحفظ وانتشر! يطلع بالتطبيق خلال 5 دقائق تقريباً')}catch(e){fail('فشل النشر: '+e.message.slice(0,120))}}
-function tab(t){document.querySelectorAll('.pane').forEach(p=>p.style.display='none');document.getElementById(t).style.display='block';document.querySelectorAll('#tabs button').forEach(b=>b.classList.remove('g'));document.getElementById('t_'+t).classList.add('g');if(t==='push')loadPush();if(t==='req')loadReq();if(t==='shop')loadShop();if(t==='news')loadNews();if(t==='promo')loadPromo()}
+function tab(t){document.querySelectorAll('.pane').forEach(p=>p.style.display='none');document.getElementById(t).style.display='block';document.querySelectorAll('#tabs button').forEach(b=>b.classList.remove('g'));document.getElementById('t_'+t).classList.add('g');if(t==='push')loadPush();if(t==='req')loadReq();if(t==='shop')loadShop();if(t==='news')loadNews();if(t==='promo')loadPromo();if(t==='prices')loadPrices();if(t==='matches')loadMatches();if(t==='gms')loadGames();if(t==='hl')loadHl();if(t==='comm')loadComm()}
 
 let newsSha=null;
 async function loadNews(){try{const f=await ghp('news.json','GET');if(f){newsSha=f.sha;const n=JSON.parse(b64d(f.content));$('newsOn').checked=n.enabled!==false;$('newsList').value=(n.news||[]).join('\n')}}catch(e){toast('تعذر تحميل الأخبار')}}
@@ -305,6 +362,74 @@ async function savePromo(){try{const obj={enabled:$('promoOn').checked,version:p
   const f=await ghp('promo.json','GET');if(f)promoSha=f.sha;
   const r=await ghp('promo.json','PUT',{message:'promo: update',content:b64e(JSON.stringify(obj,null,2)),sha:promoSha||undefined,branch:'main'});promoSha=r.content.sha;promoVer=obj.version;
   toast('✅ انحفظ ونشر الإعلان — راح يظهر من جديد للكل')}catch(e){toast('فشل: '+e.message.slice(0,80))}}
+
+// ---- الأسعار والخصومات ----
+let prSha=null;
+async function loadPrices(){try{const f=await ghp('prices.json','GET');if(f){prSha=f.sha;const p=JSON.parse(b64d(f.content));
+  $('prPlans').value=(p.plans||[]).map(x=>`${x.name} | ${x.price}`).join('\n');
+  $('prPay').value=(p.payment||[]).join('\n');
+  $('prDisc').value=Object.entries(p.discounts||{}).map(([k,v])=>`${k} | ${v.amount||v.percent||0} | ${(v.plans||[]).join(',')} | ${v.max_devices||0}`).join('\n');
+}}catch(e){toast('تعذر التحميل')}}
+async function savePrices(){try{
+  const plans=$('prPlans').value.split('\n').map(l=>l.split('|').map(x=>x.trim())).filter(a=>a[0]).map(a=>({name:a[0],price:a[1]||''}));
+  const payment=$('prPay').value.split('\n').map(x=>x.trim()).filter(Boolean);
+  const discounts={};$('prDisc').value.split('\n').map(l=>l.split('|').map(x=>x.trim())).filter(a=>a[0]).forEach(a=>{discounts[a[0]]={amount:+a[1]||0,plans:(a[2]||'').split(',').map(x=>x.trim()).filter(Boolean),max_devices:+a[3]||0}});
+  const obj={plans,payment,discounts};
+  const f=await ghp('prices.json','GET');if(f)prSha=f.sha;
+  const r=await ghp('prices.json','PUT',{message:'prices: update',content:b64e(JSON.stringify(obj,null,2)),sha:prSha||undefined,branch:'main'});prSha=r.content.sha;
+  toast('✅ انحفظت الأسعار')}catch(e){toast('فشل: '+e.message.slice(0,80))}}
+
+// ---- المباريات: ترجمة الفرق ----
+let mtSha=null,mtRaw={};
+async function loadMatches(){try{const f=await ghp('football.json','GET');if(f){mtSha=f.sha;mtRaw=JSON.parse(b64d(f.content));
+  $('mtTeams').value=Object.entries(mtRaw.teams||{}).map(([e,a])=>`${e} | ${a}`).join('\n');
+}}catch(e){toast('تعذر التحميل')}}
+async function saveMatches(){try{const teams={};$('mtTeams').value.split('\n').map(l=>l.split('|').map(x=>x.trim())).filter(a=>a[0]&&a[1]).forEach(a=>{teams[a[0]]=a[1]});
+  mtRaw.teams=teams;
+  const f=await ghp('football.json','GET');if(f)mtSha=f.sha;
+  const r=await ghp('football.json','PUT',{message:'football: teams',content:b64e(JSON.stringify(mtRaw,null,2)),sha:mtSha||undefined,branch:'main'});mtSha=r.content.sha;
+  toast('✅ انحفظت الترجمات')}catch(e){toast('فشل: '+e.message.slice(0,80))}}
+
+// ---- الألعاب ----
+let gmSha=null,gmRaw={};
+async function loadGames(){try{const f=await ghp('games.json','GET');if(f){gmSha=f.sha;gmRaw=JSON.parse(b64d(f.content));
+  $('gmSid').value=gmRaw.gamepix_sid||'1';
+  $('gmList').value=(gmRaw.online||[]).map(x=>`${x.t} | ${x.g||''} | ${x.img||''} | ${x.url||''}`).join('\n');
+}}catch(e){toast('تعذر التحميل')}}
+async function saveGames(){try{
+  const online=$('gmList').value.split('\n').map(l=>l.split('|').map(x=>x.trim())).filter(a=>a[0]).map(a=>({t:a[0],g:a[1]||'',img:a[2]||'',url:a[3]||''}));
+  gmRaw.gamepix_sid=$('gmSid').value.trim()||'1';gmRaw.online=online;
+  const f=await ghp('games.json','GET');if(f)gmSha=f.sha;
+  const r=await ghp('games.json','PUT',{message:'games: update',content:b64e(JSON.stringify(gmRaw,null,1)),sha:gmSha||undefined,branch:'main'});gmSha=r.content.sha;
+  toast('✅ انحفظت الألعاب')}catch(e){toast('فشل: '+e.message.slice(0,80))}}
+
+// ---- مصادر الملخصات ----
+let hlSha=null;
+async function loadHl(){try{const f=await ghp('highlights_channels.json','GET');if(f){hlSha=f.sha;const a=JSON.parse(b64d(f.content));
+  $('hlList').value=a.map(x=>`${x.h} | ${x.lg}`).join('\n');
+}}catch(e){toast('تعذر التحميل')}}
+async function saveHl(){try{const arr=$('hlList').value.split('\n').map(l=>l.split('|').map(x=>x.trim())).filter(a=>a[0]).map(a=>({h:a[0],lg:a[1]||''}));
+  const f=await ghp('highlights_channels.json','GET');if(f)hlSha=f.sha;
+  const r=await ghp('highlights_channels.json','PUT',{message:'highlights channels',content:b64e(JSON.stringify(arr,null,1)),sha:hlSha||undefined,branch:'main'});hlSha=r.content.sha;
+  toast('✅ انحفظت المصادر')}catch(e){toast('فشل: '+e.message.slice(0,80))}}
+
+// ---- إدارة المجتمع ----
+let soData={posts:[],banned:[]},soSha=null,soCur='rev';
+async function ghSocial(method,body){const r=await fetch(`https://api.github.com/repos/${REPO}/contents/social.json`+(method==='GET'?'?ref=main&t='+Date.now():''),{method,headers:{Authorization:'Bearer '+localStorage.vipTok,Accept:'application/vnd.github+json'},body:body?JSON.stringify(body):undefined});if(!r.ok)throw new Error(r.status);return r.json()}
+async function loadComm(){try{const f=await ghSocial('GET');soSha=f.sha;soData=JSON.parse(b64d(f.content));renderComm()}catch(e){toast('تعذر تحميل المجتمع')}}
+async function saveComm(msg){try{const f=await ghSocial('GET');soSha=f.sha;const r=await ghSocial('PUT',{message:msg,content:b64e(JSON.stringify(soData,null,1)),sha:soSha,branch:'main'});soSha=r.content.sha;renderComm()}catch(e){toast('فشل: '+e.message.slice(0,60))}}
+function cTab(t){soCur=t;['rev','rep','all','ban'].forEach(x=>$('c_'+x).classList.toggle('g',x===t));renderComm()}
+function findP(id){return (soData.posts||[]).find(p=>p.id===id)}
+function renderComm(){const posts=soData.posts||[],banned=soData.banned||[];const rev=posts.filter(p=>p.h),rep=posts.filter(p=>(p.reports||[]).length>0);
+  $('cn_rev').textContent=rev.length;$('cn_rep').textContent=rep.length;$('cn_all').textContent=posts.length;$('cn_ban').textContent=banned.length;
+  const card=p=>`<div class="item"><div class="t"><b>${esc(p.n)} ${p.h?'<span class="tag x">مخفي</span>':''} ${(p.reports||[]).length?'🚩'+p.reports.length:''}</b><small>${esc(p.x)}</small></div><div>${p.h?`<button class="s g" onclick="cApprove('${p.id}')">موافقة</button>`:`<button class="s" onclick="cHide('${p.id}')">إخفاء</button>`}<button class="s r" onclick="cDel('${p.id}')">حذف</button><button class="s r" onclick="cBan('${p.u}')">حظر</button></div></div>`;
+  let html='';if(soCur==='rev')html=rev.map(card).join('')||'<p class=hint>ما كو قيد المراجعة 👌</p>';else if(soCur==='rep')html=rep.map(card).join('')||'<p class=hint>ما كو بلاغات</p>';else if(soCur==='all')html=posts.map(card).join('')||'<p class=hint>ما كو منشورات</p>';else html=banned.map(u=>`<div class="item"><span>${u}</span><button class="s g" onclick="cUnban('${u}')">رفع الحظر</button></div>`).join('')||'<p class=hint>ما كو محظورين</p>';
+  $('commList').innerHTML=html}
+function cApprove(id){const p=findP(id);if(p){p.h=false;p.reports=[];saveComm('social: approve')}}
+function cHide(id){const p=findP(id);if(p){p.h=true;saveComm('social: hide')}}
+function cDel(id){if(!confirm('حذف المنشور؟'))return;soData.posts=(soData.posts||[]).filter(p=>p.id!==id);saveComm('social: delete')}
+function cBan(u){if(!confirm('حظر الناشر وحذف منشوراته؟'))return;if(!(soData.banned||[]).includes(u))(soData.banned=soData.banned||[]).push(u);soData.posts=(soData.posts||[]).filter(p=>p.u!==u);saveComm('social: ban')}
+function cUnban(u){soData.banned=(soData.banned||[]).filter(x=>x!==u);saveComm('social: unban')}
 let push={items:[]},pushSha=null;
 async function loadPush(){try{const f=await ghp('notify.json','GET');if(f){pushSha=f.sha;push=JSON.parse(b64d(f.content))}}catch(e){toast('تعذر التحميل')}
   $('pushes').innerHTML=(push.items||[]).slice().reverse().map(p=>`<div class="item"><div class="t"><b>${esc(p.t)}</b><small>${esc(p.b)} • ${new Date(p.id).toLocaleString('ar-IQ')}</small></div></div>`).join('')||'<p class="hint">ما أرسلت إشعارات بعد.</p>'}
