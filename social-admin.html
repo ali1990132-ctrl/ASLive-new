@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>إدارة مشتركين A&S</title>
+<style>
+:root{color-scheme:dark}
+body{font-family:system-ui,Segoe UI,Tahoma,sans-serif;background:#0b1430;color:#e6eef8;margin:0;padding:14px;max-width:820px;margin:auto}
+h2{color:#36c5f0}
+input,button,textarea{font:inherit}
+input{width:100%;box-sizing:border-box;padding:10px;border-radius:10px;border:1px solid #334155;background:#0f1d3d;color:#fff;margin:6px 0}
+button{padding:9px 14px;border:0;border-radius:10px;background:#1e5bb8;color:#fff;cursor:pointer;margin:2px}
+button.g{background:#1e8e5b}button.r{background:#b3261e}button.w{background:#24365e}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.tabs button{background:#24365e}.tabs button.on{background:#36c5f0;color:#06223a}
+.card{background:#14223f;border:1px solid #243b5e;border-radius:12px;padding:12px;margin:8px 0}
+.card.hid{border-color:#b3261e;background:#2a1420}
+.meta{color:#9fc2e8;font-size:13px;margin-bottom:4px}
+.hint{color:#9fb0c8;font-size:12px}
+.badge{background:#36c5f0;color:#06223a;border-radius:8px;padding:1px 6px;font-size:11px}
+.cmt{border-top:1px solid #243b5e;margin-top:6px;padding-top:6px;font-size:13px;color:#cfe0f5}
+</style></head>
+<body>
+<h2>💬 إدارة مجتمع مشتركين A&S</h2>
+<p class="hint">تحتاج مفتاح GitHub (Fine-grained token بصلاحية Contents: Read and write على مستودع ASLive-new).</p>
+<input id="tok" type="password" placeholder="الصق مفتاح GitHub هنا" oninput="localStorage.vipTok=this.value">
+<button class="g" onclick="load()">تحميل / تحديث</button>
+<span id="st" class="hint"></span>
+
+<div class="tabs">
+  <button id="t_rev" class="on" onclick="tab('rev')">🕵️ قيد المراجعة (<span id="n_rev">0</span>)</button>
+  <button id="t_rep" onclick="tab('rep')">🚩 مبلّغ عنها (<span id="n_rep">0</span>)</button>
+  <button id="t_all" onclick="tab('all')">📋 كل المنشورات (<span id="n_all">0</span>)</button>
+  <button id="t_ban" onclick="tab('ban')">⛔ المحظورين (<span id="n_ban">0</span>)</button>
+</div>
+<div id="list"></div>
+
+<script>
+const REPO='ali1990132-ctrl/ASLive-new', PATH='social.json';
+let data={posts:[],banned:[],since:'6h'}, sha=null, cur='rev';
+const $=id=>document.getElementById(id);
+const b64e=s=>btoa(unescape(encodeURIComponent(s))), b64d=s=>decodeURIComponent(escape(atob(s)));
+const esc=s=>(s||'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+if(localStorage.vipTok)$('tok').value=localStorage.vipTok;
+
+async function gh(method,body){
+  const r=await fetch(`https://api.github.com/repos/${REPO}/contents/${PATH}`+(method==='GET'?'?ref=main&t='+Date.now():''),
+    {method,headers:{Authorization:'Bearer '+localStorage.vipTok,Accept:'application/vnd.github+json'},body:body?JSON.stringify(body):undefined});
+  if(!r.ok)throw new Error(r.status+' '+(await r.text()).slice(0,100));
+  return r.json();
+}
+async function load(){
+  if(!localStorage.vipTok)return $('st').textContent='الصق المفتاح أول';
+  $('st').textContent='… تحميل';
+  try{const f=await gh('GET');sha=f.sha;data=JSON.parse(b64d(f.content));$('st').textContent='✅ محمّل';render()}
+  catch(e){$('st').textContent='فشل: '+e.message.slice(0,80)}
+}
+async function save(msg){
+  try{const f=await gh('GET');sha=f.sha;
+    const r=await gh('PUT',{message:msg,content:b64e(JSON.stringify(data,null,1)),sha,branch:'main'});
+    sha=r.content.sha;$('st').textContent='✅ انحفظ';render()}
+  catch(e){$('st').textContent='فشل الحفظ: '+e.message.slice(0,80)}
+}
+function tab(t){cur=t;['rev','rep','all','ban'].forEach(x=>$('t_'+x).className=x===t?'on':'');render()}
+
+function postCard(p){
+  const reports=(p.reports||[]).length;
+  return `<div class="card ${p.h?'hid':''}">
+    <div class="meta"><b>${esc(p.n)}</b> <span class="badge">فعّال</span> • ${new Date((p.t||0)*1000).toLocaleString('ar')}
+      ${p.h?' • <b style="color:#ff8a80">مخفي</b>':''} ${reports?` • 🚩 ${reports}`:''} • ❤ ${p.l||0}</div>
+    <div>${esc(p.x)}</div>
+    ${(p.c||[]).map(c=>`<div class="cmt"><b>${esc(c.n)}</b>: ${esc(c.x)}</div>`).join('')}
+    <div style="margin-top:8px">
+      ${p.h?`<button class="g" onclick="approve('${p.id}')">✓ موافقة وإظهار</button>`:`<button class="w" onclick="hide('${p.id}')">🙈 إخفاء</button>`}
+      <button class="r" onclick="del('${p.id}')">🗑 حذف</button>
+      <button class="r" onclick="ban('${p.u}')">⛔ حظر الناشر</button>
+    </div></div>`;
+}
+function render(){
+  const posts=data.posts||[], banned=data.banned||[];
+  const rev=posts.filter(p=>p.h), rep=posts.filter(p=>(p.reports||[]).length>0);
+  $('n_rev').textContent=rev.length;$('n_rep').textContent=rep.length;$('n_all').textContent=posts.length;$('n_ban').textContent=banned.length;
+  let html='';
+  if(cur==='rev')html=rev.length?rev.map(postCard).join(''):'<p class=hint>ما كو منشورات قيد المراجعة 👌</p>';
+  else if(cur==='rep')html=rep.length?rep.map(postCard).join(''):'<p class=hint>ما كو بلاغات</p>';
+  else if(cur==='all')html=posts.length?posts.map(postCard).join(''):'<p class=hint>ما كو منشورات</p>';
+  else html=banned.length?banned.map(u=>`<div class="card"><span>${u}</span> <button class="g" onclick="unban('${u}')">رفع الحظر</button></div>`).join(''):'<p class=hint>ما كو محظورين</p>';
+  $('list').innerHTML=html;
+}
+function find(id){return (data.posts||[]).find(p=>p.id===id)}
+function approve(id){const p=find(id);if(p){p.h=false;p.reports=[];save('social: approve '+id)}}
+function hide(id){const p=find(id);if(p){p.h=true;save('social: hide '+id)}}
+function del(id){if(!confirm('حذف المنشور؟'))return;data.posts=(data.posts||[]).filter(p=>p.id!==id);save('social: delete '+id)}
+function ban(u){if(!confirm('حظر هذا الناشر وحذف كل منشوراته؟'))return;
+  if(!data.banned.includes(u))data.banned.push(u);
+  data.posts=(data.posts||[]).filter(p=>p.u!==u);save('social: ban '+u)}
+function unban(u){data.banned=(data.banned||[]).filter(x=>x!==u);save('social: unban '+u)}
+load();
+</script>
+</body></html>
