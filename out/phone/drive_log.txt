@@ -1,4 +1,3 @@
 shot n1_menu
 shot n1b_menu
-shot n2_search
-shot n3_voice
+NOT FOUND: بحث

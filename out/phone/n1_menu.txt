@@ -1,13 +1,15 @@
-TextView [175,405,349,477] - A&S Live
-LinearLayout [71,493,454,632] C 
-TextView [198,530,422,595] - حسابي
-LinearLayout [71,632,454,771] C 
-TextView [198,669,422,734] - Live
-LinearLayout [71,771,454,910] C 
-TextView [198,808,422,873] - Movies
-LinearLayout [71,910,454,914] C 
-TextView [1773,26,2132,126] C انعكاس الشاشة
-FrameLayout [2132,26,2232,126] C 
-TextView [2132,26,2232,126] - 🔔
-TextView [2185,26,2232,73] - 2
-TextView [2068,985,2274,1080] - 📢 أخبار
+WebView [0,0,2274,936] - قرآن — A&S
+View [0,0,2274,936] - جمال الطبيعة الخلابة في آيسلندا مع موسيقى هادئة للاسترخاء والتأمل | Ic
+View [0,0,0,0] C   <<ZERO-SIZE
+View [0,0,2274,936] C YouTube Video Player
+Dialog [0,0,0,0] - Sign in to confirm you’re not a bot  <<ZERO-SIZE
+Image [0,0,0,0] - YouTube Logo  <<ZERO-SIZE
+View [0,0,0,0] - Sign in to confirm you’re not a bot  <<ZERO-SIZE
+View [0,0,0,0] - This helps protect our community  <<ZERO-SIZE
+View [0,0,0,0] C   <<ZERO-SIZE
+View [0,0,0,0] - Sign in  <<ZERO-SIZE
+View [0,0,0,0] C   <<ZERO-SIZE
+View [0,0,0,0] - Learn more  <<ZERO-SIZE
+View [866,574,1409,677] - قرآن كريم — A&S
+View [866,682,1409,758] - نامق مصطفى — (إذاعة بديلة)
+TextView [900,948,1373,1064] C ✕ دخول للتطبيق
