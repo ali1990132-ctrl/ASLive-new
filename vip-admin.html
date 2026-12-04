@@ -34,7 +34,7 @@ button.g{background:var(--green)}button.r{background:var(--red)}button.o{backgro
 </head>
 <body>
 <header><h1>🛠️ لوحة تحكم A&S Live</h1><span id="state" class="hint"></span></header>
-<nav id="tabs" style="display:none;gap:8px;padding:10px 14px;flex-wrap:wrap"><button onclick="tab('app')" id="t_app">👑 أفلام VIP</button><button onclick="tab('push')" id="t_push">🔔 الإشعارات</button><button onclick="tab('req')" id="t_req">🎬 طلبات الأفلام</button><button onclick="tab('shop')" id="t_shop">🛒 المتجر</button><button onclick="tab('news')" id="t_news">📰 شريط الأخبار</button><button onclick="tab('promo')" id="t_promo">📢 الإعلان المنبثق</button><button onclick="tab('prices')" id="t_prices">💳 الأسعار والخصومات</button><button onclick="tab('matches')" id="t_matches">⚽ المباريات</button><button onclick="tab('gms')" id="t_gms">🎮 الألعاب</button><button onclick="tab('hl')" id="t_hl">🎬 مصادر الملخصات</button><button onclick="tab('comm')" id="t_comm">💬 إدارة المجتمع</button></nav>
+<nav id="tabs" style="display:none;gap:8px;padding:10px 14px;flex-wrap:wrap"><button onclick="tab('app')" id="t_app">👑 أفلام VIP</button><button onclick="tab('push')" id="t_push">🔔 الإشعارات</button><button onclick="tab('req')" id="t_req">🎬 طلبات الأفلام</button><button onclick="tab('shop')" id="t_shop">🛒 المتجر</button><button onclick="tab('news')" id="t_news">📰 شريط الأخبار</button><button onclick="tab('promo')" id="t_promo">📢 الإعلان المنبثق</button><button onclick="tab('prices')" id="t_prices">💳 الأسعار والخصومات</button><button onclick="tab('matches')" id="t_matches">⚽ المباريات</button><button onclick="tab('gms')" id="t_gms">🎮 الألعاب</button><button onclick="tab('hl')" id="t_hl">🎬 مصادر الملخصات</button><button onclick="tab('comm')" id="t_comm">💬 إدارة المجتمع</button><button onclick="tab('ctrl')" id="t_ctrl">🎛️ الأقسام والطوارئ</button></nav>
 <main>
 <section id="login">
   <h2>🔑 الدخول</h2>
@@ -141,6 +141,25 @@ button.g{background:var(--green)}button.r{background:var(--red)}button.o{backgro
     <button class="g" onclick="loadComm()">🔄 تحديث</button>
   </div>
   <div id="commList" class="list"></div>
+</section>
+</div>
+
+<div id="ctrl" class="pane" style="display:none">
+<section>
+  <h2>🎛️ تفعيل/إيقاف الأقسام</h2>
+  <p class="hint">طفّي أو شغّل أي قسم للكل فوراً. التغيير يبيّن لما يفتح الزبون التطبيق.</p>
+  <div id="secBoxes" style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0"></div>
+  <p><button class="g" onclick="saveCtrl()">💾 حفظ الأقسام</button></p>
+</section>
+<section>
+  <h2>🚨 تنبيه الطوارئ</h2>
+  <p class="hint">رسالة تطلع فوق كل شي لما يفتح الزبون التطبيق (مرة وحدة لكل رسالة). استخدمها وقت انقطاع أو إعلان مهم.</p>
+  <label><input type="checkbox" id="emgOn"> مفعّل</label>
+  <label style="margin-top:8px">العنوان</label><input id="emgTitle" placeholder="⚠️ تنبيه مهم">
+  <label>النص</label><textarea id="emgText" rows="3" placeholder="مثال: صيانة مؤقتة على بعض القنوات، تنحل خلال ساعة."></textarea>
+  <label style="margin-top:8px">رقم الدعم (واتساب)</label><input id="ctSupport" placeholder="07711608207">
+  <label>رابط كروب الواتساب</label><input id="ctGroup" placeholder="https://chat.whatsapp.com/…">
+  <p><button class="g" onclick="saveCtrl()">💾 حفظ ونشر</button></p>
 </section>
 </div>
 <div id="req" class="pane" style="display:none">
@@ -347,7 +366,7 @@ async function saveProd(){if(!shopLoaded){await loadShop()}const n=$('pn').value
   const p={id:old?old.id:'p'+Date.now().toString(36),n,cat:$('pc').value,price,img,d:$('pd').value.trim()};const o=num($('po').value);if(o>price)p.old=o;if($('px').checked)p.out=true;
   if(old)shop.products[i]=p;else shop.products.unshift(p);clearProd();renderShop();toast('⏳ جاري النشر…');await publishShop()}
 async function publishShop(){if(!shopLoaded)return fail('انتظر يتحمّل المتجر وحاول مرة ثانية');{shop.title=$('st').value.trim()||'المتجر';shop.cats=$('sc').value.split('\n').map(x=>x.trim()).filter(Boolean);shop.delivery=$('sd').value.trim();shop.wa=$('sw').value.trim();shop.note=$('sn').value.trim()}try{const f=await ghp('shop.json','GET');if(f)shopSha=f.sha;const r=await ghp('shop.json','PUT',{message:'shop: update',content:b64e(JSON.stringify(shop,null,1)),sha:shopSha||undefined,branch:'main'});shopSha=r.content.sha;dirty=false;toast('✅ انحفظ وانتشر! يطلع بالتطبيق خلال 5 دقائق تقريباً')}catch(e){fail('فشل النشر: '+e.message.slice(0,120))}}
-function tab(t){document.querySelectorAll('.pane').forEach(p=>p.style.display='none');document.getElementById(t).style.display='block';document.querySelectorAll('#tabs button').forEach(b=>b.classList.remove('g'));document.getElementById('t_'+t).classList.add('g');if(t==='push')loadPush();if(t==='req')loadReq();if(t==='shop')loadShop();if(t==='news')loadNews();if(t==='promo')loadPromo();if(t==='prices')loadPrices();if(t==='matches')loadMatches();if(t==='gms')loadGames();if(t==='hl')loadHl();if(t==='comm')loadComm()}
+function tab(t){document.querySelectorAll('.pane').forEach(p=>p.style.display='none');document.getElementById(t).style.display='block';document.querySelectorAll('#tabs button').forEach(b=>b.classList.remove('g'));document.getElementById('t_'+t).classList.add('g');if(t==='push')loadPush();if(t==='req')loadReq();if(t==='shop')loadShop();if(t==='news')loadNews();if(t==='promo')loadPromo();if(t==='prices')loadPrices();if(t==='matches')loadMatches();if(t==='gms')loadGames();if(t==='hl')loadHl();if(t==='comm')loadComm();if(t==='ctrl')loadCtrl()}
 
 let newsSha=null;
 async function loadNews(){try{const f=await ghp('news.json','GET');if(f){newsSha=f.sha;const n=JSON.parse(b64d(f.content));$('newsOn').checked=n.enabled!==false;$('newsList').value=(n.news||[]).join('\n')}}catch(e){toast('تعذر تحميل الأخبار')}}
@@ -430,6 +449,23 @@ function cHide(id){const p=findP(id);if(p){p.h=true;saveComm('social: hide')}}
 function cDel(id){if(!confirm('حذف المنشور؟'))return;soData.posts=(soData.posts||[]).filter(p=>p.id!==id);saveComm('social: delete')}
 function cBan(u){if(!confirm('حظر الناشر وحذف منشوراته؟'))return;if(!(soData.banned||[]).includes(u))(soData.banned=soData.banned||[]).push(u);soData.posts=(soData.posts||[]).filter(p=>p.u!==u);saveComm('social: ban')}
 function cUnban(u){soData.banned=(soData.banned||[]).filter(x=>x!==u);saveComm('social: unban')}
+
+// ---- التحكم بالأقسام + الطوارئ ----
+const SECS={matches:'المباريات',party:'مشاهدة سوا',social:'مشتركين A&S',shop:'المتجر',games:'الألعاب',pray:'مواقيت الصلاة',req:'اطلب فلم',kids:'قفل الأطفال'};
+let ctSha=null,ctRaw={};
+async function loadCtrl(){try{const f=await ghp('control.json','GET');if(f){ctSha=f.sha;ctRaw=JSON.parse(b64d(f.content))}}catch(e){ctRaw={}}
+  const s=ctRaw.sections||{};
+  $('secBoxes').innerHTML=Object.keys(SECS).map(k=>`<label style="background:#0f1d3d;border:1px solid #334155;border-radius:8px;padding:8px"><input type="checkbox" id="sec_${k}" ${s[k]!==false?'checked':''}> ${SECS[k]}</label>`).join('');
+  const e=ctRaw.emergency||{};$('emgOn').checked=!!e.on;$('emgTitle').value=e.title||'⚠️ تنبيه مهم';$('emgText').value=e.text||'';
+  $('ctSupport').value=ctRaw.support_wa||'';$('ctGroup').value=ctRaw.group_link||'';}
+async function saveCtrl(){try{
+  const sections={};Object.keys(SECS).forEach(k=>{const el=$('sec_'+k);sections[k]=el?el.checked:true});
+  const on=$('emgOn').checked,text=$('emgText').value.trim();
+  const emergency={on,title:$('emgTitle').value.trim()||'⚠️ تنبيه مهم',text,id:(on&&text)?String(Date.now()):''};
+  const obj={sections,emergency,support_wa:$('ctSupport').value.trim(),group_link:$('ctGroup').value.trim()};
+  const f=await ghp('control.json','GET');if(f)ctSha=f.sha;
+  const r=await ghp('control.json','PUT',{message:'control: update',content:b64e(JSON.stringify(obj,null,1)),sha:ctSha||undefined,branch:'main'});ctSha=r.content.sha;ctRaw=obj;
+  toast('✅ انحفظ — يبيّن عند الزبون لما يفتح التطبيق')}catch(e){toast('فشل: '+e.message.slice(0,80))}}
 let push={items:[]},pushSha=null;
 async function loadPush(){try{const f=await ghp('notify.json','GET');if(f){pushSha=f.sha;push=JSON.parse(b64d(f.content))}}catch(e){toast('تعذر التحميل')}
   $('pushes').innerHTML=(push.items||[]).slice().reverse().map(p=>`<div class="item"><div class="t"><b>${esc(p.t)}</b><small>${esc(p.b)} • ${new Date(p.id).toLocaleString('ar-IQ')}</small></div></div>`).join('')||'<p class="hint">ما أرسلت إشعارات بعد.</p>'}

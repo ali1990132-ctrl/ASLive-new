@@ -1,0 +1,20 @@
+{
+ "sections": {
+  "matches": true,
+  "party": true,
+  "social": true,
+  "shop": true,
+  "games": true,
+  "pray": true,
+  "req": true,
+  "kids": true
+ },
+ "emergency": {
+  "on": false,
+  "title": "⚠️ تنبيه مهم",
+  "text": "",
+  "id": ""
+ },
+ "support_wa": "07711608207",
+ "group_link": ""
+}
