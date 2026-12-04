@@ -105,17 +105,22 @@ button.g{background:var(--green)}button.r{background:var(--red)}button.o{backgro
   <input type="hidden" id="ei" value="-1">
   <div class="row">
     <div><label>اسم الفلم</label><input id="ft"></div>
-    <div><label>رابط البوستر (صورة)</label><input id="fp" placeholder="https://...jpg"></div>
+    <div><label>البوستر (صورة)</label><input type="file" id="fpf" accept="image/*"><input id="fp" placeholder="أو الصق رابط صورة https://...jpg" style="margin-top:6px"></div>
   </div>
-  <label>رابط الفلم — رابط مباشر mp4 / m3u8، أو فلم من سيرفرك بصيغة movie:12345.mkv</label>
+  <img id="fpv" style="max-width:120px;max-height:170px;border-radius:10px;margin-top:8px;display:none;background:#0a1838">
+  <label>🎬 الفلم — ارفعه من معرض/استوديو جهازك</label>
+  <input type="file" id="fuf" accept="video/*">
+  <p class="hint" id="funame" style="margin:4px 0 0"></p>
+  <label>أو الصق رابط مباشر (mp4 / m3u8)، أو فلم من سيرفرك بصيغة movie:12345.mkv</label>
   <input id="fu" placeholder="https://.../film.mp4">
+  <p class="hint">الفلم المرفوع ينحفظ بمساحة التطبيق على GitHub (لحد 2 گيگا للفلم) ويشتغل مباشرة بالتطبيق بدون سيرفر.</p>
   <div class="row">
     <div><label>السنة</label><input id="fy" placeholder="2026"></div>
     <div><label>النوع</label><input id="fg" placeholder="أكشن، دراما…"></div>
   </div>
   <label>القصة / وصف قصير</label><textarea id="fd"></textarea>
   <label><input type="checkbox" id="ff" style="width:auto"> مجاني للكل (عرض تجريبي يجذب الزباين)</label>
-  <p><button class="g" onclick="saveItem()">➕ حفظ الفلم بالقائمة</button> <button onclick="clearForm()">تفريغ</button></p>
+  <p><button class="g" onclick="saveItem()">💾 حفظ ونشر الفلم</button> <button onclick="clearForm()">تفريغ</button></p>
   <div id="items" class="list"></div>
 </section>
 
@@ -164,6 +169,44 @@ async function ghp(path,method,body){
   return r.json();
 }
 function gh(method,body){return ghp(PATH,method,body)}
+let vipRelId=null;
+async function ensureRelease(){
+  if(vipRelId)return vipRelId;
+  let r=await fetch(`https://api.github.com/repos/${REPO}/releases/tags/vip-media`,{headers:{Authorization:'Bearer '+localStorage.vipTok,Accept:'application/vnd.github+json'}});
+  if(r.status===404){
+    r=await fetch(`https://api.github.com/repos/${REPO}/releases`,{method:'POST',headers:{Authorization:'Bearer '+localStorage.vipTok,Accept:'application/vnd.github+json'},body:JSON.stringify({tag_name:'vip-media',name:'A&S Media',prerelease:true,body:'ملفات الأفلام الحصرية'})});
+  }
+  if(!r.ok)throw new Error('release '+r.status+' '+(await r.text()).slice(0,100));
+  return vipRelId=(await r.json()).id;
+}
+function uploadRelease(file){
+  return new Promise(async(resolve,reject)=>{
+    try{
+      const id=await ensureRelease();
+      const ext=(String(file.name).match(/\.[a-z0-9]+$/i)||['.mp4'])[0].toLowerCase();
+      const name='vip_'+Date.now().toString(36)+ext;
+      const xhr=new XMLHttpRequest();
+      xhr.open('POST',`https://uploads.github.com/repos/${REPO}/releases/${id}/assets?name=${encodeURIComponent(name)}`);
+      xhr.setRequestHeader('Authorization','Bearer '+localStorage.vipTok);
+      xhr.setRequestHeader('Content-Type',file.type||'application/octet-stream');
+      xhr.upload.onprogress=e=>{if(e.lengthComputable)toast('⏳ رفع الفلم '+Math.round(e.loaded/e.total*100)+'% — لا تسكّر الصفحة')};
+      xhr.onload=()=>{try{const j=JSON.parse(xhr.responseText);if(xhr.status>=200&&xhr.status<300&&j.browser_download_url)resolve(j.browser_download_url);else reject(new Error((j.errors&&j.errors[0]&&j.errors[0].code==='already_exists'?'نفس الاسم موجود، جرّب مرة ثانية':('رفع '+xhr.status+' '+(xhr.responseText||'').slice(0,120)))))}catch(e){reject(new Error('رفع '+xhr.status))}};
+      xhr.onerror=()=>reject(new Error('انقطع الاتصال أثناء الرفع'));
+      xhr.send(file);
+    }catch(e){reject(e)}
+  });
+}
+async function uploadImg(file){
+  const img=new Image();img.src=URL.createObjectURL(file);
+  try{await img.decode()}catch(e){throw new Error('صورة غير صالحة')}
+  const m=900,s=Math.min(1,m/Math.max(img.width,img.height));
+  const cv=document.createElement('canvas');cv.width=Math.round(img.width*s);cv.height=Math.round(img.height*s);
+  cv.getContext('2d').drawImage(img,0,0,cv.width,cv.height);
+  const b64=cv.toDataURL('image/jpeg',.85).split(',')[1];
+  const path='vip/img/'+Date.now().toString(36)+'.jpg';
+  await ghp(path,'PUT',{message:'vip image',content:b64,branch:'main'});
+  return `https://raw.githubusercontent.com/${REPO}/main/${path}`;
+}
 let shop={title:'المتجر',cats:['أجهزة إلكترونية','أجهزة منزلية'],products:[],delivery:'',wa:'',note:''},shopSha=null,shopLoaded=false;
 async function loadShop(){if(shopLoaded)return renderShop();try{const f=await ghp('shop.json','GET');if(f){shopSha=f.sha;shop=Object.assign(shop,JSON.parse(b64d(f.content)))}shopLoaded=true;renderShop()}catch(e){toast('تعذر التحميل')}}
 function renderShop(){$('st').value=shop.title||'';$('sc').value=(shop.cats||[]).join('\n');$('sd').value=shop.delivery||'';$('sw').value=shop.wa||'';$('sn').value=shop.note||'';
@@ -221,14 +264,25 @@ function render(){
   const subs=Object.entries(data.subs||{}).sort((a,b)=>(b[1].e||'').localeCompare(a[1].e||''));
   $('subs').innerHTML=subs.map(([h,v])=>{const d=daysLeft(v.e);return `<div class="item"><div class="t"><b>${esc(v.n||h.slice(0,8))}${d>0?`<span class="tag f">باقي ${d} يوم</span>`:'<span class="tag x">منتهي</span>'}</b><small>ينتهي ${esc(v.e)}</small></div><button class="s r" onclick="delSub('${h}')">حذف</button></div>`}).join('')||'<p class="hint">ما أكو مشتركين بعد.</p>';
 }
-function clearForm(){['ft','fp','fu','fy','fg','fd'].forEach(i=>$(i).value='');$('ff').checked=false;$('ei').value=-1}
-function saveItem(){
-  const it={t:$('ft').value.trim(),p:$('fp').value.trim(),u:enc($('fu').value.trim()),y:$('fy').value.trim(),g:$('fg').value.trim(),d:$('fd').value.trim()};
+function clearForm(){['ft','fp','fu','fy','fg','fd'].forEach(i=>$(i).value='');$('fuf').value='';$('fpf').value='';$('fpv').style.display='none';$('funame').textContent='';$('ff').checked=false;$('ei').value=-1}
+async function saveItem(){
+  const t=$('ft').value.trim();
+  if(!t)return fail('اكتب اسم الفلم');
+  let p=$('fp').value.trim(), src=$('fu').value.trim();
+  const vf=$('fuf').files[0], pf=$('fpf').files[0];
+  const btn=document.querySelector('[onclick="saveItem()"]');
+  try{
+    if(btn){btn.disabled=true;btn.textContent='⏳ جاري الرفع…'}
+    if(pf){toast('⏳ رفع البوستر…');p=await uploadImg(pf);}
+    if(vf){toast('⏳ رفع الفلم… لا تسكّر الصفحة');src=await uploadRelease(vf);}
+  }catch(e){if(btn){btn.disabled=false;btn.textContent='💾 حفظ ونشر الفلم'}return fail('فشل الرفع: '+e.message.slice(0,140))}
+  if(btn){btn.disabled=false;btn.textContent='💾 حفظ ونشر الفلم'}
+  if(!src)return fail('ارفع الفلم من جهازك أو الصق رابط الفلم');
+  const it={t,p,u:enc(src),y:$('fy').value.trim(),g:$('fg').value.trim(),d:$('fd').value.trim()};
   if($('ff').checked)it.free=true;
-  if(!it.t||!it.u)return toast('اسم الفلم والرابط ضروريات');
   const i=+$('ei').value;
   if(i>=0)data.items[i]=it;else data.items.unshift(it);
-  clearForm();dirty=true;render();toast('✅ انحفظ — لا تنسى تضغط نشر');
+  clearForm();render();toast('⏳ جاري النشر…');await publish();
 }
 function edit(i){const it=data.items[i];$('ft').value=it.t;$('fp').value=it.p||'';$('fu').value=dec(it.u);$('fy').value=it.y||'';$('fg').value=it.g||'';$('fd').value=it.d||'';$('ff').checked=!!it.free;$('ei').value=i;scrollTo({top:0,behavior:'smooth'})}
 function delItem(i){if(confirm('حذف «'+data.items[i].t+'»؟')){data.items.splice(i,1);dirty=true;render()}}
@@ -244,16 +298,21 @@ function delSub(h){if(confirm('حذف هذا المشترك؟')){delete data.sub
 async function publish(){
   data.title=$('ti').value.trim()||'أفلام حصرية';
   data.plans=$('pl').value.split('\n').map(l=>l.split('|').map(x=>x.trim())).filter(p=>p[0]).map(p=>({name:p[0],price:p[1]||''}));
-  try{
-    const r=await gh('PUT',{message:'VIP: update',content:b64e(JSON.stringify(data,null,1)),sha:sha||undefined,branch:'main'});
-    sha=r.content.sha;dirty=false;toast('✅ انتشر! يوصل للتطبيق خلال دقائق');
-  }catch(e){
-    if(String(e.message).startsWith('409')){toast('صار تعديل من مكان ثاني، أعد فتح الصفحة');}
-    else toast('فشل النشر: '+e.message.slice(0,60));
+  for(let attempt=0;attempt<2;attempt++){
+    try{
+      const r=await gh('PUT',{message:'VIP: update',content:b64e(JSON.stringify(data,null,1)),sha:sha||undefined,branch:'main'});
+      sha=r.content.sha;dirty=false;return toast('✅ انحفظ وانتشر! يطلع بالتطبيق خلال دقائق');
+    }catch(e){
+      if(attempt===0&&/^(409|422)/.test(String(e.message))){const f=await gh('GET');if(f)sha=f.sha;continue;}
+      return fail('فشل النشر: '+e.message.slice(0,120));
+    }
   }
 }
 onbeforeunload=()=>dirty?'':undefined;
 if(localStorage.vipTok)start();
+
+if($('fpf'))$('fpf').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const u=URL.createObjectURL(f);$('fpv').src=u;$('fpv').style.display='block'}catch(_){}}
+if($('fuf'))$('fuf').onchange=e=>{const f=e.target.files[0];$('funame').textContent=f?('📁 '+f.name+' ('+(f.size/1048576).toFixed(1)+' ميگا)'):''}
 </script>
 </body>
 </html>
