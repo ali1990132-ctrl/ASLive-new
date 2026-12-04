@@ -1,10 +1,10 @@
 {
   "enabled": true,
-  "version": 2,
+  "version": 3,
   "every_hours": 0,
   "title": "عرض خاص يوم السبت والاحد فقط",
   "text": "فعل اشتراكك من داخل التطبيق  اوجدد الاشتراك \n6اشهر ب10000\nالسنوي ب 20000",
   "button": "✅  انضمام للكروب",
-  "link": "‏مراسلة Max TV pro عبر واتساب. https://wa.me/message/EEJ5FIMFJL4BG1",
+  "link": "https://wa.me/message/EEJ5FIMFJL4BG1",
   "hide_after_join": false
 }
