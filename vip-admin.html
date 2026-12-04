@@ -34,7 +34,7 @@ button.g{background:var(--green)}button.r{background:var(--red)}button.o{backgro
 </head>
 <body>
 <header><h1>🛠️ لوحة تحكم A&S Live</h1><span id="state" class="hint"></span></header>
-<nav id="tabs" style="display:none;gap:8px;padding:10px 14px;flex-wrap:wrap"><button onclick="tab('app')" id="t_app">👑 أفلام VIP</button><button onclick="tab('push')" id="t_push">🔔 الإشعارات</button><button onclick="tab('req')" id="t_req">🎬 طلبات الأفلام</button><button onclick="tab('shop')" id="t_shop">🛒 المتجر</button></nav>
+<nav id="tabs" style="display:none;gap:8px;padding:10px 14px;flex-wrap:wrap"><button onclick="tab('app')" id="t_app">👑 أفلام VIP</button><button onclick="tab('push')" id="t_push">🔔 الإشعارات</button><button onclick="tab('req')" id="t_req">🎬 طلبات الأفلام</button><button onclick="tab('shop')" id="t_shop">🛒 المتجر</button><button onclick="tab('news')" id="t_news">📰 شريط الأخبار</button><button onclick="tab('promo')" id="t_promo">📢 الإعلان المنبثق</button></nav>
 <main>
 <section id="login">
   <h2>🔑 الدخول</h2>
@@ -56,6 +56,34 @@ button.g{background:var(--green)}button.r{background:var(--red)}button.o{backgro
   </div>
   <p><button class="g" onclick="sendPush()">📣 أرسل الإشعار</button></p>
   <div id="pushes" class="list"></div>
+</section>
+</div>
+
+<div id="news" class="pane" style="display:none">
+<section>
+  <h2>📰 شريط الأخبار</h2>
+  <p class="hint">الشريط المتحرك اللي يمشي بالتطبيق. كل سطر = خبر مستقل. يبيّن بالتطبيق خلال دقائق بعد الحفظ.</p>
+  <label><input type="checkbox" id="newsOn"> مفعّل (يظهر الشريط)</label>
+  <label style="margin-top:8px">الأخبار (كل خبر بسطر منفصل)</label>
+  <textarea id="newsList" rows="12" placeholder="👋 أهلاً بكم في A&S Live&#10;🎁 عرض خاص هذا الأسبوع…"></textarea>
+  <p><button class="g" onclick="saveNews()">💾 حفظ ونشر شريط الأخبار</button></p>
+</section>
+</div>
+
+<div id="promo" class="pane" style="display:none">
+<section>
+  <h2>📢 الإعلان المنبثق</h2>
+  <p class="hint">نافذة تطلع للزبون لما يفتح التطبيق. أي حفظ يخليها تظهر من جديد لكل المستخدمين.</p>
+  <label><input type="checkbox" id="promoOn"> مفعّل (يظهر الإعلان)</label>
+  <label style="margin-top:8px">العنوان</label><input id="promoTitle" placeholder="📢 انضم لكروب A&S Live">
+  <label>النص</label><textarea id="promoText" rows="4" placeholder="اكتب نص الإعلان…"></textarea>
+  <label>نص الزر</label><input id="promoBtn" placeholder="✅ انضمام للكروب">
+  <label>رابط الزر (اختياري)</label><input id="promoLink" placeholder="https://chat.whatsapp.com/…">
+  <div class="row">
+    <div><label>كل كم ساعة يعاد؟ (0 = مرة واحدة للنسخة)</label><input id="promoHours" type="number" value="0"></div>
+    <div><label><input type="checkbox" id="promoHide"> يختفي بعد ما ينضم</label></div>
+  </div>
+  <p><button class="g" onclick="savePromo()">💾 حفظ ونشر الإعلان</button></p>
 </section>
 </div>
 <div id="req" class="pane" style="display:none">
@@ -262,7 +290,21 @@ async function saveProd(){if(!shopLoaded){await loadShop()}const n=$('pn').value
   const p={id:old?old.id:'p'+Date.now().toString(36),n,cat:$('pc').value,price,img,d:$('pd').value.trim()};const o=num($('po').value);if(o>price)p.old=o;if($('px').checked)p.out=true;
   if(old)shop.products[i]=p;else shop.products.unshift(p);clearProd();renderShop();toast('⏳ جاري النشر…');await publishShop()}
 async function publishShop(){if(!shopLoaded)return fail('انتظر يتحمّل المتجر وحاول مرة ثانية');{shop.title=$('st').value.trim()||'المتجر';shop.cats=$('sc').value.split('\n').map(x=>x.trim()).filter(Boolean);shop.delivery=$('sd').value.trim();shop.wa=$('sw').value.trim();shop.note=$('sn').value.trim()}try{const f=await ghp('shop.json','GET');if(f)shopSha=f.sha;const r=await ghp('shop.json','PUT',{message:'shop: update',content:b64e(JSON.stringify(shop,null,1)),sha:shopSha||undefined,branch:'main'});shopSha=r.content.sha;dirty=false;toast('✅ انحفظ وانتشر! يطلع بالتطبيق خلال 5 دقائق تقريباً')}catch(e){fail('فشل النشر: '+e.message.slice(0,120))}}
-function tab(t){document.querySelectorAll('.pane').forEach(p=>p.style.display='none');document.getElementById(t).style.display='block';document.querySelectorAll('#tabs button').forEach(b=>b.classList.remove('g'));document.getElementById('t_'+t).classList.add('g');if(t==='push')loadPush();if(t==='req')loadReq();if(t==='shop')loadShop()}
+function tab(t){document.querySelectorAll('.pane').forEach(p=>p.style.display='none');document.getElementById(t).style.display='block';document.querySelectorAll('#tabs button').forEach(b=>b.classList.remove('g'));document.getElementById('t_'+t).classList.add('g');if(t==='push')loadPush();if(t==='req')loadReq();if(t==='shop')loadShop();if(t==='news')loadNews();if(t==='promo')loadPromo()}
+
+let newsSha=null;
+async function loadNews(){try{const f=await ghp('news.json','GET');if(f){newsSha=f.sha;const n=JSON.parse(b64d(f.content));$('newsOn').checked=n.enabled!==false;$('newsList').value=(n.news||[]).join('\n')}}catch(e){toast('تعذر تحميل الأخبار')}}
+async function saveNews(){try{const lines=$('newsList').value.split('\n').map(x=>x.trim()).filter(Boolean);const obj={enabled:$('newsOn').checked,news:lines};
+  const f=await ghp('news.json','GET');if(f)newsSha=f.sha;
+  const r=await ghp('news.json','PUT',{message:'news: update',content:b64e(JSON.stringify(obj,null,2)),sha:newsSha||undefined,branch:'main'});newsSha=r.content.sha;
+  toast('✅ انحفظ ونشر شريط الأخبار')}catch(e){toast('فشل: '+e.message.slice(0,80))}}
+
+let promoSha=null,promoVer=1;
+async function loadPromo(){try{const f=await ghp('promo.json','GET');if(f){promoSha=f.sha;const p=JSON.parse(b64d(f.content));promoVer=+p.version||1;$('promoOn').checked=p.enabled!==false;$('promoTitle').value=p.title||'';$('promoText').value=p.text||'';$('promoBtn').value=p.button||'';$('promoLink').value=p.link||'';$('promoHours').value=p.every_hours||0;$('promoHide').checked=!!p.hide_after_join}}catch(e){toast('تعذر تحميل الإعلان')}}
+async function savePromo(){try{const obj={enabled:$('promoOn').checked,version:promoVer+1,every_hours:+$('promoHours').value||0,title:$('promoTitle').value.trim(),text:$('promoText').value.trim(),button:$('promoBtn').value.trim()||'حسناً',link:$('promoLink').value.trim(),hide_after_join:$('promoHide').checked};
+  const f=await ghp('promo.json','GET');if(f)promoSha=f.sha;
+  const r=await ghp('promo.json','PUT',{message:'promo: update',content:b64e(JSON.stringify(obj,null,2)),sha:promoSha||undefined,branch:'main'});promoSha=r.content.sha;promoVer=obj.version;
+  toast('✅ انحفظ ونشر الإعلان — راح يظهر من جديد للكل')}catch(e){toast('فشل: '+e.message.slice(0,80))}}
 let push={items:[]},pushSha=null;
 async function loadPush(){try{const f=await ghp('notify.json','GET');if(f){pushSha=f.sha;push=JSON.parse(b64d(f.content))}}catch(e){toast('تعذر التحميل')}
   $('pushes').innerHTML=(push.items||[]).slice().reverse().map(p=>`<div class="item"><div class="t"><b>${esc(p.t)}</b><small>${esc(p.b)} • ${new Date(p.id).toLocaleString('ar-IQ')}</small></div></div>`).join('')||'<p class="hint">ما أرسلت إشعارات بعد.</p>'}
