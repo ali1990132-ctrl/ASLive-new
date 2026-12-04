@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ar"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>A&S Player</title>
+<style>html,body{margin:0;height:100%;background:#000;overflow:hidden}
+#v{width:100%;height:100%;background:#000}
+#msg{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;
+font-family:system-ui,Tahoma,sans-serif;text-align:center;padding:20px;font-size:16px}</style></head>
+<body>
+<video id="v" controls autoplay playsinline></video>
+<div id="msg" style="display:none"></div>
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js"></script>
+<script>
+var u=decodeURIComponent((location.search.match(/[?&]u=([^&]+)/)||[])[1]||'');
+var v=document.getElementById('v'), msg=document.getElementById('msg');
+function fail(t){msg.textContent=t;msg.style.display='flex'}
+if(!u){fail('لا يوجد رابط');}
+else if(/\.m3u8(\?|$)/i.test(u) && window.Hls && Hls.isSupported()){
+  var hls=new Hls({maxBufferLength:30});
+  hls.loadSource(u); hls.attachMedia(v);
+  hls.on(Hls.Events.ERROR,function(e,d){ if(d && d.fatal) fail('تعذّر تشغيل البث بالمشغّل الداخلي — جرّب VLC أو MX'); });
+  v.play().catch(function(){});
+} else {
+  // native playback (mp4 / some m3u8 on Android, ts not supported internally)
+  v.src=u; v.play().catch(function(){});
+  v.addEventListener('error',function(){ fail('تعذّر التشغيل بالمشغّل الداخلي — جرّب VLC أو MX'); });
+}
+</script></body></html>
