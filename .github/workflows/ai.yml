@@ -9,29 +9,27 @@ jobs:
   t:
     runs-on: ubuntu-latest
     steps:
-      - name: release asset round trip
-        env:
+      - env:
           T: ${{ secrets.GITHUB_TOKEN }}
         run: |
           R=ali1990132-ctrl/ASLive-new
           H="Authorization: Bearer $T"
-          echo "== create release"
-          ID=$(curl -s -X POST -H "$H" -H "Accept: application/vnd.github+json" \
-            -d '{"tag_name":"probe-tmp","name":"probe","body":"temp","draft":false,"prerelease":true}' \
-            "https://api.github.com/repos/$R/releases" | python3 -c "import json,sys;d=json.load(sys.stdin);print(d.get('id') or d)")
-          echo "id=$ID"
-          head -c 3000000 /dev/urandom > big.bin
-          echo "== upload asset"
-          curl -s -X POST -H "$H" -H "Content-Type: application/octet-stream" \
-            --data-binary @big.bin \
-            "https://uploads.github.com/repos/$R/releases/$ID/assets?name=probe_test.mp4" \
-            -o up.json -w "HTTP %{http_code}\n"
-          URL=$(python3 -c "import json;print(json.load(open('up.json')).get('browser_download_url',''))")
-          echo "url=$URL"
-          echo "== plain GET headers"
-          curl -sIL -m 30 "$URL" | grep -iE "^HTTP|accept-ranges|content-length|content-type|location" | head
-          echo "== range GET"
-          curl -s -L -m 30 -r 1000000-1000099 -o part.bin -w "HTTP %{http_code} size=%{size_download}\n" "$URL"
-          echo "== delete release"
-          curl -s -X DELETE -H "$H" "https://api.github.com/repos/$R/releases/$ID" -w "HTTP %{http_code}\n"
-          curl -s -X DELETE -H "$H" "https://api.github.com/repos/$R/git/refs/tags/probe-tmp" -w "HTTP %{http_code}\n"
+          ORIGIN="https://ali1990132-ctrl.github.io"
+          ID=$(curl -s -X POST -H "$H" -H "Accept: application/vnd.github+json" -d '{"tag_name":"probe-cors","prerelease":true}' "https://api.github.com/repos/$R/releases" | python3 -c "import json,sys;print(json.load(sys.stdin).get('id'))")
+          echo "relID=$ID"
+          echo "===== OPTIONS preflight to uploads.github.com (asset upload) ====="
+          curl -s -i -X OPTIONS \
+            -H "Origin: $ORIGIN" \
+            -H "Access-Control-Request-Method: POST" \
+            -H "Access-Control-Request-Headers: authorization,content-type" \
+            "https://uploads.github.com/repos/$R/releases/$ID/assets?name=x.mp4" | grep -iE "^HTTP|access-control" | head
+          echo "===== POST upload, check CORS response headers ====="
+          head -c 500000 /dev/urandom > s.bin
+          curl -s -D - -o /dev/null -X POST -H "$H" -H "Origin: $ORIGIN" -H "Content-Type: application/octet-stream" --data-binary @s.bin \
+            "https://uploads.github.com/repos/$R/releases/$ID/assets?name=cors_test.bin" | grep -iE "^HTTP|access-control" | head
+          echo "===== compare: api.github.com contents OPTIONS (known to work in browser) ====="
+          curl -s -i -X OPTIONS -H "Origin: $ORIGIN" -H "Access-Control-Request-Method: PUT" -H "Access-Control-Request-Headers: authorization,content-type" \
+            "https://api.github.com/repos/$R/contents/x.txt" | grep -iE "^HTTP|access-control" | head
+          curl -s -X DELETE -H "$H" "https://api.github.com/repos/$R/releases/$ID" >/dev/null
+          curl -s -X DELETE -H "$H" "https://api.github.com/repos/$R/git/refs/tags/probe-cors" >/dev/null
+          echo done
