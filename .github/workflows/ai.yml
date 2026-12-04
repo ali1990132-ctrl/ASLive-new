@@ -4,27 +4,20 @@ on:
   push:
     branches: [uitest]
     paths: [.github/workflows/ai.yml]
-permissions:
-  contents: write
 jobs:
   t:
     runs-on: ubuntu-latest
     steps:
-      - env:
-          T: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          R=ali1990132-ctrl/ASLive-new
-          H="Authorization: Bearer $T"
+      - run: |
           O="https://ali1990132-ctrl.github.io"
-          ID=$(curl -s -X POST -H "$H" -d '{"tag_name":"probe-cors","prerelease":true}' "https://api.github.com/repos/$R/releases" | python3 -c "import json,sys;print(json.load(sys.stdin).get('id'))")
-          echo "PROBE relID=$ID"
-          echo "PROBE === uploads.github.com OPTIONS preflight ==="
-          curl -s -i -X OPTIONS -H "Origin: $O" -H "Access-Control-Request-Method: POST" -H "Access-Control-Request-Headers: authorization,content-type" "https://uploads.github.com/repos/$R/releases/$ID/assets?name=x.mp4" 2>&1 | grep -iE "^HTTP|access-control" | sed 's/^/PROBE U-OPT /'
-          echo "PROBE === uploads.github.com POST response headers ==="
-          head -c 300000 /dev/urandom > s.bin
-          curl -s -D - -o /dev/null -X POST -H "$H" -H "Origin: $O" -H "Content-Type: application/octet-stream" --data-binary @s.bin "https://uploads.github.com/repos/$R/releases/$ID/assets?name=cors_test.bin" 2>&1 | grep -iE "^HTTP|access-control" | sed 's/^/PROBE U-POST /'
-          echo "PROBE === api.github.com contents OPTIONS (reference: works in browser) ==="
-          curl -s -i -X OPTIONS -H "Origin: $O" -H "Access-Control-Request-Method: PUT" -H "Access-Control-Request-Headers: authorization,content-type" "https://api.github.com/repos/$R/contents/x.txt" 2>&1 | grep -iE "^HTTP|access-control" | sed 's/^/PROBE A-OPT /'
-          curl -s -X DELETE -H "$H" "https://api.github.com/repos/$R/releases/$ID" >/dev/null
-          curl -s -X DELETE -H "$H" "https://api.github.com/repos/$R/git/refs/tags/probe-cors" >/dev/null
+          echo "PROBE === Bunny Storage OPTIONS preflight (PUT upload) ==="
+          curl -s -i -X OPTIONS -H "Origin: $O" -H "Access-Control-Request-Method: PUT" -H "Access-Control-Request-Headers: accesskey,content-type" "https://storage.bunnycdn.com/teststorzone/test.mp4" 2>&1 | grep -iE "^HTTP|access-control" | sed 's/^/PROBE BUNNY-OPT /'
+          echo "PROBE === Catbox API OPTIONS preflight (POST) ==="
+          curl -s -i -X OPTIONS -H "Origin: $O" -H "Access-Control-Request-Method: POST" -H "Access-Control-Request-Headers: content-type" "https://catbox.moe/user/api.php" 2>&1 | grep -iE "^HTTP|access-control" | sed 's/^/PROBE CATBOX-OPT /'
+          echo "PROBE === Catbox real upload + range support ==="
+          head -c 400000 /dev/urandom > s.bin
+          U=$(curl -s -F "reqtype=fileupload" -F "fileToUpload=@s.bin" https://catbox.moe/user/api.php)
+          echo "PROBE CATBOX-URL $U"
+          curl -s -I -H "Origin: $O" "$U" 2>&1 | grep -iE "^HTTP|accept-ranges|content-length|access-control" | sed 's/^/PROBE CATBOX-GET /'
+          curl -s -r 100000-100099 -o part.bin -w "PROBE CATBOX-RANGE HTTP %{http_code} size=%{size_download}\n" "$U"
           echo "PROBE done"
