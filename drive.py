@@ -59,7 +59,7 @@ def main():
     sh("root"); time.sleep(3)
     sh("logcat", "-c")
     sh("shell", "am", "start", "-n", PKG + "/com.mbm_soft.maxshowtv.ui.home.HomeActivity"); time.sleep(14)
-    tap("لاحقاً", 3); time.sleep(1); shot("t1_menu"); report("t1_menu")
+    tap("لاحقاً", 3); tap("دخول للتطبيق", 3); time.sleep(1); shot("t1_menu"); report("t1_menu")
     # 1) side menu: tap المباريات
     for _ in range(3):
         if find("المباريات", exact=True): break
@@ -74,6 +74,7 @@ def main():
     for _ in range(3):
         if find("حسابي", exact=True): break
         sh("shell", "input", "swipe", "260", "300", "260", "900", "500"); time.sleep(1.5)
+    tap("دخول للتطبيق", 3)
     if tap("حسابي", 6, True):
         shot("t3_account"); report("t3_account")
         for _ in range(4):
