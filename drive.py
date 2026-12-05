@@ -64,7 +64,7 @@ def main():
         sh("shell", "input", "swipe", "260", "900", "260", "300", "500"); time.sleep(1.5)
     report("r2_menu_scrolled")
     sh("logcat", "-c")
-    if tap("تحديث المحتوى", 0.4, True):
+    if tap("تحديث المحتوى", 0.6, True):
         shot("r3_after_tap")
         time.sleep(3); shot("r4_after3s"); report("r4_after3s")
     with open(os.path.join(OUT, "log_refresh.txt"), "w") as f: f.write(sh("logcat", "-d"))
