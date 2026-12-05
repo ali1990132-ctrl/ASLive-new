@@ -2,8 +2,14 @@ WebView [0,0,2274,936] - قرآن — A&S
 View [0,0,2274,936] - World Wildlife in 4K - Tranquil Animal Moments and Calming Sounds - Yo
 View [0,0,0,0] C   <<ZERO-SIZE
 View [0,0,2274,936] C YouTube Video Player
-Dialog [0,0,0,0] - Video unavailable  <<ZERO-SIZE
+Dialog [0,0,0,0] - Sign in to confirm you’re not a bot  <<ZERO-SIZE
+Image [0,0,0,0] - YouTube Logo  <<ZERO-SIZE
+View [0,0,0,0] - Sign in to confirm you’re not a bot  <<ZERO-SIZE
+View [0,0,0,0] - This helps protect our community  <<ZERO-SIZE
+View [0,0,0,0] C   <<ZERO-SIZE
+View [0,0,0,0] - Sign in  <<ZERO-SIZE
+View [0,0,0,0] C   <<ZERO-SIZE
+View [0,0,0,0] - Learn more  <<ZERO-SIZE
 View [866,574,1409,677] - قرآن كريم — A&S
 View [866,682,1409,758] - نامق مصطفى — (إذاعة بديلة)
-View [1795,0,2274,89] C اضغط لتشغيل التلاوة 🔊
 TextView [900,948,1373,1064] C ✕ دخول للتطبيق
