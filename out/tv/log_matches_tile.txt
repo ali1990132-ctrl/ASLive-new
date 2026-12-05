@@ -1,0 +1,758 @@
+--------- beginning of main
+12-05 17:15:18.767  1019  4579 I ExperimentPackageManage: Package com.google.android.adservices name not found! Using module version.
+12-05 17:15:18.767  1019  4579 I ExperimentPackageManage: Package com.google.android.as.oss name not found! Using module version.
+12-05 17:15:18.767  1019  4579 I ExperimentPackageManage: Package 1 name not found! Using module version.
+12-05 17:15:18.768  1019  4579 I ExperimentPackageManage: Package com.google.android.sdksandbox name not found! Using module version.
+12-05 17:15:18.768  1019  4579 I ExperimentPackageManage: Package rkpd name not found! Using module version.
+12-05 17:15:18.768  1019  4579 I ExperimentPackageManage: Package com.google.android.devicelockcontroller name not found! Using module version.
+12-05 17:15:18.768  1019  4579 I ExperimentPackageManage: Package com.google.android.healthfitness name not found! Using module version.
+12-05 17:15:18.768  1019  4579 I ExperimentPackageManage: Package android.companion name not found! Using module version.
+12-05 17:15:18.768  1019  4579 I ExperimentPackageManage: Package com.google.android.ondevicepersonalization name not found! Using module version.
+12-05 17:15:18.768  1019  4579 I ExperimentPackageManage: Package com.google.android.healthfitness name not found! Using module version.
+12-05 17:15:18.769  1019  4579 I ExperimentPackageManage: Package com.google.android.aicore name not found! Using module version.
+12-05 17:15:18.769  1019  4579 I ExperimentPackageManage: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-05 17:15:18.769  1019  4579 I ExperimentPackageManage: Package com.google.android.audioproxy name not found! Using module version.
+12-05 17:15:18.770  1019  4579 I ExperimentPackageManage: Package com.google.android.healthfitness name not found! Using module version.
+12-05 17:15:18.770  1019  4579 I ExperimentPackageManage: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-05 17:15:18.772  1019  4579 I ExperimentPackageManage: Package com.google.android.apps.safetycore name not found! Using module version.
+12-05 17:15:18.772  1019  4579 I ExperimentPackageManage: Package com.google.android.crashrecovery name not found! Using module version.
+12-05 17:15:18.772  1019  4579 I ExperimentPackageManage: Package com.google.android.profiling name not found! Using module version.
+12-05 17:15:18.772  1019  4579 I ExperimentPackageManage: Package com.google.android.bt name not found! Using module version.
+12-05 17:15:18.772  1019  4579 I ExperimentPackageManage: Package com.google.android.nfcservices name not found! Using module version.
+12-05 17:15:18.772  1019  4579 I ExperimentPackageManage: Package com.google.android.webapp name not found! Using module version.
+12-05 17:15:18.772  1019  4579 I ExperimentPackageManage: Package com.google.android.telephonycore name not found! Using module version.
+12-05 17:15:18.772  1019  4579 I ExperimentPackageManage: Package com.google.android.uprobestats name not found! Using module version.
+12-05 17:15:18.773  1019  4579 I ExperimentPackageManage: Package com.google.android.uwb name not found! Using module version.
+12-05 17:15:18.773  1019  4579 I ExperimentPackageManage: Package com.google.android.cellbroadcast name not found! Using module version.
+12-05 17:15:18.773  1019  4579 I ExperimentPackageManage: Package com.google.android.cellbroadcast name not found! Using module version.
+12-05 17:15:18.774  1019  4579 I ExperimentPackageManage: Package com.google.android.appsearch name not found! Using module version.
+12-05 17:15:18.774  1019  4579 I ExperimentPackageManage: Package com.google.android.scheduling name not found! Using module version.
+12-05 17:15:18.774  1019  4579 I ExperimentPackageManage: Package com.google.android.art name not found! Using module version.
+12-05 17:15:18.775  1019  4579 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.icing.mdd#com.google.android.gms [CONTEXT service_id=204 ]
+12-05 17:15:18.775  1019  4579 W PhenotypeConfigurationU: akyf: No package exists for config package: com.google.android.gms.icing.mdd#com.google.android.gms
+12-05 17:15:18.775  1019  4579 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@223616104@22.36.16 (180706-476895098):7)
+12-05 17:15:18.775  1019  4579 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@223616104@22.36.16 (180706-476895098):6)
+12-05 17:15:18.775  1019  4579 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@223616104@22.36.16 (180706-476895098):2)
+12-05 17:15:18.775  1019  4579 W PhenotypeConfigurationU: 	at lvp.onHandleIntent(:com.google.android.gms@223616104@22.36.16 (180706-476895098):4)
+12-05 17:15:18.775  1019  4579 W PhenotypeConfigurationU: 	at duq.run(:com.google.android.gms@223616104@22.36.16 (180706-476895098):3)
+12-05 17:15:18.775  1019  4579 W PhenotypeConfigurationU: 	at dup.run(:com.google.android.gms@223616104@22.36.16 (180706-476895098):11)
+12-05 17:15:18.775  1019  4579 W PhenotypeConfigurationU: 	at bcuy.run(:com.google.android.gms@223616104@22.36.16 (180706-476895098):2)
+12-05 17:15:18.775  1019  4579 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-05 17:15:18.775  1019  4579 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-05 17:15:18.775  1019  4579 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:923)
+12-05 17:15:18.776  1019  4582 I ExperimentPackageManage: Package com.google.android.as name not found! Using module version.
+12-05 17:15:18.777  1019  4582 I ExperimentPackageManage: Package com.android.refreshratecontrol name not found! Using module version.
+12-05 17:15:18.777  1019  4582 I ExperimentPackageManage: Package com.google.android.as name not found! Using module version.
+12-05 17:15:18.777  1019  4582 I ExperimentPackageManage: Package com.google.android.apps.nexuslauncher name not found! Using module version.
+12-05 17:15:18.778  1019  4582 I ExperimentPackageManage: Package com.google.oslo name not found! Using module version.
+12-05 17:15:18.778  1019  4582 I ExperimentPackageManage: Package com.google.android.art name not found! Using module version.
+12-05 17:15:18.778  1019  4582 I ExperimentPackageManage: Package com.google.android.art name not found! Using module version.
+12-05 17:15:18.779  1019  4582 I ExperimentPackageManage: Package com.android.media name not found! Using module version.
+12-05 17:15:18.779  1019  4582 I ExperimentPackageManage: Package com.android.media.swcodec name not found! Using module version.
+12-05 17:15:18.780  1019  4582 I ExperimentPackageManage: Package com.google.android.appsearch name not found! Using module version.
+12-05 17:15:18.780  1019  4582 I ExperimentPackageManage: Package com.android.neuralnetworks name not found! Using module version.
+12-05 17:15:18.780  1019  4582 I ExperimentPackageManage: Package com.google.android.odad name not found! Using module version.
+12-05 17:15:18.780  1019  4582 I ExperimentPackageManage: Package com.android.media name not found! Using module version.
+12-05 17:15:18.781  1019  4582 I ExperimentPackageManage: Package com.google.android.adservices name not found! Using module version.
+12-05 17:15:18.781  1019  4582 I ExperimentPackageManage: Package com.google.android.as.oss name not found! Using module version.
+12-05 17:15:18.781  1019  4582 I ExperimentPackageManage: Package 1 name not found! Using module version.
+12-05 17:15:18.781  1019  4582 I ExperimentPackageManage: Package com.google.android.sdksandbox name not found! Using module version.
+12-05 17:15:18.781  1019  4582 I ExperimentPackageManage: Package rkpd name not found! Using module version.
+12-05 17:15:18.782  1019  4582 I ExperimentPackageManage: Package com.google.android.devicelockcontroller name not found! Using module version.
+12-05 17:15:18.782  1019  4582 I ExperimentPackageManage: Package com.google.android.healthfitness name not found! Using module version.
+12-05 17:15:18.782  1019  4582 I ExperimentPackageManage: Package android.companion name not found! Using module version.
+12-05 17:15:18.782  1019  4582 I ExperimentPackageManage: Package com.google.android.ondevicepersonalization name not found! Using module version.
+12-05 17:15:18.782  1019  4582 I ExperimentPackageManage: Package com.google.android.healthfitness name not found! Using module version.
+12-05 17:15:18.782  1019  4582 I ExperimentPackageManage: Package com.google.android.aicore name not found! Using module version.
+12-05 17:15:18.783  1019  4582 I ExperimentPackageManage: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-05 17:15:18.783  1019  4582 I ExperimentPackageManage: Package com.google.android.audioproxy name not found! Using module version.
+12-05 17:15:18.783  1019  4582 I ExperimentPackageManage: Package com.google.android.healthfitness name not found! Using module version.
+12-05 17:15:18.784  1019  4582 I ExperimentPackageManage: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-05 17:15:18.785  1019  4582 I ExperimentPackageManage: Package com.google.android.apps.safetycore name not found! Using module version.
+12-05 17:15:18.785  1019  4582 I ExperimentPackageManage: Package com.google.android.crashrecovery name not found! Using module version.
+12-05 17:15:18.786  1019  4582 I ExperimentPackageManage: Package com.google.android.profiling name not found! Using module version.
+12-05 17:15:18.786  1019  4582 I ExperimentPackageManage: Package com.google.android.bt name not found! Using module version.
+12-05 17:15:18.786  1019  4582 I ExperimentPackageManage: Package com.google.android.nfcservices name not found! Using module version.
+12-05 17:15:18.786  1019  4582 I ExperimentPackageManage: Package com.google.android.webapp name not found! Using module version.
+12-05 17:15:18.786  1019  4582 I ExperimentPackageManage: Package com.google.android.telephonycore name not found! Using module version.
+12-05 17:15:18.786  1019  4582 I ExperimentPackageManage: Package com.google.android.uprobestats name not found! Using module version.
+12-05 17:15:18.786  1019  4582 I ExperimentPackageManage: Package com.google.android.uwb name not found! Using module version.
+12-05 17:15:18.786  1019  4582 I ExperimentPackageManage: Package com.google.android.cellbroadcast name not found! Using module version.
+12-05 17:15:18.786  1019  4582 I ExperimentPackageManage: Package com.google.android.cellbroadcast name not found! Using module version.
+12-05 17:15:18.788  1019  4582 I ExperimentPackageManage: Package com.google.android.appsearch name not found! Using module version.
+12-05 17:15:18.788  1019  4582 I ExperimentPackageManage: Package com.google.android.scheduling name not found! Using module version.
+12-05 17:15:18.788  1019  4582 I ExperimentPackageManage: Package com.google.android.art name not found! Using module version.
+12-05 17:15:18.789  1019  4582 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.people [CONTEXT service_id=204 ]
+12-05 17:15:18.789  1019  4582 W PhenotypeConfigurationU: akyf: No package exists for config package: com.google.android.gms.people
+12-05 17:15:18.789  1019  4582 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@223616104@22.36.16 (180706-476895098):7)
+12-05 17:15:18.789  1019  4582 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@223616104@22.36.16 (180706-476895098):6)
+12-05 17:15:18.789  1019  4582 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@223616104@22.36.16 (180706-476895098):2)
+12-05 17:15:18.789  1019  4582 W PhenotypeConfigurationU: 	at lvp.onHandleIntent(:com.google.android.gms@223616104@22.36.16 (180706-476895098):4)
+12-05 17:15:18.789  1019  4582 W PhenotypeConfigurationU: 	at duq.run(:com.google.android.gms@223616104@22.36.16 (180706-476895098):3)
+12-05 17:15:18.789  1019  4582 W PhenotypeConfigurationU: 	at dup.run(:com.google.android.gms@223616104@22.36.16 (180706-476895098):11)
+12-05 17:15:18.789  1019  4582 W PhenotypeConfigurationU: 	at bcuy.run(:com.google.android.gms@223616104@22.36.16 (180706-476895098):2)
+12-05 17:15:18.789  1019  4582 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-05 17:15:18.789  1019  4582 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-05 17:15:18.789  1019  4582 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:923)
+12-05 17:15:18.791  1019  4567 I ExperimentPackageManage: Package com.google.android.as name not found! Using module version.
+12-05 17:15:18.792  1019  4567 I ExperimentPackageManage: Package com.android.refreshratecontrol name not found! Using module version.
+12-05 17:15:18.792  1019  4567 I ExperimentPackageManage: Package com.google.android.as name not found! Using module version.
+12-05 17:15:18.792  1019  4567 I ExperimentPackageManage: Package com.google.android.apps.nexuslauncher name not found! Using module version.
+12-05 17:15:18.793  1019  4567 I ExperimentPackageManage: Package com.google.oslo name not found! Using module version.
+12-05 17:15:18.793  1019  4567 I ExperimentPackageManage: Package com.google.android.art name not found! Using module version.
+12-05 17:15:18.793  1019  4567 I ExperimentPackageManage: Package com.google.android.art name not found! Using module version.
+12-05 17:15:18.794  1019  4567 I ExperimentPackageManage: Package com.android.media name not found! Using module version.
+12-05 17:15:18.794  1019  4567 I ExperimentPackageManage: Package com.android.media.swcodec name not found! Using module version.
+12-05 17:15:18.795  1019  4567 I ExperimentPackageManage: Package com.google.android.appsearch name not found! Using module version.
+12-05 17:15:18.795  1019  4567 I ExperimentPackageManage: Package com.android.neuralnetworks name not found! Using module version.
+12-05 17:15:18.795  1019  4567 I ExperimentPackageManage: Package com.google.android.odad name not found! Using module version.
+12-05 17:15:18.795  1019  4567 I ExperimentPackageManage: Package com.android.media name not found! Using module version.
+12-05 17:15:18.796  1019  4567 I ExperimentPackageManage: Package com.google.android.adservices name not found! Using module version.
+12-05 17:15:18.796  1019  4567 I ExperimentPackageManage: Package com.google.android.as.oss name not found! Using module version.
+12-05 17:15:18.796  1019  4567 I ExperimentPackageManage: Package 1 name not found! Using module version.
+12-05 17:15:18.797  1019  4567 I ExperimentPackageManage: Package com.google.android.sdksandbox name not found! Using module version.
+12-05 17:15:18.798  1019  4567 I ExperimentPackageManage: Package rkpd name not found! Using module version.
+12-05 17:15:18.798  1019  4567 I ExperimentPackageManage: Package com.google.android.devicelockcontroller name not found! Using module version.
+12-05 17:15:18.798  1019  4567 I ExperimentPackageManage: Package com.google.android.healthfitness name not found! Using module version.
+12-05 17:15:18.798  1019  4567 I ExperimentPackageManage: Package android.companion name not found! Using module version.
+12-05 17:15:18.798  1019  4567 I ExperimentPackageManage: Package com.google.android.ondevicepersonalization name not found! Using module version.
+12-05 17:15:18.798  1019  4567 I ExperimentPackageManage: Package com.google.android.healthfitness name not found! Using module version.
+12-05 17:15:18.799  1019  4567 I ExperimentPackageManage: Package com.google.android.aicore name not found! Using module version.
+12-05 17:15:18.799  1019  4567 I ExperimentPackageManage: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-05 17:15:18.800  1019  4567 I ExperimentPackageManage: Package com.google.android.audioproxy name not found! Using module version.
+12-05 17:15:18.800  1019  4567 I ExperimentPackageManage: Package com.google.android.healthfitness name not found! Using module version.
+12-05 17:15:18.801  1019  4567 I ExperimentPackageManage: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-05 17:15:18.802  1019  4567 I ExperimentPackageManage: Package com.google.android.apps.safetycore name not found! Using module version.
+12-05 17:15:18.802  1019  4567 I ExperimentPackageManage: Package com.google.android.crashrecovery name not found! Using module version.
+12-05 17:15:18.803  1019  4567 I ExperimentPackageManage: Package com.google.android.profiling name not found! Using module version.
+12-05 17:15:18.803  1019  4567 I ExperimentPackageManage: Package com.google.android.bt name not found! Using module version.
+12-05 17:15:18.803  1019  4567 I ExperimentPackageManage: Package com.google.android.nfcservices name not found! Using module version.
+12-05 17:15:18.803  1019  4567 I ExperimentPackageManage: Package com.google.android.webapp name not found! Using module version.
+12-05 17:15:18.803  1019  4567 I ExperimentPackageManage: Package com.google.android.telephonycore name not found! Using module version.
+12-05 17:15:18.803  1019  4567 I ExperimentPackageManage: Package com.google.android.uprobestats name not found! Using module version.
+12-05 17:15:18.804  1019  4567 I ExperimentPackageManage: Package com.google.android.uwb name not found! Using module version.
+12-05 17:15:18.804  1019  4567 I ExperimentPackageManage: Package com.google.android.cellbroadcast name not found! Using module version.
+12-05 17:15:18.804  1019  4567 I ExperimentPackageManage: Package com.google.android.cellbroadcast name not found! Using module version.
+12-05 17:15:18.805  1019  4567 I ExperimentPackageManage: Package com.google.android.appsearch name not found! Using module version.
+12-05 17:15:18.805  1019  4567 I ExperimentPackageManage: Package com.google.android.scheduling name not found! Using module version.
+12-05 17:15:18.806  1019  4567 I ExperimentPackageManage: Package com.google.android.art name not found! Using module version.
+12-05 17:15:18.807  1019  4567 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.westworld [CONTEXT service_id=204 ]
+12-05 17:15:18.807  1019  4567 W PhenotypeConfigurationU: akyf: No package exists for config package: com.google.android.westworld
+12-05 17:15:18.807  1019  4567 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@223616104@22.36.16 (180706-476895098):7)
+12-05 17:15:18.807  1019  4567 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@223616104@22.36.16 (180706-476895098):6)
+12-05 17:15:18.807  1019  4567 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@223616104@22.36.16 (180706-476895098):2)
+12-05 17:15:18.807  1019  4567 W PhenotypeConfigurationU: 	at lvp.onHandleIntent(:com.google.android.gms@223616104@22.36.16 (180706-476895098):4)
+12-05 17:15:18.807  1019  4567 W PhenotypeConfigurationU: 	at duq.run(:com.google.android.gms@223616104@22.36.16 (180706-476895098):3)
+12-05 17:15:18.807  1019  4567 W PhenotypeConfigurationU: 	at dup.run(:com.google.android.gms@223616104@22.36.16 (180706-476895098):11)
+12-05 17:15:18.807  1019  4567 W PhenotypeConfigurationU: 	at bcuy.run(:com.google.android.gms@223616104@22.36.16 (180706-476895098):2)
+12-05 17:15:18.807  1019  4567 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-05 17:15:18.807  1019  4567 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-05 17:15:18.807  1019  4567 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:923)
+12-05 17:15:18.834  1019  4571 I ExperimentPackageManage: Package com.google.android.as name not found! Using module version.
+12-05 17:15:18.835  1019  4571 I ExperimentPackageManage: Package com.android.refreshratecontrol name not found! Using module version.
+12-05 17:15:18.835  1019  4571 I ExperimentPackageManage: Package com.google.android.as name not found! Using module version.
+12-05 17:15:18.835  1019  4571 I ExperimentPackageManage: Package com.google.android.apps.nexuslauncher name not found! Using module version.
+12-05 17:15:18.835  1019  4571 I ExperimentPackageManage: Package com.google.oslo name not found! Using module version.
+12-05 17:15:18.836  1019  4571 I ExperimentPackageManage: Package com.google.android.art name not found! Using module version.
+12-05 17:15:18.836  1019  4571 I ExperimentPackageManage: Package com.google.android.art name not found! Using module version.
+12-05 17:15:18.837  1019  4571 I ExperimentPackageManage: Package com.android.media name not found! Using module version.
+12-05 17:15:18.837  1019  4571 I ExperimentPackageManage: Package com.android.media.swcodec name not found! Using module version.
+12-05 17:15:18.838  1019  4571 I ExperimentPackageManage: Package com.google.android.appsearch name not found! Using module version.
+12-05 17:15:18.838  1019  4571 I ExperimentPackageManage: Package com.android.neuralnetworks name not found! Using module version.
+12-05 17:15:18.838  1019  4571 I ExperimentPackageManage: Package com.google.android.odad name not found! Using module version.
+12-05 17:15:18.838  1019  4571 I ExperimentPackageManage: Package com.android.media name not found! Using module version.
+12-05 17:15:18.839  1019  4571 I ExperimentPackageManage: Package com.google.android.adservices name not found! Using module version.
+12-05 17:15:18.839  1019  4571 I ExperimentPackageManage: Package com.google.android.as.oss name not found! Using module version.
+12-05 17:15:18.839  1019  4571 I ExperimentPackageManage: Package 1 name not found! Using module version.
+12-05 17:15:18.840  1019  4571 I ExperimentPackageManage: Package com.google.android.sdksandbox name not found! Using module version.
+12-05 17:15:18.840  1019  4571 I ExperimentPackageManage: Package rkpd name not found! Using module version.
+12-05 17:15:18.840  1019  4571 I ExperimentPackageManage: Package com.google.android.devicelockcontroller name not found! Using module version.
+12-05 17:15:18.840  1019  4571 I ExperimentPackageManage: Package com.google.android.healthfitness name not found! Using module version.
+12-05 17:15:18.841  1019  4571 I ExperimentPackageManage: Package android.companion name not found! Using module version.
+12-05 17:15:18.841  1019  4571 I ExperimentPackageManage: Package com.google.android.ondevicepersonalization name not found! Using module version.
+12-05 17:15:18.841  1019  4571 I ExperimentPackageManage: Package com.google.android.healthfitness name not found! Using module version.
+12-05 17:15:18.841  1019  4571 I ExperimentPackageManage: Package com.google.android.aicore name not found! Using module version.
+12-05 17:15:18.841  1019  4571 I ExperimentPackageManage: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-05 17:15:18.842  1019  4571 I ExperimentPackageManage: Package com.google.android.audioproxy name not found! Using module version.
+12-05 17:15:18.842  1019  4571 I ExperimentPackageManage: Package com.google.android.healthfitness name not found! Using module version.
+12-05 17:15:18.843  1019  4571 I ExperimentPackageManage: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-05 17:15:18.845  1019  4571 I ExperimentPackageManage: Package com.google.android.apps.safetycore name not found! Using module version.
+12-05 17:15:18.845  1019  4571 I ExperimentPackageManage: Package com.google.android.crashrecovery name not found! Using module version.
+12-05 17:15:18.845  1019  4571 I ExperimentPackageManage: Package com.google.android.profiling name not found! Using module version.
+12-05 17:15:18.845  1019  4571 I ExperimentPackageManage: Package com.google.android.bt name not found! Using module version.
+12-05 17:15:18.845  1019  4571 I ExperimentPackageManage: Package com.google.android.nfcservices name not found! Using module version.
+12-05 17:15:18.845  1019  4571 I ExperimentPackageManage: Package com.google.android.webapp name not found! Using module version.
+12-05 17:15:18.845  1019  4571 I ExperimentPackageManage: Package com.google.android.telephonycore name not found! Using module version.
+12-05 17:15:18.845  1019  4571 I ExperimentPackageManage: Package com.google.android.uprobestats name not found! Using module version.
+12-05 17:15:18.846  1019  4571 I ExperimentPackageManage: Package com.google.android.uwb name not found! Using module version.
+12-05 17:15:18.846  1019  4571 I ExperimentPackageManage: Package com.google.android.cellbroadcast name not found! Using module version.
+12-05 17:15:18.846  1019  4571 I ExperimentPackageManage: Package com.google.android.cellbroadcast name not found! Using module version.
+12-05 17:15:18.847  1019  4571 I ExperimentPackageManage: Package com.google.android.appsearch name not found! Using module version.
+12-05 17:15:18.847  1019  4571 I ExperimentPackageManage: Package com.google.android.scheduling name not found! Using module version.
+12-05 17:15:18.847  1019  4571 I ExperimentPackageManage: Package com.google.android.art name not found! Using module version.
+12-05 17:15:18.848  1019  4571 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.phenotype [CONTEXT service_id=204 ]
+12-05 17:15:18.848  1019  4571 W PhenotypeConfigurationU: akyf: No package exists for config package: com.google.android.gms.phenotype
+12-05 17:15:18.848  1019  4571 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@223616104@22.36.16 (180706-476895098):7)
+12-05 17:15:18.848  1019  4571 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@223616104@22.36.16 (180706-476895098):6)
+12-05 17:15:18.848  1019  4571 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@223616104@22.36.16 (180706-476895098):2)
+12-05 17:15:18.848  1019  4571 W PhenotypeConfigurationU: 	at lvp.onHandleIntent(:com.google.android.gms@223616104@22.36.16 (180706-476895098):4)
+12-05 17:15:18.848  1019  4571 W PhenotypeConfigurationU: 	at duq.run(:com.google.android.gms@223616104@22.36.16 (180706-476895098):3)
+12-05 17:15:18.848  1019  4571 W PhenotypeConfigurationU: 	at dup.run(:com.google.android.gms@223616104@22.36.16 (180706-476895098):11)
+12-05 17:15:18.848  1019  4571 W PhenotypeConfigurationU: 	at bcuy.run(:com.google.android.gms@223616104@22.36.16 (180706-476895098):2)
+12-05 17:15:18.848  1019  4571 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-05 17:15:18.848  1019  4571 W PhenotypeConfigurationU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-05 17:15:18.848  1019  4571 W PhenotypeConfigurationU: 	at java.lang.Thread.run(Thread.java:923)
+12-05 17:15:18.965  4132  4194 I Finsky  : [292] Successfully collected the device disk space info.
+12-05 17:15:18.988  3546  3806 I ChimeraSrvcProxy: NullBinder for com.google.android.gms.languageprofile.service.START triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-05 17:15:18.997  1953  2022 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 556)
+12-05 17:15:18.997  1953  2022 W GmsClient: IGmsServiceBroker.getService failed
+12-05 17:15:18.997  1953  2022 W GmsClient: android.os.DeadObjectException: Transaction failed on small parcel; remote process probably died
+12-05 17:15:18.997  1953  2022 W GmsClient: 	at android.os.BinderProxy.transactNative(Native Method)
+12-05 17:15:18.997  1953  2022 W GmsClient: 	at android.os.BinderProxy.transact(BinderProxy.java:540)
+12-05 17:15:18.997  1953  2022 W GmsClient: 	at qjo.v(PG:14)
+12-05 17:15:18.997  1953  2022 W GmsClient: 	at qhf.run(PG:5)
+12-05 17:15:18.997  1953  2022 W GmsClient: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-05 17:15:18.997  1953  2022 W GmsClient: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-05 17:15:18.997  1953  2022 W GmsClient: 	at android.os.Looper.loop(Looper.java:223)
+12-05 17:15:18.997  1953  2022 W GmsClient: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-05 17:15:19.030  1141  1141 D RetryBindingHandler: Handle WHAT_RETRY_GET_LOCAL_CLOUDCAST_SERVICE_INFO message
+12-05 17:15:19.031  2434  2434 E cr_LocalGrpcAuthService: Calling package not allowed.
+12-05 17:15:19.031  1141  1141 E LocalGrpcAuthClientImpl: invalid message
+12-05 17:15:19.031  1141  1141 D RetryBindingHandler: retry get auth info
+12-05 17:15:19.031  1141  1141 D RetryBindingHandler: send message in 2000 ms
+12-05 17:15:19.031  1141  1141 E cr_AssistantManagerInternal$AssistantLocalGrpcAuthCallback: the port or token cannot be retrieved from local grpc client
+12-05 17:15:19.096  3546  3806 I ChimeraSrvcProxy: NullBinder for com.google.android.gms.auth.cryptauth.cryptauthservice.START triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-05 17:15:19.104  1019  1543 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 536)
+12-05 17:15:19.104  1019  1543 W GmsClient: IGmsServiceBroker.getService failed
+12-05 17:15:19.104  1019  1543 W GmsClient: android.os.DeadObjectException: Transaction failed on small parcel; remote process probably died
+12-05 17:15:19.104  1019  1543 W GmsClient: 	at android.os.BinderProxy.transactNative(Native Method)
+12-05 17:15:19.104  1019  1543 W GmsClient: 	at android.os.BinderProxy.transact(BinderProxy.java:540)
+12-05 17:15:19.104  1019  1543 W GmsClient: 	at nut.fj(:com.google.android.gms@223616104@22.36.16 (180706-476895098):5)
+12-05 17:15:19.104  1019  1543 W GmsClient: 	at nsz.s(:com.google.android.gms@223616104@22.36.16 (180706-476895098):13)
+12-05 17:15:19.104  1019  1543 W GmsClient: 	at ncr.run(:com.google.android.gms@223616104@22.36.16 (180706-476895098):5)
+12-05 17:15:19.104  1019  1543 W GmsClient: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-05 17:15:19.104  1019  1543 W GmsClient: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-05 17:15:19.104  1019  1543 W GmsClient: 	at zla.hP(:com.google.android.gms@223616104@22.36.16 (180706-476895098):0)
+12-05 17:15:19.104  1019  1543 W GmsClient: 	at zla.dispatchMessage(:com.google.android.gms@223616104@22.36.16 (180706-476895098):11)
+12-05 17:15:19.104  1019  1543 W GmsClient: 	at android.os.Looper.loop(Looper.java:223)
+12-05 17:15:19.104  1019  1543 W GmsClient: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-05 17:15:19.372  4132  4194 I Finsky  : [292] Successfully collected the device disk space info.
+12-05 17:15:19.630  1141  4537 D BindingManager: with
+12-05 17:15:19.631  2434  2434 W cr_GrpcIpcUidPolicy: Signaure hash T3FWTW4FrfZGfnxVLvvYYYrf02Ws4NZTsvI808lwDxA= not in whitelisted signatures
+12-05 17:15:19.631  2434  2434 E cr_GrpcIpcUidPolicy: Unauthorized access attempt from com.google.android.katniss
+12-05 17:15:19.631  2434  2434 E cr_GrpcIpcSocketService: Calling package not allowed.
+12-05 17:15:19.631  1141  1141 E GrpcIpcSocketClientImpl: invalid message
+12-05 17:15:19.631  1141  4537 E native  : E0000 00:00:1796490919.631862    4537 grpc_ipc_socket_client.cc:77] Error for usonia-ipc-socket
+12-05 17:15:19.631  1141  4537 E native  : E0000 00:00:1796490919.631887    4537 android_grpc_builder.cc:149] Could not get a socket for binder:com.google.android.apps.mediashell:usonia-ipc-socket
+12-05 17:15:19.631  1141  4537 E native  : E0000 00:00:1796490919.631900    4537 grpc_manager_impl.cc:634] GRPC[uri=]: Grpc cannot connect to host {UNDEFINED}
+12-05 17:15:19.631  1141  4537 E native  : E0000 00:00:1796490919.631909    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:19.631  1141  4537 W native  : W0000 00:00:1796490919.631916    4537 grpc_auth_manager_with_grpc_ipc.cc:65] IPC for Auth.AuthReadyStreaming closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:19.631  1141  4537 E native  : E0000 00:00:1796490919.631924    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:19.631  1141  4537 W native  : W0000 00:00:1796490919.631930    4537 distributed_service_discovery_with_grpc_ipc.cc:150] IPC for DistributedServiceDiscovery.AddService closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:19.631  1141  4537 E native  : E0000 00:00:1796490919.631937    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:19.631  1141  4537 W native  : W0000 00:00:1796490919.631942    4537 distributed_service_discovery_with_grpc_ipc.cc:64] IPC for DistributedServiceDiscovery.UpdateObservers closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:19.631  1141  4537 E native  : E0000 00:00:1796490919.631947    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:19.631  1141  4537 W native  : W0000 00:00:1796490919.631951    4537 distributed_service_discovery_with_grpc_ipc.cc:251] IPC for DistributedServiceDiscovery.GetIamMode closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:19.631  1141  4537 E native  : E0000 00:00:1796490919.631958    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:19.631  1141  4537 W native  : W0000 00:00:1796490919.631962    4537 metrics_recorder_with_grpc_ipc.cc:164] IPC for MetricsRecorder.RecordMetrics closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:19.631  1141  4537 E native  : E0000 00:00:1796490919.631969    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:19.631  1141  4537 W native  : W0000 00:00:1796490919.631974    4537 synchronous_sound_player_with_grpc_ipc.cc:173] IPC for SynchronousSoundPlayer.UpdateSound closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:19.631  1141  4537 E native  : E0000 00:00:1796490919.631981    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:19.631  1141  4537 E native  : E0000 00:00:1796490919.631985    4537 ipc_common.h:486] Error in fetching local device info: [error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:19.631  1141  4537 E native  : E0000 00:00:1796490919.631992    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:19.631  1141  4537 W native  : W0000 00:00:1796490919.631996    4537 directory_service_with_grpc_ipc.cc:123] IPC for DirectoryService.ObserveCommonTime closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:19.632  1141  4537 E native  : E0000 00:00:1796490919.632003    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:19.632  1141  4537 E native  : E0000 00:00:1796490919.632007    4537 directory_service_with_grpc_ipc.cc:277] IPC for DirectoryService.UpdateStateObservers closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:19.632  1141  4537 E native  : E0000 00:00:1796490919.632015    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:19.632  1141  4537 E native  : E0000 00:00:1796490919.632019    4537 directory_service_with_grpc_ipc.cc:378] IPC for DirectoryService.UpdateMessageObservers closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:19.632  1141  4537 E native  : E0000 00:00:1796490919.632025    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:19.632  1141  4537 W native  : W0000 00:00:1796490919.632031    4537 state_manager_with_grpc_ipc.cc:74] IPC for StateManager.ReceiveStateUpdates closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:20.541  4132  4194 I Finsky  : [292] Successfully collected the device disk space info.
+12-05 17:15:20.632  1141  4537 D BindingManager: with
+12-05 17:15:20.633  2434  2434 W cr_GrpcIpcUidPolicy: Signaure hash T3FWTW4FrfZGfnxVLvvYYYrf02Ws4NZTsvI808lwDxA= not in whitelisted signatures
+12-05 17:15:20.633  2434  2434 E cr_GrpcIpcUidPolicy: Unauthorized access attempt from com.google.android.katniss
+12-05 17:15:20.633  2434  2434 E cr_GrpcIpcSocketService: Calling package not allowed.
+12-05 17:15:20.633  1141  1141 E GrpcIpcSocketClientImpl: invalid message
+12-05 17:15:20.634  1141  4537 E native  : E0000 00:00:1796490920.634025    4537 grpc_ipc_socket_client.cc:77] Error for usonia-ipc-socket
+12-05 17:15:20.634  1141  4537 E native  : E0000 00:00:1796490920.634050    4537 android_grpc_builder.cc:149] Could not get a socket for binder:com.google.android.apps.mediashell:usonia-ipc-socket
+12-05 17:15:20.634  1141  4537 E native  : E0000 00:00:1796490920.634065    4537 grpc_manager_impl.cc:634] GRPC[uri=]: Grpc cannot connect to host {UNDEFINED}
+12-05 17:15:20.634  1141  4537 E native  : E0000 00:00:1796490920.634076    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:20.634  1141  4537 W native  : W0000 00:00:1796490920.634122    4537 grpc_auth_manager_with_grpc_ipc.cc:65] IPC for Auth.AuthReadyStreaming closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:20.634  1141  4537 E native  : E0000 00:00:1796490920.634133    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:20.634  1141  4537 W native  : W0000 00:00:1796490920.634139    4537 distributed_service_discovery_with_grpc_ipc.cc:150] IPC for DistributedServiceDiscovery.AddService closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:20.634  1141  4537 E native  : E0000 00:00:1796490920.634147    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:20.634  1141  4537 W native  : W0000 00:00:1796490920.634152    4537 distributed_service_discovery_with_grpc_ipc.cc:64] IPC for DistributedServiceDiscovery.UpdateObservers closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:20.634  1141  4537 E native  : E0000 00:00:1796490920.634158    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:20.634  1141  4537 W native  : W0000 00:00:1796490920.634163    4537 distributed_service_discovery_with_grpc_ipc.cc:251] IPC for DistributedServiceDiscovery.GetIamMode closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:20.634  1141  4537 E native  : E0000 00:00:1796490920.634170    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:20.634  1141  4537 W native  : W0000 00:00:1796490920.634175    4537 metrics_recorder_with_grpc_ipc.cc:164] IPC for MetricsRecorder.RecordMetrics closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:20.634  1141  4537 E native  : E0000 00:00:1796490920.634183    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:20.634  1141  4537 W native  : W0000 00:00:1796490920.634188    4537 synchronous_sound_player_with_grpc_ipc.cc:173] IPC for SynchronousSoundPlayer.UpdateSound closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:20.634  1141  4537 E native  : E0000 00:00:1796490920.634195    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:20.634  1141  4537 E native  : E0000 00:00:1796490920.634200    4537 ipc_common.h:486] Error in fetching local device info: [error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:20.634  1141  4537 E native  : E0000 00:00:1796490920.634207    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:20.634  1141  4537 W native  : W0000 00:00:1796490920.634214    4537 directory_service_with_grpc_ipc.cc:123] IPC for DirectoryService.ObserveCommonTime closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:20.634  1141  4537 E native  : E0000 00:00:1796490920.634221    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:20.634  1141  4537 E native  : E0000 00:00:1796490920.634226    4537 directory_service_with_grpc_ipc.cc:277] IPC for DirectoryService.UpdateStateObservers closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:20.634  1141  4537 E native  : E0000 00:00:1796490920.634233    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:20.634  1141  4537 E native  : E0000 00:00:1796490920.634239    4537 directory_service_with_grpc_ipc.cc:378] IPC for DirectoryService.UpdateMessageObservers closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:20.634  1141  4537 E native  : E0000 00:00:1796490920.634245    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:20.634  1141  4537 W native  : W0000 00:00:1796490920.634251    4537 state_manager_with_grpc_ipc.cc:74] IPC for StateManager.ReceiveStateUpdates closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:20.849  4132  4194 I Finsky  : [292] Successfully collected the device disk space info.
+12-05 17:15:20.971  4132  4194 I Finsky  : [292] Successfully collected the device disk space info.
+12-05 17:15:21.031  1141  1141 D RetryBindingHandler: Handle WHAT_RETRY_GET_LOCAL_CLOUDCAST_SERVICE_INFO message
+12-05 17:15:21.032  2434  2434 E cr_LocalGrpcAuthService: Calling package not allowed.
+12-05 17:15:21.033  1141  1141 E LocalGrpcAuthClientImpl: invalid message
+12-05 17:15:21.033  1141  1141 D RetryBindingHandler: retry get auth info
+12-05 17:15:21.033  1141  1141 D RetryBindingHandler: send message in 4000 ms
+12-05 17:15:21.033  1141  1141 E cr_AssistantManagerInternal$AssistantLocalGrpcAuthCallback: the port or token cannot be retrieved from local grpc client
+12-05 17:15:21.338  4132  4194 I Finsky  : [292] Successfully collected the device disk space info.
+12-05 17:15:21.511  4132  4194 I Finsky  : [292] Successfully collected the device disk space info.
+12-05 17:15:21.512  4132  4308 I Finsky  : [347] Successfully collected the device disk space info.
+12-05 17:15:22.540  4132  4132 I Finsky  : [2] SCH: job service start with id 9219.
+12-05 17:15:22.543  4132  4237 I Finsky  : [319] SCH: Satisfied jobs for 9219 are: 12-1
+12-05 17:15:22.543  4132  4311 I Finsky  : [349] SCH: Job 12-1 starting
+12-05 17:15:22.544  4132  4132 I Finsky  : [2] WM::SCH: Logging work start for 12-1
+12-05 17:15:22.544  4132  4132 I Finsky  : [2] [ContentSync] job started
+12-05 17:15:22.634  1141  4537 D BindingManager: with
+12-05 17:15:22.635  2434  2434 W cr_GrpcIpcUidPolicy: Signaure hash T3FWTW4FrfZGfnxVLvvYYYrf02Ws4NZTsvI808lwDxA= not in whitelisted signatures
+12-05 17:15:22.635  2434  2434 E cr_GrpcIpcUidPolicy: Unauthorized access attempt from com.google.android.katniss
+12-05 17:15:22.635  2434  2434 E cr_GrpcIpcSocketService: Calling package not allowed.
+12-05 17:15:22.636  1141  1141 E GrpcIpcSocketClientImpl: invalid message
+12-05 17:15:22.636  1141  4537 E native  : E0000 00:00:1796490922.636235    4537 grpc_ipc_socket_client.cc:77] Error for usonia-ipc-socket
+12-05 17:15:22.636  1141  4537 E native  : E0000 00:00:1796490922.636261    4537 android_grpc_builder.cc:149] Could not get a socket for binder:com.google.android.apps.mediashell:usonia-ipc-socket
+12-05 17:15:22.636  1141  4537 E native  : E0000 00:00:1796490922.636274    4537 grpc_manager_impl.cc:634] GRPC[uri=]: Grpc cannot connect to host {UNDEFINED}
+12-05 17:15:22.636  1141  4537 E native  : E0000 00:00:1796490922.636284    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:22.636  1141  4537 W native  : W0000 00:00:1796490922.636292    4537 grpc_auth_manager_with_grpc_ipc.cc:65] IPC for Auth.AuthReadyStreaming closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:22.636  1141  4537 E native  : E0000 00:00:1796490922.636300    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:22.636  1141  4537 W native  : W0000 00:00:1796490922.636304    4537 distributed_service_discovery_with_grpc_ipc.cc:150] IPC for DistributedServiceDiscovery.AddService closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:22.636  1141  4537 E native  : E0000 00:00:1796490922.636311    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:22.636  1141  4537 W native  : W0000 00:00:1796490922.636315    4537 distributed_service_discovery_with_grpc_ipc.cc:64] IPC for DistributedServiceDiscovery.UpdateObservers closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:22.636  1141  4537 E native  : E0000 00:00:1796490922.636321    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:22.636  1141  4537 W native  : W0000 00:00:1796490922.636325    4537 distributed_service_discovery_with_grpc_ipc.cc:251] IPC for DistributedServiceDiscovery.GetIamMode closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:22.636  1141  4537 E native  : E0000 00:00:1796490922.636332    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:22.636  1141  4537 W native  : W0000 00:00:1796490922.636336    4537 metrics_recorder_with_grpc_ipc.cc:164] IPC for MetricsRecorder.RecordMetrics closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:22.636  1141  4537 E native  : E0000 00:00:1796490922.636343    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:22.636  1141  4537 W native  : W0000 00:00:1796490922.636348    4537 synchronous_sound_player_with_grpc_ipc.cc:173] IPC for SynchronousSoundPlayer.UpdateSound closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:22.636  1141  4537 E native  : E0000 00:00:1796490922.636355    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:22.636  1141  4537 E native  : E0000 00:00:1796490922.636360    4537 ipc_common.h:486] Error in fetching local device info: [error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:22.636  1141  4537 E native  : E0000 00:00:1796490922.636367    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:22.636  1141  4537 W native  : W0000 00:00:1796490922.636371    4537 directory_service_with_grpc_ipc.cc:123] IPC for DirectoryService.ObserveCommonTime closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:22.636  1141  4537 E native  : E0000 00:00:1796490922.636377    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:22.636  1141  4537 E native  : E0000 00:00:1796490922.636382    4537 directory_service_with_grpc_ipc.cc:277] IPC for DirectoryService.UpdateStateObservers closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:22.636  1141  4537 E native  : E0000 00:00:1796490922.636388    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:22.636  1141  4537 E native  : E0000 00:00:1796490922.636392    4537 directory_service_with_grpc_ipc.cc:378] IPC for DirectoryService.UpdateMessageObservers closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:22.636  1141  4537 E native  : E0000 00:00:1796490922.636397    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:22.636  1141  4537 W native  : W0000 00:00:1796490922.636411    4537 state_manager_with_grpc_ipc.cc:74] IPC for StateManager.ReceiveStateUpdates closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:22.639  3546  3546 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+12-05 17:15:22.670  4132  4132 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.adbd' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-05 17:15:22.670  4132  4132 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.resolv' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-05 17:15:22.678  4132  4132 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.conscrypt' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-05 17:15:22.679  4132  4132 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.media' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-05 17:15:22.681  4132  4132 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.tzdata2' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-05 17:15:22.688  4132  4132 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.permission' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-05 17:15:22.690  4132  4132 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.neuralnetworks' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-05 17:15:22.693  4132  4132 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.ipsec' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-05 17:15:22.703  4132  4132 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.sdkext' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-05 17:15:22.705  4132  4132 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.wifi' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-05 17:15:22.707  4132  4132 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.tethering' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-05 17:15:22.708  4132  4132 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.extservices' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-05 17:15:22.715  4132  4132 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.os.statsd' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-05 17:15:22.719  4132  4132 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.media.swcodec' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-05 17:15:22.734  4132  4132 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.mediaprovider' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-05 17:15:22.736  4132  4132 E Finsky  : [2] [Counters] attempted to use a non-positive increment for: 9200
+12-05 17:15:22.736  4132  4132 I Finsky  : [2] App states replicator found 3 unowned apps
+12-05 17:15:22.742  4132  4210 I Finsky  : [305] Completed 0 account content syncs with 0 successful.
+12-05 17:15:22.742  4132  4132 I Finsky  : [2] [ContentSync] Installation state replication succeeded.
+12-05 17:15:22.742  4132  4132 I Finsky  : [2] SCH: jobFinished: 12-1. TimeElapsed: 198ms.
+12-05 17:15:22.742  4132  4132 I Finsky  : [2] WM::SCH: Logging work end for 12-1
+12-05 17:15:22.751  4132  4213 I Finsky  : [307] SCH: Scheduling phonesky job Id: 1-1337, CT: 1796490909101, Constraints: [{ L: 14893127, D: 58093127, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+12-05 17:15:22.751  4132  4213 I Finsky  : [307] SCH: Scheduling phonesky job Id: 10-4, CT: 1796490909013, Constraints: [{ L: 1200000, D: 86400000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+12-05 17:15:22.751  4132  4213 I Finsky  : [307] SCH: Scheduling phonesky job Id: 10-11, CT: 1796490909014, Constraints: [{ L: 600000, D: 86400000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+12-05 17:15:22.751  4132  4213 I Finsky  : [307] SCH: Scheduling phonesky job Id: 10-26, CT: 1796490909014, Constraints: [{ L: 600000, D: 86400000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+12-05 17:15:22.751  4132  4213 I Finsky  : [307] SCH: Scheduling phonesky job Id: 10-93, CT: 1796490909015, Constraints: [{ L: 300000, D: 86400000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+12-05 17:15:22.751  4132  4213 I Finsky  : [307] SCH: Scheduling phonesky job Id: 10-101, CT: 1796490909015, Constraints: [{ L: 60000, D: 86400000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+12-05 17:15:22.751  4132  4213 I Finsky  : [307] SCH: Scheduling phonesky job Id: 10-123, CT: 1796490909016, Constraints: [{ L: 600000, D: 86400000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+12-05 17:15:22.755  4132  4209 I Finsky  : [304] SCH: Scheduling 1 system job(s)
+12-05 17:15:22.755  4132  4209 I Finsky  : [304] SCH: Scheduling system job Id: 9228, L: 46260, D: 58079473, C: false, I: false, N: 1
+12-05 17:15:22.758  4132  4311 I Finsky  : [349] SCH: job service finished with id 9219.
+12-05 17:15:24.010  3546  3840 I ChimeraSrvcProxy: NullBinder for com.google.android.gms.languageprofile.service.START triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-05 17:15:24.020  1953  2022 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 556)
+12-05 17:15:24.020  1953  2022 W GmsClient: IGmsServiceBroker.getService failed
+12-05 17:15:24.020  1953  2022 W GmsClient: android.os.DeadObjectException: Transaction failed on small parcel; remote process probably died
+12-05 17:15:24.020  1953  2022 W GmsClient: 	at android.os.BinderProxy.transactNative(Native Method)
+12-05 17:15:24.020  1953  2022 W GmsClient: 	at android.os.BinderProxy.transact(BinderProxy.java:540)
+12-05 17:15:24.020  1953  2022 W GmsClient: 	at qjo.v(PG:14)
+12-05 17:15:24.020  1953  2022 W GmsClient: 	at qhf.run(PG:5)
+12-05 17:15:24.020  1953  2022 W GmsClient: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-05 17:15:24.020  1953  2022 W GmsClient: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-05 17:15:24.020  1953  2022 W GmsClient: 	at android.os.Looper.loop(Looper.java:223)
+12-05 17:15:24.020  1953  2022 W GmsClient: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-05 17:15:24.111  3546  3840 I ChimeraSrvcProxy: NullBinder for com.google.android.gms.auth.cryptauth.cryptauthservice.START triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-05 17:15:24.121  1019  1543 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 536)
+12-05 17:15:24.121  1019  1543 W GmsClient: IGmsServiceBroker.getService failed
+12-05 17:15:24.121  1019  1543 W GmsClient: android.os.DeadObjectException: Transaction failed on small parcel; remote process probably died
+12-05 17:15:24.121  1019  1543 W GmsClient: 	at android.os.BinderProxy.transactNative(Native Method)
+12-05 17:15:24.121  1019  1543 W GmsClient: 	at android.os.BinderProxy.transact(BinderProxy.java:540)
+12-05 17:15:24.121  1019  1543 W GmsClient: 	at nut.fj(:com.google.android.gms@223616104@22.36.16 (180706-476895098):5)
+12-05 17:15:24.121  1019  1543 W GmsClient: 	at nsz.s(:com.google.android.gms@223616104@22.36.16 (180706-476895098):13)
+12-05 17:15:24.121  1019  1543 W GmsClient: 	at ncr.run(:com.google.android.gms@223616104@22.36.16 (180706-476895098):5)
+12-05 17:15:24.121  1019  1543 W GmsClient: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-05 17:15:24.121  1019  1543 W GmsClient: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-05 17:15:24.121  1019  1543 W GmsClient: 	at zla.hP(:com.google.android.gms@223616104@22.36.16 (180706-476895098):0)
+12-05 17:15:24.121  1019  1543 W GmsClient: 	at zla.dispatchMessage(:com.google.android.gms@223616104@22.36.16 (180706-476895098):11)
+12-05 17:15:24.121  1019  1543 W GmsClient: 	at android.os.Looper.loop(Looper.java:223)
+12-05 17:15:24.121  1019  1543 W GmsClient: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-05 17:15:24.543  4613  4613 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-05 17:15:24.545  4613  4613 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-05 17:15:24.545  4613  4613 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-05 17:15:24.545  4613  4613 I AndroidRuntime: Using default boot image
+12-05 17:15:24.545  4613  4613 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-05 17:15:24.545  4613  4613 I AndroidRuntime: Leaving lock profiling enabled
+12-05 17:15:24.545  4613  4613 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-05 17:15:24.540  4613  4613 W app_process: type=1400 audit(0.0:107): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8449 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:15:24.540  4613  4613 I chatty  : uid=2000(shell) app_process identical 2 lines
+12-05 17:15:24.540  4613  4613 W app_process: type=1400 audit(0.0:110): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8449 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:15:24.597  4613  4613 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-05 17:15:24.598  4613  4613 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-05 17:15:24.601  4613  4613 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-05 17:15:24.601  4132  4194 I Finsky  : [292] Successfully collected the device disk space info.
+12-05 17:15:24.602  4132  4308 I Finsky  : [347] Successfully collected the device disk space info.
+12-05 17:15:24.602  4613  4613 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:15:24.603  4613  4613 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:15:24.611  4613  4613 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-05 17:15:24.613  4613  4613 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-05 17:15:24.640  1355  1355 E Clearcut-EventLogger: Unexpected log parameter tray_notification_count
+12-05 17:15:25.033  1141  1141 D RetryBindingHandler: Handle WHAT_RETRY_GET_LOCAL_CLOUDCAST_SERVICE_INFO message
+12-05 17:15:25.034  2434  2434 E cr_LocalGrpcAuthService: Calling package not allowed.
+12-05 17:15:25.035  1141  1141 E LocalGrpcAuthClientImpl: invalid message
+12-05 17:15:25.035  1141  1141 D RetryBindingHandler: retry get auth info
+12-05 17:15:25.035  1141  1141 D RetryBindingHandler: send message in 8000 ms
+12-05 17:15:25.035  1141  1141 E cr_AssistantManagerInternal$AssistantLocalGrpcAuthCallback: the port or token cannot be retrieved from local grpc client
+12-05 17:15:25.182  4132  4308 I Finsky  : [347] Successfully collected the device disk space info.
+12-05 17:15:25.313  4132  4308 I chatty  : uid=10056(com.android.vending) BlockingExecuto identical 1 line
+12-05 17:15:25.448  4132  4308 I Finsky  : [347] Successfully collected the device disk space info.
+12-05 17:15:25.652  4613  4613 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@15952; boundsInParent: Rect(0, 0 - 1920, 0); boundsInScreen: Rect(0, 0 - 1920, 0); packageName: com.google.android.tvlauncher; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.google.android.tvlauncher:id/system_bar_background; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:25.665  4613  4613 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@42a12; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(2020, 673 - 1920, 673); packageName: com.google.android.tvlauncher; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:25.668  4613  4613 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@5ec8a; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(808, 976 - 808, 976); packageName: com.google.android.tvlauncher; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:25.668  4613  4613 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@54b1f; boundsInParent: Rect(0, 0 - 120, 120); boundsInScreen: Rect(160, 1142 - 280, 1080); packageName: com.google.android.tvlauncher; className: android.widget.ImageView; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: YouTube; tooltipText: null; viewIdResName: com.google.android.tvlauncher:id/channel_logo; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:25.669  4613  4613 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@6289a; boundsInParent: Rect(0, 0 - 544, 306); boundsInScreen: Rect(440, 1080 - 984, 1080); packageName: com.google.android.tvlauncher; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.google.android.tvlauncher:id/program_root; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: true; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_LONG_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:25.669  4613  4613 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@691b6; boundsInParent: Rect(0, 0 - 544, 306); boundsInScreen: Rect(1000, 1080 - 1544, 1080); packageName: com.google.android.tvlauncher; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.google.android.tvlauncher:id/program_root; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: true; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_LONG_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:25.669  4613  4613 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@6fad2; boundsInParent: Rect(0, 0 - 544, 306); boundsInScreen: Rect(1560, 1080 - 1920, 1080); packageName: com.google.android.tvlauncher; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.google.android.tvlauncher:id/program_root; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: true; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_LONG_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:25.669  4613  4613 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@56566; boundsInParent: Rect(0, 0 - 260, 35); boundsInScreen: Rect(90, 1274 - 350, 1080); packageName: com.google.android.tvlauncher; className: android.widget.TextView; text: YouTube; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.google.android.tvlauncher:id/logo_title; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:25.683  4613  4613 W AccessibilityNodeInfoDumper: Fetch time: 33ms
+--------- beginning of system
+12-05 17:15:25.684   475  1391 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@a34fe95
+12-05 17:15:25.688  4613  4613 D AndroidRuntime: Shutting down VM
+12-05 17:15:25.704  1355  1355 E Clearcut-EventLogger: Unexpected log parameter tray_notification_count
+12-05 17:15:25.755  4132  4308 I Finsky  : [347] Successfully collected the device disk space info.
+12-05 17:15:25.756  4132  4194 I Finsky  : [292] Successfully collected the device disk space info.
+12-05 17:15:25.758  4132  4355 I Finsky  : [363] Successfully collected the device disk space info.
+12-05 17:15:25.799  4132  4355 I Finsky  : [363] Successfully collected the device disk space info.
+12-05 17:15:26.168  4631  4631 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-05 17:15:26.169  4631  4631 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-05 17:15:26.169  4631  4631 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-05 17:15:26.169  4631  4631 I AndroidRuntime: Using default boot image
+12-05 17:15:26.170  4631  4631 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-05 17:15:26.170  4631  4631 I AndroidRuntime: Leaving lock profiling enabled
+12-05 17:15:26.170  4631  4631 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-05 17:15:26.164  4631  4631 W app_process: type=1400 audit(0.0:111): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8449 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:15:26.164  4631  4631 I chatty  : uid=2000(shell) app_process identical 2 lines
+12-05 17:15:26.164  4631  4631 W app_process: type=1400 audit(0.0:114): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8449 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:15:26.209  4631  4631 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-05 17:15:26.209  4631  4631 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-05 17:15:26.212  4631  4631 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-05 17:15:26.212  4631  4631 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:15:26.220  4631  4631 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-05 17:15:26.223  4631  4631 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-05 17:15:26.638  1141  4537 D BindingManager: with
+12-05 17:15:26.664  2434  2434 W cr_GrpcIpcUidPolicy: Signaure hash T3FWTW4FrfZGfnxVLvvYYYrf02Ws4NZTsvI808lwDxA= not in whitelisted signatures
+12-05 17:15:26.664  2434  2434 E cr_GrpcIpcUidPolicy: Unauthorized access attempt from com.google.android.katniss
+12-05 17:15:26.664  2434  2434 E cr_GrpcIpcSocketService: Calling package not allowed.
+12-05 17:15:26.664  1141  1141 E GrpcIpcSocketClientImpl: invalid message
+12-05 17:15:26.664  1141  4537 E native  : E0000 00:00:1796490926.664766    4537 grpc_ipc_socket_client.cc:77] Error for usonia-ipc-socket
+12-05 17:15:26.664  1141  4537 E native  : E0000 00:00:1796490926.664799    4537 android_grpc_builder.cc:149] Could not get a socket for binder:com.google.android.apps.mediashell:usonia-ipc-socket
+12-05 17:15:26.664  1141  4537 E native  : E0000 00:00:1796490926.664821    4537 grpc_manager_impl.cc:634] GRPC[uri=]: Grpc cannot connect to host {UNDEFINED}
+12-05 17:15:26.664  1141  4537 E native  : E0000 00:00:1796490926.664836    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:26.664  1141  4537 W native  : W0000 00:00:1796490926.664847    4537 grpc_auth_manager_with_grpc_ipc.cc:65] IPC for Auth.AuthReadyStreaming closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:26.664  1141  4537 E native  : E0000 00:00:1796490926.664858    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:26.664  1141  4537 W native  : W0000 00:00:1796490926.664864    4537 distributed_service_discovery_with_grpc_ipc.cc:150] IPC for DistributedServiceDiscovery.AddService closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:26.664  1141  4537 E native  : E0000 00:00:1796490926.664873    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:26.664  1141  4537 W native  : W0000 00:00:1796490926.664880    4537 distributed_service_discovery_with_grpc_ipc.cc:64] IPC for DistributedServiceDiscovery.UpdateObservers closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:26.664  1141  4537 E native  : E0000 00:00:1796490926.664888    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:26.664  1141  4537 W native  : W0000 00:00:1796490926.664894    4537 distributed_service_discovery_with_grpc_ipc.cc:251] IPC for DistributedServiceDiscovery.GetIamMode closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:26.664  1141  4537 E native  : E0000 00:00:1796490926.664903    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:26.664  1141  4537 W native  : W0000 00:00:1796490926.664910    4537 metrics_recorder_with_grpc_ipc.cc:164] IPC for MetricsRecorder.RecordMetrics closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:26.664  1141  4537 E native  : E0000 00:00:1796490926.664920    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:26.664  1141  4537 W native  : W0000 00:00:1796490926.664926    4537 synchronous_sound_player_with_grpc_ipc.cc:173] IPC for SynchronousSoundPlayer.UpdateSound closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:26.664  1141  4537 E native  : E0000 00:00:1796490926.664935    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:26.664  1141  4537 E native  : E0000 00:00:1796490926.664941    4537 ipc_common.h:486] Error in fetching local device info: [error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:26.664  1141  4537 E native  : E0000 00:00:1796490926.664951    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:26.664  1141  4537 W native  : W0000 00:00:1796490926.664958    4537 directory_service_with_grpc_ipc.cc:123] IPC for DirectoryService.ObserveCommonTime closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:26.664  1141  4537 E native  : E0000 00:00:1796490926.664966    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:26.664  1141  4537 E native  : E0000 00:00:1796490926.664973    4537 directory_service_with_grpc_ipc.cc:277] IPC for DirectoryService.UpdateStateObservers closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:26.664  1141  4537 E native  : E0000 00:00:1796490926.664982    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:26.664  1141  4537 E native  : E0000 00:00:1796490926.664988    4537 directory_service_with_grpc_ipc.cc:378] IPC for DirectoryService.UpdateMessageObservers closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:26.664  1141  4537 E native  : E0000 00:00:1796490926.664996    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:26.665  1141  4537 W native  : W0000 00:00:1796490926.665004    4537 state_manager_with_grpc_ipc.cc:74] IPC for StateManager.ReceiveStateUpdates closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:26.695  4132  4355 I Finsky  : [363] Successfully collected the device disk space info.
+12-05 17:15:26.747  4631  4631 D AndroidRuntime: Shutting down VM
+12-05 17:15:27.020  1953  2102 W katniss_search_NamedFutures: Timeout future task has been cancelled: 60000 milliseconds
+12-05 17:15:27.021  1953  1953 E katniss_search_SearchServiceStarter: Task 255 failed or timed out. Client 8591181327030464 disconnecting from SearchService!
+12-05 17:15:27.021  1953  1953 E katniss_search_SearchServiceStarter: java.util.concurrent.CancellationException: Task was cancelled.
+12-05 17:15:27.021  1953  1953 E katniss_search_SearchServiceStarter: 	at agnp.c(PG:3)
+12-05 17:15:27.021  1953  1953 E katniss_search_SearchServiceStarter: 	at agnp.get(PG:4)
+12-05 17:15:27.021  1953  1953 E katniss_search_SearchServiceStarter: 	at agrs.a(PG:1)
+12-05 17:15:27.021  1953  1953 E katniss_search_SearchServiceStarter: 	at agqi.p(PG:2)
+12-05 17:15:27.021  1953  1953 E katniss_search_SearchServiceStarter: 	at agqb.run(PG:4)
+12-05 17:15:27.021  1953  1953 E katniss_search_SearchServiceStarter: 	at jbz.run(PG:1)
+12-05 17:15:27.021  1953  1953 E katniss_search_SearchServiceStarter: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-05 17:15:27.021  1953  1953 E katniss_search_SearchServiceStarter: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-05 17:15:27.021  1953  1953 E katniss_search_SearchServiceStarter: 	at android.os.Looper.loop(Looper.java:223)
+12-05 17:15:27.021  1953  1953 E katniss_search_SearchServiceStarter: 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-05 17:15:27.021  1953  1953 E katniss_search_SearchServiceStarter: 	at java.lang.reflect.Method.invoke(Native Method)
+12-05 17:15:27.021  1953  1953 E katniss_search_SearchServiceStarter: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-05 17:15:27.021  1953  1953 E katniss_search_SearchServiceStarter: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-05 17:15:27.021  1953  3337 W katniss_search_SearchServiceCore: Abort, client detached.
+12-05 17:15:27.022  1953  3279 I katniss_search_BgTaskExecutorImpl: Starting EXCLUSIVE background task SEND_GSA_HOME_REQUEST.
+12-05 17:15:27.026  1953  3347 E katniss_search_BgTaskExecutorImpl: EXCLUSIVE background task SEND_GSA_HOME_REQUEST was cancelled.
+12-05 17:15:27.026  1953  3347 E katniss_search_BgTaskExecutorImpl: java.util.concurrent.CancellationException: Task was cancelled.
+12-05 17:15:27.026  1953  3347 E katniss_search_BgTaskExecutorImpl: 	at agnp.c(PG:3)
+12-05 17:15:27.026  1953  3347 E katniss_search_BgTaskExecutorImpl: 	at agnp.get(PG:4)
+12-05 17:15:27.026  1953  3347 E katniss_search_BgTaskExecutorImpl: 	at agrs.a(PG:1)
+12-05 17:15:27.026  1953  3347 E katniss_search_BgTaskExecutorImpl: 	at agqi.p(PG:2)
+12-05 17:15:27.026  1953  3347 E katniss_search_BgTaskExecutorImpl: 	at agqb.run(PG:4)
+12-05 17:15:27.026  1953  3347 E katniss_search_BgTaskExecutorImpl: 	at jdc.b(PG:1)
+12-05 17:15:27.026  1953  3347 E katniss_search_BgTaskExecutorImpl: 	at jdf.run(PG:1)
+12-05 17:15:27.026  1953  3347 E katniss_search_BgTaskExecutorImpl: 	at tjh.run(PG:1)
+12-05 17:15:27.026  1953  3347 E katniss_search_BgTaskExecutorImpl: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-05 17:15:27.026  1953  3347 E katniss_search_BgTaskExecutorImpl: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-05 17:15:27.026  1953  3347 E katniss_search_BgTaskExecutorImpl: 	at til.run(PG:2)
+12-05 17:15:27.026  1953  3347 E katniss_search_BgTaskExecutorImpl: 	at tit.run(PG:3)
+12-05 17:15:27.026  1953  3347 E katniss_search_BgTaskExecutorImpl: 	at java.lang.Thread.run(Thread.java:923)
+12-05 17:15:27.423  1141  1141 W katniss_interactor_CastIdRetrievalTask: Loading Cast Info...
+12-05 17:15:27.695   475  1391 I ActivityManager: Killing 1290:com.android.printspooler/u0a44 (adj 975): empty #17
+12-05 17:15:27.699   264   264 I Zygote  : Process 1290 exited due to signal 9 (Killed)
+12-05 17:15:27.741   475   515 I libprocessgroup: Successfully killed process cgroup uid 10044 pid 1290 in 45ms
+12-05 17:15:28.214  1141  1141 W katniss_interactor_CastIdRetrievalTask: Loading Cast Info...
+12-05 17:15:28.477  4132  4644 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10056; state: ENABLED
+12-05 17:15:28.732  4645  4645 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-05 17:15:28.733  4645  4645 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-05 17:15:28.733  4645  4645 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-05 17:15:28.733  4645  4645 I AndroidRuntime: Using default boot image
+12-05 17:15:28.733  4645  4645 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-05 17:15:28.733  4645  4645 I AndroidRuntime: Leaving lock profiling enabled
+12-05 17:15:28.733  4645  4645 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-05 17:15:28.728  4645  4645 W app_process: type=1400 audit(0.0:115): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8449 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:15:28.728  4645  4645 I chatty  : uid=2000(shell) app_process identical 2 lines
+12-05 17:15:28.728  4645  4645 W app_process: type=1400 audit(0.0:118): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8449 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:15:28.789  4645  4645 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-05 17:15:28.789  4645  4645 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-05 17:15:28.791  4645  4645 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-05 17:15:28.792  4645  4645 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:15:28.792  4645  4645 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:15:28.801  4645  4645 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-05 17:15:28.804  4645  4645 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-05 17:15:28.820  1355  1355 E Clearcut-EventLogger: Unexpected log parameter tray_notification_count
+12-05 17:15:29.033  3546  3840 I ChimeraSrvcProxy: NullBinder for com.google.android.gms.languageprofile.service.START triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-05 17:15:29.043  1953  2022 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 556)
+12-05 17:15:29.043  1953  2022 W GmsClient: IGmsServiceBroker.getService failed
+12-05 17:15:29.043  1953  2022 W GmsClient: android.os.DeadObjectException: Transaction failed on small parcel; remote process probably died
+12-05 17:15:29.043  1953  2022 W GmsClient: 	at android.os.BinderProxy.transactNative(Native Method)
+12-05 17:15:29.043  1953  2022 W GmsClient: 	at android.os.BinderProxy.transact(BinderProxy.java:540)
+12-05 17:15:29.043  1953  2022 W GmsClient: 	at qjo.v(PG:14)
+12-05 17:15:29.043  1953  2022 W GmsClient: 	at qhf.run(PG:5)
+12-05 17:15:29.043  1953  2022 W GmsClient: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-05 17:15:29.043  1953  2022 W GmsClient: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-05 17:15:29.043  1953  2022 W GmsClient: 	at android.os.Looper.loop(Looper.java:223)
+12-05 17:15:29.043  1953  2022 W GmsClient: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-05 17:15:29.129  3546  3840 I ChimeraSrvcProxy: NullBinder for com.google.android.gms.auth.cryptauth.cryptauthservice.START triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-05 17:15:29.138  1019  1543 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 536)
+12-05 17:15:29.139  1019  1543 W GmsClient: IGmsServiceBroker.getService failed
+12-05 17:15:29.139  1019  1543 W GmsClient: android.os.DeadObjectException: Transaction failed on small parcel; remote process probably died
+12-05 17:15:29.139  1019  1543 W GmsClient: 	at android.os.BinderProxy.transactNative(Native Method)
+12-05 17:15:29.139  1019  1543 W GmsClient: 	at android.os.BinderProxy.transact(BinderProxy.java:540)
+12-05 17:15:29.139  1019  1543 W GmsClient: 	at nut.fj(:com.google.android.gms@223616104@22.36.16 (180706-476895098):5)
+12-05 17:15:29.139  1019  1543 W GmsClient: 	at nsz.s(:com.google.android.gms@223616104@22.36.16 (180706-476895098):13)
+12-05 17:15:29.139  1019  1543 W GmsClient: 	at ncr.run(:com.google.android.gms@223616104@22.36.16 (180706-476895098):5)
+12-05 17:15:29.139  1019  1543 W GmsClient: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-05 17:15:29.139  1019  1543 W GmsClient: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-05 17:15:29.139  1019  1543 W GmsClient: 	at zla.hP(:com.google.android.gms@223616104@22.36.16 (180706-476895098):0)
+12-05 17:15:29.139  1019  1543 W GmsClient: 	at zla.dispatchMessage(:com.google.android.gms@223616104@22.36.16 (180706-476895098):11)
+12-05 17:15:29.139  1019  1543 W GmsClient: 	at android.os.Looper.loop(Looper.java:223)
+12-05 17:15:29.139  1019  1543 W GmsClient: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-05 17:15:29.828  4645  4645 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@15954; boundsInParent: Rect(0, 0 - 1920, 0); boundsInScreen: Rect(0, 0 - 1920, 0); packageName: com.google.android.tvlauncher; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.google.android.tvlauncher:id/system_bar_background; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:29.837  4645  4645 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@42a14; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(2020, 673 - 1920, 673); packageName: com.google.android.tvlauncher; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:29.839  4645  4645 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@5ec8c; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(808, 976 - 808, 976); packageName: com.google.android.tvlauncher; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:29.839  4645  4645 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@54b21; boundsInParent: Rect(0, 0 - 120, 120); boundsInScreen: Rect(160, 1142 - 280, 1080); packageName: com.google.android.tvlauncher; className: android.widget.ImageView; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: YouTube; tooltipText: null; viewIdResName: com.google.android.tvlauncher:id/channel_logo; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:29.839  4645  4645 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@6289c; boundsInParent: Rect(0, 0 - 544, 306); boundsInScreen: Rect(440, 1080 - 984, 1080); packageName: com.google.android.tvlauncher; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.google.android.tvlauncher:id/program_root; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: true; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_LONG_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:29.839  4645  4645 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@691b8; boundsInParent: Rect(0, 0 - 544, 306); boundsInScreen: Rect(1000, 1080 - 1544, 1080); packageName: com.google.android.tvlauncher; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.google.android.tvlauncher:id/program_root; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: true; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_LONG_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:29.839  4645  4645 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@6fad4; boundsInParent: Rect(0, 0 - 544, 306); boundsInScreen: Rect(1560, 1080 - 1920, 1080); packageName: com.google.android.tvlauncher; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.google.android.tvlauncher:id/program_root; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: true; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_LONG_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:29.839  4645  4645 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@56568; boundsInParent: Rect(0, 0 - 260, 35); boundsInScreen: Rect(90, 1274 - 350, 1080); packageName: com.google.android.tvlauncher; className: android.widget.TextView; text: YouTube; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.google.android.tvlauncher:id/logo_title; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:29.855  4645  4645 W AccessibilityNodeInfoDumper: Fetch time: 28ms
+12-05 17:15:29.856   475   540 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@470942d
+12-05 17:15:29.859  4645  4645 D AndroidRuntime: Shutting down VM
+12-05 17:15:29.870  1355  1355 E Clearcut-EventLogger: Unexpected log parameter tray_notification_count
+12-05 17:15:30.330  4663  4663 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-05 17:15:30.332  4663  4663 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-05 17:15:30.332  4663  4663 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-05 17:15:30.332  4663  4663 I AndroidRuntime: Using default boot image
+12-05 17:15:30.332  4663  4663 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-05 17:15:30.332  4663  4663 I AndroidRuntime: Leaving lock profiling enabled
+12-05 17:15:30.332  4663  4663 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-05 17:15:30.334  4663  4663 W app_process: Could not reserve sentinel fault page
+12-05 17:15:30.328  4663  4663 W app_process: type=1400 audit(0.0:119): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8449 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:15:30.328  4663  4663 I chatty  : uid=2000(shell) app_process identical 2 lines
+12-05 17:15:30.328  4663  4663 W app_process: type=1400 audit(0.0:122): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8449 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:15:30.372  4663  4663 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-05 17:15:30.372  4663  4663 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-05 17:15:30.375  4663  4663 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-05 17:15:30.375  4663  4663 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:15:30.383  4663  4663 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-05 17:15:30.385  4663  4663 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-05 17:15:30.931  4663  4663 D AndroidRuntime: Shutting down VM
+12-05 17:15:32.474  2177  2204 W id.gms.unstabl: Couldn't lock the profile file /data/user/0/com.google.android.gms/app_fb/oat/f.apk.cur.prof: Failed to open file '/data/user/0/com.google.android.gms/app_fb/oat/f.apk.cur.prof': No such file or directory
+12-05 17:15:32.475  2177  2204 W id.gms.unstabl: Could not forcefully load profile /data/user/0/com.google.android.gms/app_fb/oat/f.apk.cur.prof
+12-05 17:15:32.892  4676  4676 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-05 17:15:32.893  4676  4676 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-05 17:15:32.893  4676  4676 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-05 17:15:32.893  4676  4676 I AndroidRuntime: Using default boot image
+12-05 17:15:32.893  4676  4676 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-05 17:15:32.893  4676  4676 I AndroidRuntime: Leaving lock profiling enabled
+12-05 17:15:32.893  4676  4676 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-05 17:15:32.894  4676  4676 W app_process: Could not reserve sentinel fault page
+12-05 17:15:32.888  4676  4676 W app_process: type=1400 audit(0.0:123): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8449 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:15:32.888  4676  4676 I chatty  : uid=2000(shell) app_process identical 2 lines
+12-05 17:15:32.888  4676  4676 W app_process: type=1400 audit(0.0:126): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8449 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:15:32.930  4676  4676 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-05 17:15:32.930  4676  4676 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-05 17:15:32.932  4676  4676 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-05 17:15:32.933  4676  4676 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:15:32.933  4676  4676 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:15:32.940  4676  4676 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-05 17:15:32.943  4676  4676 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-05 17:15:32.953  1355  1355 E Clearcut-EventLogger: Unexpected log parameter tray_notification_count
+12-05 17:15:33.035  1141  1141 D RetryBindingHandler: Handle WHAT_RETRY_GET_LOCAL_CLOUDCAST_SERVICE_INFO message
+12-05 17:15:33.036  2434  2434 E cr_LocalGrpcAuthService: Calling package not allowed.
+12-05 17:15:33.036  1141  1141 E LocalGrpcAuthClientImpl: invalid message
+12-05 17:15:33.036  1141  1141 D RetryBindingHandler: retry get auth info
+12-05 17:15:33.036  1141  1141 D RetryBindingHandler: send message in 16000 ms
+12-05 17:15:33.036  1141  1141 E cr_AssistantManagerInternal$AssistantLocalGrpcAuthCallback: the port or token cannot be retrieved from local grpc client
+12-05 17:15:33.961  4676  4676 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@15956; boundsInParent: Rect(0, 0 - 1920, 0); boundsInScreen: Rect(0, 0 - 1920, 0); packageName: com.google.android.tvlauncher; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.google.android.tvlauncher:id/system_bar_background; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:33.969  4676  4676 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@42a16; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(2020, 673 - 1920, 673); packageName: com.google.android.tvlauncher; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:33.971  4676  4676 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@5ec8e; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(808, 976 - 808, 976); packageName: com.google.android.tvlauncher; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:33.971  4676  4676 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@54b23; boundsInParent: Rect(0, 0 - 120, 120); boundsInScreen: Rect(160, 1142 - 280, 1080); packageName: com.google.android.tvlauncher; className: android.widget.ImageView; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: YouTube; tooltipText: null; viewIdResName: com.google.android.tvlauncher:id/channel_logo; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:33.971  4676  4676 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@6289e; boundsInParent: Rect(0, 0 - 544, 306); boundsInScreen: Rect(440, 1080 - 984, 1080); packageName: com.google.android.tvlauncher; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.google.android.tvlauncher:id/program_root; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: true; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_LONG_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:33.972  4676  4676 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@691ba; boundsInParent: Rect(0, 0 - 544, 306); boundsInScreen: Rect(1000, 1080 - 1544, 1080); packageName: com.google.android.tvlauncher; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.google.android.tvlauncher:id/program_root; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: true; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_LONG_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:33.972  4676  4676 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@6fad6; boundsInParent: Rect(0, 0 - 544, 306); boundsInScreen: Rect(1560, 1080 - 1920, 1080); packageName: com.google.android.tvlauncher; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.google.android.tvlauncher:id/program_root; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: true; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_LONG_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:33.972  4676  4676 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@5656a; boundsInParent: Rect(0, 0 - 260, 35); boundsInScreen: Rect(90, 1274 - 350, 1080); packageName: com.google.android.tvlauncher; className: android.widget.TextView; text: YouTube; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.google.android.tvlauncher:id/logo_title; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:33.979  4676  4676 W AccessibilityNodeInfoDumper: Fetch time: 20ms
+12-05 17:15:33.980   475   906 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@f6e496b
+12-05 17:15:33.982  4676  4676 D AndroidRuntime: Shutting down VM
+12-05 17:15:33.988  1355  1355 E Clearcut-EventLogger: Unexpected log parameter tray_notification_count
+12-05 17:15:34.073  3546  3840 I ChimeraSrvcProxy: NullBinder for com.google.android.gms.languageprofile.service.START triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-05 17:15:34.081  1953  2022 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 556)
+12-05 17:15:34.081  1953  2022 W GmsClient: IGmsServiceBroker.getService failed
+12-05 17:15:34.081  1953  2022 W GmsClient: android.os.DeadObjectException: Transaction failed on small parcel; remote process probably died
+12-05 17:15:34.081  1953  2022 W GmsClient: 	at android.os.BinderProxy.transactNative(Native Method)
+12-05 17:15:34.081  1953  2022 W GmsClient: 	at android.os.BinderProxy.transact(BinderProxy.java:540)
+12-05 17:15:34.081  1953  2022 W GmsClient: 	at qjo.v(PG:14)
+12-05 17:15:34.081  1953  2022 W GmsClient: 	at qhf.run(PG:5)
+12-05 17:15:34.081  1953  2022 W GmsClient: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-05 17:15:34.081  1953  2022 W GmsClient: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-05 17:15:34.081  1953  2022 W GmsClient: 	at android.os.Looper.loop(Looper.java:223)
+12-05 17:15:34.081  1953  2022 W GmsClient: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-05 17:15:34.164  3546  3840 I ChimeraSrvcProxy: NullBinder for com.google.android.gms.auth.cryptauth.cryptauthservice.START triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-05 17:15:34.173  1019  1543 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 536)
+12-05 17:15:34.174  1019  1543 W GmsClient: IGmsServiceBroker.getService failed
+12-05 17:15:34.174  1019  1543 W GmsClient: android.os.DeadObjectException: Transaction failed on small parcel; remote process probably died
+12-05 17:15:34.174  1019  1543 W GmsClient: 	at android.os.BinderProxy.transactNative(Native Method)
+12-05 17:15:34.174  1019  1543 W GmsClient: 	at android.os.BinderProxy.transact(BinderProxy.java:540)
+12-05 17:15:34.174  1019  1543 W GmsClient: 	at nut.fj(:com.google.android.gms@223616104@22.36.16 (180706-476895098):5)
+12-05 17:15:34.174  1019  1543 W GmsClient: 	at nsz.s(:com.google.android.gms@223616104@22.36.16 (180706-476895098):13)
+12-05 17:15:34.174  1019  1543 W GmsClient: 	at ncr.run(:com.google.android.gms@223616104@22.36.16 (180706-476895098):5)
+12-05 17:15:34.174  1019  1543 W GmsClient: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-05 17:15:34.174  1019  1543 W GmsClient: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-05 17:15:34.174  1019  1543 W GmsClient: 	at zla.hP(:com.google.android.gms@223616104@22.36.16 (180706-476895098):0)
+12-05 17:15:34.174  1019  1543 W GmsClient: 	at zla.dispatchMessage(:com.google.android.gms@223616104@22.36.16 (180706-476895098):11)
+12-05 17:15:34.174  1019  1543 W GmsClient: 	at android.os.Looper.loop(Looper.java:223)
+12-05 17:15:34.174  1019  1543 W GmsClient: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-05 17:15:34.456  4694  4694 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-05 17:15:34.457  4694  4694 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-05 17:15:34.457  4694  4694 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-05 17:15:34.457  4694  4694 I AndroidRuntime: Using default boot image
+12-05 17:15:34.457  4694  4694 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-05 17:15:34.457  4694  4694 I AndroidRuntime: Leaving lock profiling enabled
+12-05 17:15:34.457  4694  4694 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-05 17:15:34.452  4694  4694 W app_process: type=1400 audit(0.0:127): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8449 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:15:34.452  4694  4694 I chatty  : uid=2000(shell) app_process identical 2 lines
+12-05 17:15:34.452  4694  4694 W app_process: type=1400 audit(0.0:130): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8449 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:15:34.497  4694  4694 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-05 17:15:34.497  4694  4694 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-05 17:15:34.499  4694  4694 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-05 17:15:34.500  4694  4694 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:15:34.507  4694  4694 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-05 17:15:34.510  4694  4694 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-05 17:15:34.666  1141  4537 D BindingManager: with
+12-05 17:15:34.670  2434  2434 W cr_GrpcIpcUidPolicy: Signaure hash T3FWTW4FrfZGfnxVLvvYYYrf02Ws4NZTsvI808lwDxA= not in whitelisted signatures
+12-05 17:15:34.670  2434  2434 E cr_GrpcIpcUidPolicy: Unauthorized access attempt from com.google.android.katniss
+12-05 17:15:34.670  2434  2434 E cr_GrpcIpcSocketService: Calling package not allowed.
+12-05 17:15:34.685  1141  1141 E GrpcIpcSocketClientImpl: invalid message
+12-05 17:15:34.685  1141  4537 E native  : E0000 00:00:1796490934.685684    4537 grpc_ipc_socket_client.cc:77] Error for usonia-ipc-socket
+12-05 17:15:34.685  1141  4537 E native  : E0000 00:00:1796490934.685745    4537 android_grpc_builder.cc:149] Could not get a socket for binder:com.google.android.apps.mediashell:usonia-ipc-socket
+12-05 17:15:34.685  1141  4537 E native  : E0000 00:00:1796490934.685771    4537 grpc_manager_impl.cc:634] GRPC[uri=]: Grpc cannot connect to host {UNDEFINED}
+12-05 17:15:34.685  1141  4537 E native  : E0000 00:00:1796490934.685794    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:34.685  1141  4537 W native  : W0000 00:00:1796490934.685809    4537 grpc_auth_manager_with_grpc_ipc.cc:65] IPC for Auth.AuthReadyStreaming closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:34.685  1141  4537 E native  : E0000 00:00:1796490934.685821    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:34.685  1141  4537 W native  : W0000 00:00:1796490934.685829    4537 distributed_service_discovery_with_grpc_ipc.cc:150] IPC for DistributedServiceDiscovery.AddService closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:34.685  1141  4537 E native  : E0000 00:00:1796490934.685841    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:34.685  1141  4537 W native  : W0000 00:00:1796490934.685850    4537 distributed_service_discovery_with_grpc_ipc.cc:64] IPC for DistributedServiceDiscovery.UpdateObservers closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:34.685  1141  4537 E native  : E0000 00:00:1796490934.685859    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:34.685  1141  4537 W native  : W0000 00:00:1796490934.685868    4537 distributed_service_discovery_with_grpc_ipc.cc:251] IPC for DistributedServiceDiscovery.GetIamMode closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:34.685  1141  4537 E native  : E0000 00:00:1796490934.685879    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:34.685  1141  4537 W native  : W0000 00:00:1796490934.685888    4537 metrics_recorder_with_grpc_ipc.cc:164] IPC for MetricsRecorder.RecordMetrics closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:34.685  1141  4537 E native  : E0000 00:00:1796490934.685898    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:34.685  1141  4537 W native  : W0000 00:00:1796490934.685905    4537 synchronous_sound_player_with_grpc_ipc.cc:173] IPC for SynchronousSoundPlayer.UpdateSound closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:34.685  1141  4537 E native  : E0000 00:00:1796490934.685914    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:34.685  1141  4537 E native  : E0000 00:00:1796490934.685921    4537 ipc_common.h:486] Error in fetching local device info: [error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:34.685  1141  4537 E native  : E0000 00:00:1796490934.685930    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:34.685  1141  4537 W native  : W0000 00:00:1796490934.685937    4537 directory_service_with_grpc_ipc.cc:123] IPC for DirectoryService.ObserveCommonTime closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:34.685  1141  4537 E native  : E0000 00:00:1796490934.685946    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:34.685  1141  4537 E native  : E0000 00:00:1796490934.685953    4537 directory_service_with_grpc_ipc.cc:277] IPC for DirectoryService.UpdateStateObservers closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:34.685  1141  4537 E native  : E0000 00:00:1796490934.685962    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:34.685  1141  4537 E native  : E0000 00:00:1796490934.685968    4537 directory_service_with_grpc_ipc.cc:378] IPC for DirectoryService.UpdateMessageObservers closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:34.685  1141  4537 E native  : E0000 00:00:1796490934.685977    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:34.685  1141  4537 W native  : W0000 00:00:1796490934.685984    4537 state_manager_with_grpc_ipc.cc:74] IPC for StateManager.ReceiveStateUpdates closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:35.052  4694  4694 D AndroidRuntime: Shutting down VM
+12-05 17:15:37.032  4707  4707 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-05 17:15:37.034  4707  4707 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-05 17:15:37.034  4707  4707 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-05 17:15:37.034  4707  4707 I AndroidRuntime: Using default boot image
+12-05 17:15:37.034  4707  4707 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-05 17:15:37.034  4707  4707 I AndroidRuntime: Leaving lock profiling enabled
+12-05 17:15:37.034  4707  4707 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-05 17:15:37.028  4707  4707 W app_process: type=1400 audit(0.0:131): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8449 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:15:37.028  4707  4707 I chatty  : uid=2000(shell) app_process identical 2 lines
+12-05 17:15:37.028  4707  4707 W app_process: type=1400 audit(0.0:134): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8449 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:15:37.077  4707  4707 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-05 17:15:37.077  4707  4707 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-05 17:15:37.079  4707  4707 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-05 17:15:37.080  4707  4707 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:15:37.080  4707  4707 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:15:37.087  4707  4707 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-05 17:15:37.090  4707  4707 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-05 17:15:37.103  1355  1355 E Clearcut-EventLogger: Unexpected log parameter tray_notification_count
+12-05 17:15:37.560  1019  1019 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.clearcut.service.START dat=chimera-action:com.google.android.gms.clearcut.service.START cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
+12-05 17:15:38.109  4707  4707 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@15958; boundsInParent: Rect(0, 0 - 1920, 0); boundsInScreen: Rect(0, 0 - 1920, 0); packageName: com.google.android.tvlauncher; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.google.android.tvlauncher:id/system_bar_background; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:38.118  4707  4707 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@42a18; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(2020, 673 - 1920, 673); packageName: com.google.android.tvlauncher; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:38.119  4707  4707 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@5ec90; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(808, 976 - 808, 976); packageName: com.google.android.tvlauncher; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:38.119  4707  4707 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@54b25; boundsInParent: Rect(0, 0 - 120, 120); boundsInScreen: Rect(160, 1142 - 280, 1080); packageName: com.google.android.tvlauncher; className: android.widget.ImageView; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: YouTube; tooltipText: null; viewIdResName: com.google.android.tvlauncher:id/channel_logo; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:38.119  4707  4707 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@628a0; boundsInParent: Rect(0, 0 - 544, 306); boundsInScreen: Rect(440, 1080 - 984, 1080); packageName: com.google.android.tvlauncher; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.google.android.tvlauncher:id/program_root; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: true; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_LONG_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:38.119  4707  4707 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@691bc; boundsInParent: Rect(0, 0 - 544, 306); boundsInScreen: Rect(1000, 1080 - 1544, 1080); packageName: com.google.android.tvlauncher; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.google.android.tvlauncher:id/program_root; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: true; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_LONG_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:38.119  4707  4707 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@6fad8; boundsInParent: Rect(0, 0 - 544, 306); boundsInScreen: Rect(1560, 1080 - 1920, 1080); packageName: com.google.android.tvlauncher; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.google.android.tvlauncher:id/program_root; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: true; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_LONG_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:38.120  4707  4707 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@5656c; boundsInParent: Rect(0, 0 - 260, 35); boundsInScreen: Rect(90, 1274 - 350, 1080); packageName: com.google.android.tvlauncher; className: android.widget.TextView; text: YouTube; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.google.android.tvlauncher:id/logo_title; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:38.121  4707  4707 W AccessibilityNodeInfoDumper: Fetch time: 13ms
+12-05 17:15:38.121   475  3934 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@e890b99
+12-05 17:15:38.124  4707  4707 D AndroidRuntime: Shutting down VM
+12-05 17:15:38.142  1355  1355 E Clearcut-EventLogger: Unexpected log parameter tray_notification_count
+12-05 17:15:38.215  1141  1141 W katniss_interactor_CastIdRetrievalTask: Loading Cast Info...

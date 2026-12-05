@@ -1,4 +1,5 @@
 NOT FOUND: لاحقاً
-shot n1_menu
-shot n1b_menu
-NOT FOUND: بحث
+shot t1_menu
+NOT FOUND: المباريات
+NOT FOUND: حسابي
+shot t5_deeplink

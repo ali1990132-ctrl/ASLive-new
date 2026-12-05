@@ -1,0 +1,336 @@
+--------- beginning of main
+12-05 17:15:37.032  4707  4707 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-05 17:15:37.034  4707  4707 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-05 17:15:37.034  4707  4707 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-05 17:15:37.034  4707  4707 I AndroidRuntime: Using default boot image
+12-05 17:15:37.034  4707  4707 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-05 17:15:37.034  4707  4707 I AndroidRuntime: Leaving lock profiling enabled
+12-05 17:15:37.034  4707  4707 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-05 17:15:37.028  4707  4707 W app_process: type=1400 audit(0.0:131): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8449 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:15:37.028  4707  4707 I chatty  : uid=2000(shell) app_process identical 2 lines
+12-05 17:15:37.028  4707  4707 W app_process: type=1400 audit(0.0:134): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8449 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:15:37.077  4707  4707 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-05 17:15:37.077  4707  4707 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-05 17:15:37.079  4707  4707 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-05 17:15:37.080  4707  4707 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:15:37.080  4707  4707 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:15:37.087  4707  4707 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-05 17:15:37.090  4707  4707 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-05 17:15:37.103  1355  1355 E Clearcut-EventLogger: Unexpected log parameter tray_notification_count
+12-05 17:15:37.560  1019  1019 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.clearcut.service.START dat=chimera-action:com.google.android.gms.clearcut.service.START cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
+12-05 17:15:38.109  4707  4707 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@15958; boundsInParent: Rect(0, 0 - 1920, 0); boundsInScreen: Rect(0, 0 - 1920, 0); packageName: com.google.android.tvlauncher; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.google.android.tvlauncher:id/system_bar_background; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:38.118  4707  4707 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@42a18; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(2020, 673 - 1920, 673); packageName: com.google.android.tvlauncher; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:38.119  4707  4707 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@5ec90; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(808, 976 - 808, 976); packageName: com.google.android.tvlauncher; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:38.119  4707  4707 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@54b25; boundsInParent: Rect(0, 0 - 120, 120); boundsInScreen: Rect(160, 1142 - 280, 1080); packageName: com.google.android.tvlauncher; className: android.widget.ImageView; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: YouTube; tooltipText: null; viewIdResName: com.google.android.tvlauncher:id/channel_logo; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:38.119  4707  4707 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@628a0; boundsInParent: Rect(0, 0 - 544, 306); boundsInScreen: Rect(440, 1080 - 984, 1080); packageName: com.google.android.tvlauncher; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.google.android.tvlauncher:id/program_root; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: true; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_LONG_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:38.119  4707  4707 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@691bc; boundsInParent: Rect(0, 0 - 544, 306); boundsInScreen: Rect(1000, 1080 - 1544, 1080); packageName: com.google.android.tvlauncher; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.google.android.tvlauncher:id/program_root; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: true; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_LONG_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:38.119  4707  4707 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@6fad8; boundsInParent: Rect(0, 0 - 544, 306); boundsInScreen: Rect(1560, 1080 - 1920, 1080); packageName: com.google.android.tvlauncher; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.google.android.tvlauncher:id/program_root; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: true; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_LONG_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:38.120  4707  4707 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@5656c; boundsInParent: Rect(0, 0 - 260, 35); boundsInScreen: Rect(90, 1274 - 350, 1080); packageName: com.google.android.tvlauncher; className: android.widget.TextView; text: YouTube; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: com.google.android.tvlauncher:id/logo_title; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-05 17:15:38.121  4707  4707 W AccessibilityNodeInfoDumper: Fetch time: 13ms
+--------- beginning of system
+12-05 17:15:38.121   475  3934 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@e890b99
+12-05 17:15:38.124  4707  4707 D AndroidRuntime: Shutting down VM
+12-05 17:15:38.142  1355  1355 E Clearcut-EventLogger: Unexpected log parameter tray_notification_count
+12-05 17:15:38.215  1141  1141 W katniss_interactor_CastIdRetrievalTask: Loading Cast Info...
+12-05 17:15:38.589   475   906 I ActivityTaskManager: START u0 {act=android.intent.action.VIEW dat=aslive://open?t=matches flg=0x10000000 pkg=com.alijamal.aslive2 cmp=com.alijamal.aslive2/com.kara.xt.Open} from uid 2000
+12-05 17:15:38.592  4733  4735 I cmd     : oneway function results will be dropped but finished with status OK and parcel size 4
+12-05 17:15:38.594   475  3947 W ActivityTaskManager: Tried to set launchTime (0) < mLastActivityLaunchTime (47810)
+12-05 17:15:38.594   475  3947 W InputReader: Device virtio_input_multi_touch_10 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.594   475  3947 W InputReader: Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.594   475  3947 W InputReader: Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.594   475  3947 W InputReader: Device virtio_input_multi_touch_11 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.594   475  3947 W InputReader: Device virtio_input_multi_touch_5 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.594   475  3947 W InputReader: Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.594   475  3947 W InputReader: Device virtio_input_multi_touch_6 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.594   475  3947 W InputReader: Device virtio_input_multi_touch_3 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.594   475  3947 W InputReader: Device virtio_input_multi_touch_8 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.594   475  3947 W InputReader: Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.594   475  3947 W InputReader: Device virtio_input_multi_touch_10 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.594   475  3947 W InputReader: Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.594   475  3947 W InputReader: Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.594   475  3947 W InputReader: Device virtio_input_multi_touch_11 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.594   475  3947 W InputReader: Device virtio_input_multi_touch_5 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.594   475  3947 W InputReader: Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.594   475  3947 W InputReader: Device virtio_input_multi_touch_6 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.594   475  3947 W InputReader: Device virtio_input_multi_touch_3 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.594   475  3947 W InputReader: Device virtio_input_multi_touch_8 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.594   475  3947 W InputReader: Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.597   475   507 I ActivityManager: Killing 1882:com.android.externalstorage/u0a29 (adj 985): empty #17
+12-05 17:15:38.665   264   264 I Zygote  : Process 1882 exited due to signal 9 (Killed)
+12-05 17:15:38.668   475  3947 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=com.alijamal.aslive2 cmp=com.alijamal.aslive2/com.mbm_soft.maxshowtv.ui.intro.IntroActivity} from uid 10076
+12-05 17:15:38.696   287   354 D goldfish-address-space: claimShared: Ask to claim region [0x3f87e9000 0x3f8fd2000]
+12-05 17:15:38.699   475   515 I libprocessgroup: Successfully killed process cgroup uid 10029 pid 1882 in 102ms
+12-05 17:15:38.725   475  3947 W ActivityTaskManager: Tried to set launchTime (0) < mLastActivityLaunchTime (125038)
+12-05 17:15:38.725   475  3947 W InputReader: Device virtio_input_multi_touch_10 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.725   475  3947 W InputReader: Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.725   475  3947 W InputReader: Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.725   475  3947 W InputReader: Device virtio_input_multi_touch_11 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.725   475  3947 W InputReader: Device virtio_input_multi_touch_5 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.725   475  3947 W InputReader: Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.725   475  3947 W InputReader: Device virtio_input_multi_touch_6 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.725   475  3947 W InputReader: Device virtio_input_multi_touch_3 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.725   475  3947 W InputReader: Device virtio_input_multi_touch_8 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.725   475  3947 W InputReader: Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.726   475  3947 W InputReader: Device virtio_input_multi_touch_10 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.726   475  3947 W InputReader: Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.726   475  3947 W InputReader: Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.726   475  3947 W InputReader: Device virtio_input_multi_touch_11 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.726   475  3947 W InputReader: Device virtio_input_multi_touch_5 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.726   475  3947 W InputReader: Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.726   475  3947 W InputReader: Device virtio_input_multi_touch_6 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.726   475  3947 W InputReader: Device virtio_input_multi_touch_3 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.726   475  3947 W InputReader: Device virtio_input_multi_touch_8 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.726   475  3947 W InputReader: Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:38.855   287   354 D goldfish-address-space: claimShared: Ask to claim region [0x3f8fd2000 0x3f97bb000]
+12-05 17:15:38.907   287   354 D goldfish-address-space: claimShared: Ask to claim region [0x3f97bb000 0x3f9fa4000]
+12-05 17:15:38.910   287   354 D goldfish-address-space: claimShared: Ask to claim region [0x3f9fa4000 0x3fa78d000]
+12-05 17:15:38.921   287   287 D goldfish-address-space: claimShared: Ask to claim region [0x3fa78d000 0x3faf76000]
+12-05 17:15:38.985  3546  3546 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+12-05 17:15:38.985  3546  3546 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+12-05 17:15:39.065   475  3947 W ActivityManager: Slow operation: 74ms so far, now at getContentProviderImpl: after updateLruProcess
+12-05 17:15:39.065   475  3947 W ActivityManager: Slow operation: 74ms so far, now at getContentProviderImpl: before updateOomAdj
+12-05 17:15:39.065   475  3947 W ActivityManager: Slow operation: 75ms so far, now at getContentProviderImpl: after updateOomAdj
+12-05 17:15:39.065   475  3947 W ActivityManager: Slow operation: 75ms so far, now at getContentProviderImpl: done!
+12-05 17:15:39.082   475   512 D ArtManagerInternalImpl: /data/misc/iorapd/com.alijamal.aslive2/138/com.mbm_soft.maxshowtv.ui.intro.IntroActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-05 17:15:39.082   475   512 I ActivityTaskManager: Displayed com.alijamal.aslive2/com.mbm_soft.maxshowtv.ui.intro.IntroActivity: +399ms
+12-05 17:15:39.183  1031  1031 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3466 
+12-05 17:15:39.187  1031  1031 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():2045 
+12-05 17:15:39.197  1031  1031 I DeviceUnlockedTag: DeviceUnlockedTag.notifyDeviceLockStatusChanged():38 Notify device unlocked.
+12-05 17:15:39.229  3546  3840 I ChimeraSrvcProxy: NullBinder for com.google.android.gms.auth.cryptauth.cryptauthservice.START triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-05 17:15:39.234  3546  3948 I ChimeraSrvcProxy: NullBinder for com.google.android.gms.languageprofile.service.START triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-05 17:15:39.252  1019  1543 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 536)
+12-05 17:15:39.253  1019  1543 W GmsClient: IGmsServiceBroker.getService failed
+12-05 17:15:39.253  1019  1543 W GmsClient: android.os.DeadObjectException: Transaction failed on small parcel; remote process probably died
+12-05 17:15:39.253  1019  1543 W GmsClient: 	at android.os.BinderProxy.transactNative(Native Method)
+12-05 17:15:39.253  1019  1543 W GmsClient: 	at android.os.BinderProxy.transact(BinderProxy.java:540)
+12-05 17:15:39.253  1019  1543 W GmsClient: 	at nut.fj(:com.google.android.gms@223616104@22.36.16 (180706-476895098):5)
+12-05 17:15:39.253  1019  1543 W GmsClient: 	at nsz.s(:com.google.android.gms@223616104@22.36.16 (180706-476895098):13)
+12-05 17:15:39.253  1019  1543 W GmsClient: 	at ncr.run(:com.google.android.gms@223616104@22.36.16 (180706-476895098):5)
+12-05 17:15:39.253  1019  1543 W GmsClient: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-05 17:15:39.253  1019  1543 W GmsClient: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-05 17:15:39.253  1019  1543 W GmsClient: 	at zla.hP(:com.google.android.gms@223616104@22.36.16 (180706-476895098):0)
+12-05 17:15:39.253  1019  1543 W GmsClient: 	at zla.dispatchMessage(:com.google.android.gms@223616104@22.36.16 (180706-476895098):11)
+12-05 17:15:39.253  1019  1543 W GmsClient: 	at android.os.Looper.loop(Looper.java:223)
+12-05 17:15:39.253  1019  1543 W GmsClient: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-05 17:15:39.256  1953  2022 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 556)
+12-05 17:15:39.260  1953  2022 W GmsClient: IGmsServiceBroker.getService failed
+12-05 17:15:39.260  1953  2022 W GmsClient: android.os.DeadObjectException: Transaction failed on small parcel; remote process probably died
+12-05 17:15:39.260  1953  2022 W GmsClient: 	at android.os.BinderProxy.transactNative(Native Method)
+12-05 17:15:39.260  1953  2022 W GmsClient: 	at android.os.BinderProxy.transact(BinderProxy.java:540)
+12-05 17:15:39.260  1953  2022 W GmsClient: 	at qjo.v(PG:14)
+12-05 17:15:39.260  1953  2022 W GmsClient: 	at qhf.run(PG:5)
+12-05 17:15:39.260  1953  2022 W GmsClient: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-05 17:15:39.260  1953  2022 W GmsClient: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-05 17:15:39.260  1953  2022 W GmsClient: 	at android.os.Looper.loop(Looper.java:223)
+12-05 17:15:39.260  1953  2022 W GmsClient: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-05 17:15:39.526   475  2103 I ActivityTaskManager: START u0 {act=android.content.pm.action.REQUEST_PERMISSIONS pkg=com.google.android.permissioncontroller cmp=com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity (has extras)} from uid 10076
+12-05 17:15:39.529   475  2103 W ActivityTaskManager: Tried to set launchTime (0) < mLastActivityLaunchTime (50345)
+12-05 17:15:39.529   475  2103 W InputReader: Device virtio_input_multi_touch_10 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.529   475  2103 W InputReader: Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.529   475  2103 W InputReader: Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.529   475  2103 W InputReader: Device virtio_input_multi_touch_11 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.529   475  2103 W InputReader: Device virtio_input_multi_touch_5 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.529   475  2103 W InputReader: Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.529   475  2103 W InputReader: Device virtio_input_multi_touch_6 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.529   475  2103 W InputReader: Device virtio_input_multi_touch_3 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.529   475  2103 W InputReader: Device virtio_input_multi_touch_8 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.529   475  2103 W InputReader: Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.529   475  2103 W InputReader: Device virtio_input_multi_touch_10 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.529   475  2103 W InputReader: Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.529   475  2103 W InputReader: Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.529   475  2103 W InputReader: Device virtio_input_multi_touch_11 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.529   475  2103 W InputReader: Device virtio_input_multi_touch_5 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.529   475  2103 W InputReader: Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.529   475  2103 W InputReader: Device virtio_input_multi_touch_6 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.529   475  2103 W InputReader: Device virtio_input_multi_touch_3 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.529   475  2103 W InputReader: Device virtio_input_multi_touch_8 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.529   475  2103 W InputReader: Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.548   703   703 V GrantPermissionsActivity: Permission grant result requestId=7715396723687775254 callingUid=10076 callingPackage=com.alijamal.aslive2 permission=android.permission.INTERNET isImplicit=false result=1
+12-05 17:15:39.548   703   703 V GrantPermissionsActivity: Permission grant result requestId=7715396723687775254 callingUid=10076 callingPackage=com.alijamal.aslive2 permission=android.permission.ACCESS_NETWORK_STATE isImplicit=false result=1
+12-05 17:15:39.548   703   703 V GrantPermissionsActivity: Permission grant result requestId=7715396723687775254 callingUid=10076 callingPackage=com.alijamal.aslive2 permission=android.permission.RECEIVE_BOOT_COMPLETED isImplicit=false result=1
+12-05 17:15:39.548   703   703 V GrantPermissionsActivity: Permission grant result requestId=7715396723687775254 callingUid=10076 callingPackage=com.alijamal.aslive2 permission=android.permission.WRITE_EXTERNAL_STORAGE isImplicit=false result=1
+12-05 17:15:39.555   287   287 D goldfish-address-space: claimShared: Ask to claim region [0x3fa78d000 0x3faf76000]
+12-05 17:15:39.563   703   703 V GrantPermissionsActivity: Permission grant result requestId=7715396723687775254 callingUid=10076 callingPackage=com.alijamal.aslive2 permission=android.permission.READ_EXTERNAL_STORAGE isImplicit=false result=5
+12-05 17:15:39.572   703   703 V GrantPermissionsActivity: Permission grant result requestId=7715396723687775254 callingUid=10076 callingPackage=com.alijamal.aslive2 permission=android.permission.READ_EXTERNAL_STORAGE isImplicit=false result=5
+12-05 17:15:39.575   703   703 V GrantPermissionsActivity: Permission grant result requestId=7715396723687775254 callingUid=10076 callingPackage=com.alijamal.aslive2 permission=android.permission.REQUEST_INSTALL_PACKAGES isImplicit=false result=1
+12-05 17:15:39.604   287   354 D goldfish-address-space: claimShared: Ask to claim region [0x3faf76000 0x3fb75f000]
+12-05 17:15:39.611   287   287 D goldfish-address-space: claimShared: Ask to claim region [0x3fb75f000 0x3fbf48000]
+12-05 17:15:39.643   475  2103 W InputReader: Device virtio_input_multi_touch_10 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.643   475  2103 W InputReader: Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.643   475  2103 W InputReader: Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.643   475  2103 W InputReader: Device virtio_input_multi_touch_11 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.643   475  2103 W InputReader: Device virtio_input_multi_touch_5 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.643   475  2103 W InputReader: Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.643   475  2103 W InputReader: Device virtio_input_multi_touch_6 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.643   475  2103 W InputReader: Device virtio_input_multi_touch_3 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.643   475  2103 W InputReader: Device virtio_input_multi_touch_8 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.643   475  2103 W InputReader: Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.644   475  2103 W InputReader: Device virtio_input_multi_touch_10 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.644   475  2103 W InputReader: Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.644   475  2103 W InputReader: Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.644   475  2103 W InputReader: Device virtio_input_multi_touch_11 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.644   475  2103 W InputReader: Device virtio_input_multi_touch_5 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.644   475  2103 W InputReader: Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.644   475  2103 W InputReader: Device virtio_input_multi_touch_6 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.644   475  2103 W InputReader: Device virtio_input_multi_touch_3 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.644   475  2103 W InputReader: Device virtio_input_multi_touch_8 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.644   475  2103 W InputReader: Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+12-05 17:15:39.670   475  3294 D HostConnection: HostConnection::get() New Host Connection established 0xf4231e80, tid 3294
+12-05 17:15:39.677   475  3294 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-05 17:15:39.684   475  3294 D EGL_emulation: eglCreateContext: 0xf4234730: maj 3 min 0 rcv 3
+12-05 17:15:39.684   475  3294 D EGL_emulation: eglMakeCurrent: 0xf4234730: ver 3 0 (tinfo 0xbf609b70) (first time)
+12-05 17:15:39.729   287   287 D goldfish-address-space: claimShared: Ask to claim region [0x3f8000000 0x3f87e9000]
+12-05 17:15:39.733  1031  1031 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3466 
+12-05 17:15:39.733  1031  1031 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():2045 
+12-05 17:15:39.734  1031  1031 I DeviceUnlockedTag: DeviceUnlockedTag.notifyDeviceLockStatusChanged():38 Notify device unlocked.
+12-05 17:15:42.171   475  1123 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-05 17:15:44.283  3546  3560 I ChimeraSrvcProxy: NullBinder for com.google.android.gms.auth.cryptauth.cryptauthservice.START triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-05 17:15:44.292  3546  3948 I ChimeraSrvcProxy: NullBinder for com.google.android.gms.languageprofile.service.START triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-05 17:15:44.296  1019  1543 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 536)
+12-05 17:15:44.296  1019  1543 W GmsClient: IGmsServiceBroker.getService failed
+12-05 17:15:44.296  1019  1543 W GmsClient: android.os.DeadObjectException: Transaction failed on small parcel; remote process probably died
+12-05 17:15:44.296  1019  1543 W GmsClient: 	at android.os.BinderProxy.transactNative(Native Method)
+12-05 17:15:44.296  1019  1543 W GmsClient: 	at android.os.BinderProxy.transact(BinderProxy.java:540)
+12-05 17:15:44.296  1019  1543 W GmsClient: 	at nut.fj(:com.google.android.gms@223616104@22.36.16 (180706-476895098):5)
+12-05 17:15:44.296  1019  1543 W GmsClient: 	at nsz.s(:com.google.android.gms@223616104@22.36.16 (180706-476895098):13)
+12-05 17:15:44.296  1019  1543 W GmsClient: 	at ncr.run(:com.google.android.gms@223616104@22.36.16 (180706-476895098):5)
+12-05 17:15:44.296  1019  1543 W GmsClient: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-05 17:15:44.296  1019  1543 W GmsClient: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-05 17:15:44.296  1019  1543 W GmsClient: 	at zla.hP(:com.google.android.gms@223616104@22.36.16 (180706-476895098):0)
+12-05 17:15:44.296  1019  1543 W GmsClient: 	at zla.dispatchMessage(:com.google.android.gms@223616104@22.36.16 (180706-476895098):11)
+12-05 17:15:44.296  1019  1543 W GmsClient: 	at android.os.Looper.loop(Looper.java:223)
+12-05 17:15:44.296  1019  1543 W GmsClient: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-05 17:15:44.303  1953  2022 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 556)
+12-05 17:15:44.304  1953  2022 W GmsClient: IGmsServiceBroker.getService failed
+12-05 17:15:44.304  1953  2022 W GmsClient: android.os.DeadObjectException: Transaction failed on small parcel; remote process probably died
+12-05 17:15:44.304  1953  2022 W GmsClient: 	at android.os.BinderProxy.transactNative(Native Method)
+12-05 17:15:44.304  1953  2022 W GmsClient: 	at android.os.BinderProxy.transact(BinderProxy.java:540)
+12-05 17:15:44.304  1953  2022 W GmsClient: 	at qjo.v(PG:14)
+12-05 17:15:44.304  1953  2022 W GmsClient: 	at qhf.run(PG:5)
+12-05 17:15:44.304  1953  2022 W GmsClient: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-05 17:15:44.304  1953  2022 W GmsClient: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-05 17:15:44.304  1953  2022 W GmsClient: 	at android.os.Looper.loop(Looper.java:223)
+12-05 17:15:44.304  1953  2022 W GmsClient: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-05 17:15:46.509   459   459 E wifi_forwarder: qemu_pipe_open_ns:62: Could not connect to the 'pipe:qemud:wififorward' service: Invalid argument
+12-05 17:15:46.510   459   459 E wifi_forwarder: RemoteConnection failed to initialize: RemoteConnection failed to open pipe
+12-05 17:15:46.539   455   455 E netmgr  : qemu_pipe_open_ns:62: Could not connect to the 'pipe:qemud:network' service: Invalid argument
+12-05 17:15:46.539   455   455 E netmgr  : Failed to open QEMU pipe 'qemud:network': Invalid argument
+12-05 17:15:49.037  1141  1141 D RetryBindingHandler: Handle WHAT_RETRY_GET_LOCAL_CLOUDCAST_SERVICE_INFO message
+12-05 17:15:49.039  2434  2434 E cr_LocalGrpcAuthService: Calling package not allowed.
+12-05 17:15:49.039  1141  1141 E LocalGrpcAuthClientImpl: invalid message
+12-05 17:15:49.039  1141  1141 D RetryBindingHandler: retry get auth info
+12-05 17:15:49.039  1141  1141 D RetryBindingHandler: send message in 32000 ms
+12-05 17:15:49.039  1141  1141 E cr_AssistantManagerInternal$AssistantLocalGrpcAuthCallback: the port or token cannot be retrieved from local grpc client
+12-05 17:15:49.297   475  1416 I ActivityManager: Killing 2195:com.android.shell/2000 (adj 985): empty #17
+12-05 17:15:49.298   475  1416 I ActivityManager: Killing 2144:com.android.dynsystem/1000 (adj 985): empty #18
+12-05 17:15:49.302   264   264 I Zygote  : Process 2144 exited due to signal 9 (Killed)
+12-05 17:15:49.303   264   264 I Zygote  : Process 2195 exited due to signal 9 (Killed)
+12-05 17:15:49.324  3546  3948 I ChimeraSrvcProxy: NullBinder for com.google.android.gms.auth.cryptauth.cryptauthservice.START triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-05 17:15:49.329  3546  3560 I ChimeraSrvcProxy: NullBinder for com.google.android.gms.languageprofile.service.START triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-05 17:15:49.339  1019  1543 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 536)
+12-05 17:15:49.339  1019  1543 W GmsClient: IGmsServiceBroker.getService failed
+12-05 17:15:49.339  1019  1543 W GmsClient: android.os.DeadObjectException: Transaction failed on small parcel; remote process probably died
+12-05 17:15:49.339  1019  1543 W GmsClient: 	at android.os.BinderProxy.transactNative(Native Method)
+12-05 17:15:49.339  1019  1543 W GmsClient: 	at android.os.BinderProxy.transact(BinderProxy.java:540)
+12-05 17:15:49.339  1019  1543 W GmsClient: 	at nut.fj(:com.google.android.gms@223616104@22.36.16 (180706-476895098):5)
+12-05 17:15:49.339  1019  1543 W GmsClient: 	at nsz.s(:com.google.android.gms@223616104@22.36.16 (180706-476895098):13)
+12-05 17:15:49.339  1019  1543 W GmsClient: 	at ncr.run(:com.google.android.gms@223616104@22.36.16 (180706-476895098):5)
+12-05 17:15:49.339  1019  1543 W GmsClient: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-05 17:15:49.339  1019  1543 W GmsClient: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-05 17:15:49.339  1019  1543 W GmsClient: 	at zla.hP(:com.google.android.gms@223616104@22.36.16 (180706-476895098):0)
+12-05 17:15:49.339  1019  1543 W GmsClient: 	at zla.dispatchMessage(:com.google.android.gms@223616104@22.36.16 (180706-476895098):11)
+12-05 17:15:49.339  1019  1543 W GmsClient: 	at android.os.Looper.loop(Looper.java:223)
+12-05 17:15:49.339  1019  1543 W GmsClient: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-05 17:15:49.340   475   515 I libprocessgroup: Successfully killed process cgroup uid 2000 pid 2195 in 42ms
+12-05 17:15:49.340   475   515 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 2144 in 0ms
+12-05 17:15:49.343  1953  2022 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 556)
+12-05 17:15:49.343  1953  2022 W GmsClient: IGmsServiceBroker.getService failed
+12-05 17:15:49.343  1953  2022 W GmsClient: android.os.DeadObjectException: Transaction failed on small parcel; remote process probably died
+12-05 17:15:49.343  1953  2022 W GmsClient: 	at android.os.BinderProxy.transactNative(Native Method)
+12-05 17:15:49.343  1953  2022 W GmsClient: 	at android.os.BinderProxy.transact(BinderProxy.java:540)
+12-05 17:15:49.343  1953  2022 W GmsClient: 	at qjo.v(PG:14)
+12-05 17:15:49.343  1953  2022 W GmsClient: 	at qhf.run(PG:5)
+12-05 17:15:49.343  1953  2022 W GmsClient: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-05 17:15:49.343  1953  2022 W GmsClient: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-05 17:15:49.343  1953  2022 W GmsClient: 	at android.os.Looper.loop(Looper.java:223)
+12-05 17:15:49.343  1953  2022 W GmsClient: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-05 17:15:49.689  3546  3546 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+12-05 17:15:50.641   287   287 D goldfish-address-space: claimShared: Ask to claim region [0x3f87e9000 0x3f8fd2000]
+12-05 17:15:50.650   155   155 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-05 17:15:50.651  4755  4755 I Gralloc4: mapper 4.x is not supported
+12-05 17:15:50.655  4755  4755 D HostConnection: createUnique: call
+12-05 17:15:50.656  4755  4755 D HostConnection: HostConnection::get() New Host Connection established 0xec2004e0, tid 4755
+12-05 17:15:50.656  4755  4755 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-05 17:15:50.656  4755  4755 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3f7ffe000 size 0x2000
+12-05 17:15:50.666  4755  4755 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-05 17:15:50.687  1141  4537 D BindingManager: with
+12-05 17:15:50.690  2434  2434 W cr_GrpcIpcUidPolicy: Signaure hash T3FWTW4FrfZGfnxVLvvYYYrf02Ws4NZTsvI808lwDxA= not in whitelisted signatures
+12-05 17:15:50.690  2434  2434 E cr_GrpcIpcUidPolicy: Unauthorized access attempt from com.google.android.katniss
+12-05 17:15:50.690  2434  2434 E cr_GrpcIpcSocketService: Calling package not allowed.
+12-05 17:15:50.690  1141  1141 E GrpcIpcSocketClientImpl: invalid message
+12-05 17:15:50.690  1141  4537 E native  : E0000 00:00:1796490950.690749    4537 grpc_ipc_socket_client.cc:77] Error for usonia-ipc-socket
+12-05 17:15:50.690  1141  4537 E native  : E0000 00:00:1796490950.690821    4537 android_grpc_builder.cc:149] Could not get a socket for binder:com.google.android.apps.mediashell:usonia-ipc-socket
+12-05 17:15:50.690  1141  4537 E native  : E0000 00:00:1796490950.690838    4537 grpc_manager_impl.cc:634] GRPC[uri=]: Grpc cannot connect to host {UNDEFINED}
+12-05 17:15:50.690  1141  4537 E native  : E0000 00:00:1796490950.690850    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:50.690  1141  4537 W native  : W0000 00:00:1796490950.690857    4537 grpc_auth_manager_with_grpc_ipc.cc:65] IPC for Auth.AuthReadyStreaming closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:50.690  1141  4537 E native  : E0000 00:00:1796490950.690866    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:50.690  1141  4537 W native  : W0000 00:00:1796490950.690872    4537 distributed_service_discovery_with_grpc_ipc.cc:150] IPC for DistributedServiceDiscovery.AddService closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:50.690  1141  4537 E native  : E0000 00:00:1796490950.690879    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:50.690  1141  4537 W native  : W0000 00:00:1796490950.690884    4537 distributed_service_discovery_with_grpc_ipc.cc:64] IPC for DistributedServiceDiscovery.UpdateObservers closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:50.690  1141  4537 E native  : E0000 00:00:1796490950.690891    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:50.690  1141  4537 W native  : W0000 00:00:1796490950.690896    4537 distributed_service_discovery_with_grpc_ipc.cc:251] IPC for DistributedServiceDiscovery.GetIamMode closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:50.690  1141  4537 E native  : E0000 00:00:1796490950.690904    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:50.690  1141  4537 W native  : W0000 00:00:1796490950.690909    4537 metrics_recorder_with_grpc_ipc.cc:164] IPC for MetricsRecorder.RecordMetrics closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:50.690  1141  4537 E native  : E0000 00:00:1796490950.690917    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:50.690  1141  4537 W native  : W0000 00:00:1796490950.690922    4537 synchronous_sound_player_with_grpc_ipc.cc:173] IPC for SynchronousSoundPlayer.UpdateSound closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:50.690  1141  4537 E native  : E0000 00:00:1796490950.690931    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:50.690  1141  4537 E native  : E0000 00:00:1796490950.690937    4537 ipc_common.h:486] Error in fetching local device info: [error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:50.690  1141  4537 E native  : E0000 00:00:1796490950.690946    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:50.690  1141  4537 W native  : W0000 00:00:1796490950.690951    4537 directory_service_with_grpc_ipc.cc:123] IPC for DirectoryService.ObserveCommonTime closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:50.690  1141  4537 E native  : E0000 00:00:1796490950.690959    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:50.691  1141  4537 E native  : E0000 00:00:1796490950.690964    4537 directory_service_with_grpc_ipc.cc:277] IPC for DirectoryService.UpdateStateObservers closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:50.691  1141  4537 E native  : E0000 00:00:1796490950.691013    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:50.691  1141  4537 E native  : E0000 00:00:1796490950.691019    4537 directory_service_with_grpc_ipc.cc:378] IPC for DirectoryService.UpdateMessageObservers closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:50.691  1141  4537 E native  : E0000 00:00:1796490950.691026    4537 grpc_manager_impl.cc:782] GRPC[uri=]: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:50.691  1141  4537 W native  : W0000 00:00:1796490950.691032    4537 state_manager_with_grpc_ipc.cc:74] IPC for StateManager.ReceiveStateUpdates closed: status=[error_code=RESOURCE_EXHAUSTED, error_message=Cannot create a channel. Call to binder:com.google.android.apps.mediashell:usonia-ipc-socket ignored.]
+12-05 17:15:51.006  4757  4757 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-05 17:15:51.008  4757  4757 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-05 17:15:51.008  4757  4757 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-05 17:15:51.008  4757  4757 I AndroidRuntime: Using default boot image
+12-05 17:15:51.008  4757  4757 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-05 17:15:51.008  4757  4757 I AndroidRuntime: Leaving lock profiling enabled
+12-05 17:15:51.008  4757  4757 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-05 17:15:51.004  4757  4757 W app_process: type=1400 audit(0.0:135): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8449 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:15:51.004  4757  4757 I chatty  : uid=2000(shell) app_process identical 2 lines
+12-05 17:15:51.004  4757  4757 W app_process: type=1400 audit(0.0:138): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8449 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:15:51.056  4757  4757 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-05 17:15:51.056  4757  4757 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-05 17:15:51.059  4757  4757 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-05 17:15:51.059  4757  4757 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:15:51.060  4757  4757 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:15:51.068  4757  4757 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-05 17:15:51.071  4757  4757 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-05 17:15:52.093  4757  4757 W AccessibilityNodeInfoDumper: Fetch time: 10ms
+12-05 17:15:52.094   475  1416 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@f9478a8
+12-05 17:15:52.098  4757  4757 D AndroidRuntime: Shutting down VM
+12-05 17:15:52.587  4775  4775 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-05 17:15:52.588  4775  4775 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-05 17:15:52.588  4775  4775 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-05 17:15:52.588  4775  4775 I AndroidRuntime: Using default boot image
+12-05 17:15:52.588  4775  4775 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-05 17:15:52.588  4775  4775 I AndroidRuntime: Leaving lock profiling enabled
+12-05 17:15:52.588  4775  4775 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-05 17:15:52.589  4775  4775 W app_process: Could not reserve sentinel fault page
+12-05 17:15:52.584  4775  4775 W app_process: type=1400 audit(0.0:139): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8449 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:15:52.584  4775  4775 I chatty  : uid=2000(shell) app_process identical 2 lines
+12-05 17:15:52.584  4775  4775 W app_process: type=1400 audit(0.0:142): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8449 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:15:52.628  4775  4775 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-05 17:15:52.628  4775  4775 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-05 17:15:52.630  4775  4775 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-05 17:15:52.631  4775  4775 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:15:52.631  4775  4775 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:15:52.639  4775  4775 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-05 17:15:52.642  4775  4775 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-05 17:15:53.659  4775  4775 W AccessibilityNodeInfoDumper: Fetch time: 8ms
+12-05 17:15:53.659   475  2103 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@27a3643
+12-05 17:15:53.663  4775  4775 D AndroidRuntime: Shutting down VM
