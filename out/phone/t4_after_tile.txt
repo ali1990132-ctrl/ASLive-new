@@ -1,0 +1,8 @@
+View [517,1779,564,1795] C 
+FrameLayout [35,84,1045,420] C 
+TextView [169,84,665,420] C Saturday, Dec 5
+TextView [665,84,911,420] C 48°F
+TextView [237,1795,439,2000] C Messages
+TextView [641,1795,843,2000] C Chrome
+FrameLayout [54,2066,1025,2213] C 
+View [870,2066,1017,2213] C 

@@ -1,3 +1,5 @@
-shot n1_menu
-shot n1b_menu
-NOT FOUND: بحث
+shot t1_menu
+NOT FOUND: المباريات
+shot t3_account
+shot t4_after_tile
+shot t5_deeplink
