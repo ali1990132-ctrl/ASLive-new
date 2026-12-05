@@ -1,11 +1,2 @@
-WebView [0,0,2274,936] - قرآن — A&S
-View [0,0,2274,936] - نامق مصطفى سورة يوسف اروع قراءة - YouTube
-View [0,0,2274,936] C 
-View [0,0,2274,936] C YouTube Video Player
-View [0,0,2274,936] - World Wildlife in 4K - Tranquil Animal Moments and Calming Sounds - Yo
-View [0,0,2274,936] C 
-View [0,0,2274,936] C YouTube Video Player
-View [866,574,1409,677] - قرآن كريم — A&S
-View [866,682,1409,758] - القارئ: نامق مصطفى
-View [1795,0,2274,89] C اضغط لتشغيل التلاوة 🔊
+WebView [0,0,2274,932] C 
 TextView [900,948,1373,1064] C ✕ دخول للتطبيق
