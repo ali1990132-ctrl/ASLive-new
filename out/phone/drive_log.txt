@@ -1,5 +1,5 @@
 shot t1_menu
-NOT FOUND: المباريات
-shot t3_account
-shot t4_after_tile
+shot t2_after_matches_tap
+NOT FOUND: دخول للتطبيق
+NOT FOUND: حسابي
 shot t5_deeplink
