@@ -1,5 +1,3 @@
-shot t1_menu
-shot t2_after_matches_tap
-NOT FOUND: دخول للتطبيق
-NOT FOUND: حسابي
-shot t5_deeplink
+shot r1_menu
+shot r3_after_tap
+shot r4_after3s
