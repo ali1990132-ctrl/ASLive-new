@@ -256,7 +256,7 @@ button.g{background:var(--green)}button.r{background:var(--red)}button.o{backgro
   <h2>👥 المشتركين VIP</h2>
   <div class="row">
     <div><label>اسم المستخدم (Username مال اشتراكه)</label><input id="su"></div>
-    <div><label>المدة</label><select id="sm"><option value="1">شهر</option><option value="3">3 أشهر</option><option value="6">6 أشهر</option><option value="12">سنة</option></select></div>
+    <div><label>المدة</label><select id="sm"><option value="7d">7 أيام (تجريبي)</option><option value="1">شهر</option><option value="3">3 أشهر</option><option value="6">6 أشهر</option><option value="12">سنة</option></select></div>
   </div>
   <p class="hint">إذا المشترك موجود، المدة تنضاف على الباقي من اشتراكه.</p>
   <p><button class="g" onclick="addSub()">👑 تفعيل VIP</button></p>
@@ -323,6 +323,7 @@ function dec(u){if(!u||!u.startsWith('x:'))return u||'';const s=atob(u.slice(2))
 async function sha256(s){const h=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s.trim().toLowerCase()));return [...new Uint8Array(h)].map(x=>x.toString(16).padStart(2,'0')).join('')}
 function today(){return new Date(Date.now()+3*3600e3).toISOString().slice(0,10)}
 function addMonths(d,m){const x=new Date(d+'T00:00:00Z');x.setUTCMonth(x.getUTCMonth()+m);return x.toISOString().slice(0,10)}
+function addDays(d,n){const x=new Date(d+'T00:00:00Z');x.setUTCDate(x.getUTCDate()+n);return x.toISOString().slice(0,10)}
 function daysLeft(e){return Math.round((new Date(e+'T00:00:00Z')-new Date(today()+'T00:00:00Z'))/864e5)+1}
 function mask(u){u=u.trim();return u.length<=4?u[0]+'…':u.slice(0,3)+'…'+u.slice(-2)}
 async function ghp(path,method,body){
@@ -580,9 +581,10 @@ function delItem(i){if(confirm('حذف «'+data.items[i].t+'»؟')){data.items.s
 function mv(i,d){const j=i+d;if(j<0||j>=data.items.length)return;[data.items[i],data.items[j]]=[data.items[j],data.items[i]];dirty=true;render()}
 async function addSub(){
   const u=$('su').value.trim();if(!u)return toast('اكتب اسم المستخدم');
-  const h=await sha256(u),m=+$('sm').value,old=data.subs[h];
+  const h=await sha256(u),sel=$('sm').value,old=data.subs[h];
   const from=old&&old.e>=today()?old.e:today();
-  data.subs[h]={e:addMonths(from,m),n:mask(u)};
+  const exp=sel.endsWith('d')?addDays(from,parseInt(sel)):addMonths(from,+sel);
+  data.subs[h]={e:exp,n:mask(u)};
   $('su').value='';dirty=true;render();toast('👑 تفعّل لـ '+u+' لحد '+data.subs[h].e+' — اضغط نشر');
 }
 function delSub(h){if(confirm('حذف هذا المشترك؟')){delete data.subs[h];dirty=true;render()}}
