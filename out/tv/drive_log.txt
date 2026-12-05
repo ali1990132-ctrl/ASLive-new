@@ -1,5 +1,7 @@
 NOT FOUND: لاحقاً
+NOT FOUND: دخول للتطبيق
 shot t1_menu
 NOT FOUND: المباريات
+NOT FOUND: دخول للتطبيق
 NOT FOUND: حسابي
 shot t5_deeplink

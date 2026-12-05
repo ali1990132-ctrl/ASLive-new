@@ -1,459 +1,568 @@
---------- beginning of main
-12-05 17:15:09.334  4132  4274 D AdvertisingIdClient: AdvertisingIdClient is not bounded. Starting to bind it...
-12-05 17:15:09.337  4132  4213 I Finsky  : [307] [PLUS] Syncing 1 train(s)
-12-05 17:15:09.337  4132  4213 I Finsky  : [307] [PLUS] Sending payloads for account: [2fKVkThB4QBVOwc88U06EJ4S6Yyqenathz2XlaLEUMg]
-12-05 17:15:09.343  4132  4274 D AdvertisingIdClient: AdvertisingIdClient is bounded
-12-05 17:15:09.359  4258  4342 I Finsky:background: [329] SCH: Job 10-105 starting
-12-05 17:15:09.360  4258  4342 I Finsky:background: [329] SCH: Job 10-140 starting
-12-05 17:15:09.360  4258  4298 I Finsky:background: [307] SCH: jobFinished: 10-96. TimeElapsed: 30ms.
-12-05 17:15:09.360  4258  4258 I Finsky:background: [2] WM::SCH: Logging work start for 10-105
-12-05 17:15:09.360  4258  4298 I Finsky:background: [307] WM::SCH: Logging work end for 10-96
-12-05 17:15:09.360  4258  4258 I Finsky:background: [2] IV2HygieneJob: Performing hygiene cleanup for InstallerV2
-12-05 17:15:09.361  4258  4258 I Finsky:background: [2] SCH: jobFinished: 10-105. TimeElapsed: 1ms.
-12-05 17:15:09.361  4258  4258 I Finsky:background: [2] WM::SCH: Logging work end for 10-105
-12-05 17:15:09.361  4258  4258 I Finsky:background: [2] WM::SCH: Logging work start for 10-140
-12-05 17:15:09.361  4258  4258 I Finsky:background: [2] [WM] Starting Hygiene job.
-12-05 17:15:09.362  4258  4283 I Finsky:background: [296] Submitter::VS: 0 stale entries pruned with 0 active entries remaining
-12-05 17:15:09.362  4258  4283 E Finsky:background: [296] [Counters] attempted to use a non-positive increment for: 1449
-12-05 17:15:09.362  4258  4283 E Finsky:background: [296] [Counters] attempted to use a non-positive increment for: 1422
-12-05 17:15:09.362  4258  4283 I Finsky:background: [296] AV::VS: 0 stale entries pruned with 0 active entries remaining
-12-05 17:15:09.362  4258  4283 E Finsky:background: [296] [Counters] attempted to use a non-positive increment for: 1450
-12-05 17:15:09.362  4258  4283 E Finsky:background: [296] [Counters] attempted to use a non-positive increment for: 1424
-12-05 17:15:09.363  4132  4274 I AdvertisingIdClient: shouldSendLog -1
-12-05 17:15:09.363  4132  4274 I AdvertisingIdClient: GetInfoInternal elapse 29ms
-12-05 17:15:09.363  4132  4274 I Finsky  : [337] SCH: jobFinished: 10-15. TimeElapsed: 30ms.
-12-05 17:15:09.364  4132  4274 I Finsky  : [337] WM::SCH: Logging work end for 10-15
-12-05 17:15:09.364  4258  4351 I Finsky:background: [338] [WM] Flush complete with 1 successes and 0 failures.
-12-05 17:15:09.364  4258  4351 I Finsky:background: [338] SCH: jobFinished: 10-140. TimeElapsed: 3ms.
-12-05 17:15:09.364  4258  4351 I Finsky:background: [338] WM::SCH: Logging work end for 10-140
-12-05 17:15:09.365  1019  1019 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.phenotype.service.START dat=chimera-action:com.google.android.gms.phenotype.service.START cmp=com.google.android.gms/.chimera.PersistentApiService }
-12-05 17:15:09.366  1019  1019 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.telemetry.service.START dat=chimera-action:com.google.android.gms.common.telemetry.service.START cmp=com.google.android.gms/.chimera.PersistentApiService }
-12-05 17:15:09.366  1019  1019 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.telemetry.service.START dat=chimera-action:com.google.android.gms.common.telemetry.service.START cmp=com.google.android.gms/.chimera.PersistentApiService }
-12-05 17:15:09.375  4132  4213 I Finsky  : [307] SCH: Scheduling phonesky job Id: 44-1027, CT: 1796490909303, Constraints: [{ L: 0, D: 86400000, C: CHARGING_NONE, I: IDLE_REQUIRED, N: NET_NONE, B: BATTERY_NOT_LOW }]
-12-05 17:15:09.390  4258  4298 I Finsky:background: [307] SCH: no pending jobs to schedule.
-12-05 17:15:09.391  4258  4342 I Finsky:background: [329] SCH: job service finished with id 10002.
-12-05 17:15:09.393  4258  4295 I Finsky:background: [304] SCH: no pending jobs to schedule.
-12-05 17:15:09.393  4258  4342 I Finsky:background: [329] SCH: job service finished with id 10003.
-12-05 17:15:09.394  4132  4213 I Finsky  : [307] SCH: Scheduling 0 system job(s)
-12-05 17:15:09.402  4258  4299 D WM-ForceStopRunnable: Application was force-stopped, rescheduling.
-12-05 17:15:09.408  4132  4132 I AdvertisingIdClient: getting error as 17: API: ClientTelemetry.API is not available on this device. Connection failed with: ConnectionResult{statusCode=API_DISABLED_FOR_CONNECTION, resolution=null, message=null, clientMethodKey=null, errorResolutionInfo=null}
-12-05 17:15:09.430  4132  4213 I Finsky  : [307] [profile-inception]: Aot triggering was successful.
-12-05 17:15:09.430  4132  4237 I Finsky  : [319] SCH: Satisfied jobs for 9111 are: 10-3, 10-8, 10-12, 10-15, 10-18, 10-20, 10-22, 10-33, 10-39, 10-42, 10-47, 10-49, 10-50, 10-51, 10-66, 10-77, 10-87, 10-98, 10-113, 10-116, 10-118, 10-122, 10-124, 10-130, 10-131, 10-135, 10-139, 10-146, 10-162
-12-05 17:15:09.432  4132  4132 I Finsky  : [2] [PLUS] Received response
-12-05 17:15:09.436  4132  4198 I Finsky  : [295] [PLUS] Successfully updated PayloadValueStore
-12-05 17:15:09.436  4132  4210 I Finsky  : [305] [PLUS] Sync complete, number synced: 1, number failed: 0
-12-05 17:15:09.441  4132  4132 I Finsky  : [2] SCH: Job 10-18 starting
-12-05 17:15:09.442  4132  4132 I Finsky  : [2] WM::SCH: Logging work start for 10-18
-12-05 17:15:09.450  4132  4209 I Finsky  : [304] SCH: jobFinished: 10-18. TimeElapsed: 7ms.
-12-05 17:15:09.454  4132  4247 I Phlogger: Unable to retrieve flag snapshot for com.google.android.gms.droidguardclient#com.android.vending, using defaults.
-12-05 17:15:09.454  4132  4209 I Finsky  : [304] WM::SCH: Logging work end for 10-18
-12-05 17:15:09.457  4132  4247 I Phlogger: Unable to retrieve flag snapshot for com.google.android.gms.droidguardclient#com.android.vending, using defaults.
-12-05 17:15:09.458  4132  4222 W PlayCommon: [316] No account for auth token provided
-12-05 17:15:09.458  4132  4222 I PlayCommon: [316] Connecting to server: https://play.googleapis.com/play/log?format=raw&proto_v2=true
-12-05 17:15:09.476  4132  4132 I Finsky  : [2] SCH: Job 10-20 starting
-12-05 17:15:09.476  4132  4132 I Finsky  : [2] WM::SCH: Logging work start for 10-20
-12-05 17:15:09.476  4132  4132 I Finsky  : [2] Start Vpa Service for Deferred Setup Notification
-12-05 17:15:09.477  4132  4132 I Finsky  : [2] setup::PAI: Deferred PAI is not allowed
-12-05 17:15:09.477  4132  4132 I Finsky  : [2] SCH: jobFinished: 10-20. TimeElapsed: 1ms.
-12-05 17:15:09.477  4132  4132 I Finsky  : [2] WM::SCH: Logging work end for 10-20
-12-05 17:15:09.496  4132  4132 I Finsky  : [2] SCH: Job 10-22 starting
-12-05 17:15:09.496  4132  4132 I Finsky  : [2] WM::SCH: Logging work start for 10-22
-12-05 17:15:09.497  4132  4274 I Finsky  : [337] SCH: jobFinished: 10-22. TimeElapsed: 1ms.
-12-05 17:15:09.497  4132  4274 I Finsky  : [337] WM::SCH: Logging work end for 10-22
-12-05 17:15:09.499  4132  4194 I Finsky  : [292] VerifyApps: Running CheckAppUpdatesTask
-12-05 17:15:09.500  4132  4209 I Finsky  : [304] VerifyApps: CheckAppUpdatesTask was run.
-12-05 17:15:09.504  4132  4209 I Finsky  : [304] VerifyApps: CheckAppUpdatesTask found 0 Play-installed PHAs with available updates
-12-05 17:15:09.506  4132  4132 I Finsky  : [2] SCH: Job 10-33 starting
-12-05 17:15:09.506  4132  4206 I Finsky  : [301] VerifyApps: Verifying installed packages (AutoScan)
-12-05 17:15:09.506  4132  4132 I Finsky  : [2] WM::SCH: Logging work start for 10-33
-12-05 17:15:09.506  4132  4132 I Finsky  : [2] AU2: hygiene task started
-12-05 17:15:09.507  4132  4210 I Finsky  : [305] [Counters Flush] Computing new checksums
-12-05 17:15:09.507  4132  4210 I Finsky  : [305] [Counters Flush] Creating SQLite Database
-12-05 17:15:09.509  4132  4209 I Finsky  : [304] PSR: Package cache is empty, setup cache.
-12-05 17:15:09.510  4132  4364 I Finsky  : [366] [UUC]: UUCM: Fetching UUC from CloudDPC: Flag is disabled.
-12-05 17:15:09.530  4132  4213 I Finsky  : [307] PSR: Package cache is empty, setup cache.
-12-05 17:15:09.541  2177  2247 I DynamiteModule: Considering local module com.google.android.gms.googlecertificates:7 and remote module com.google.android.gms.googlecertificates:7
-12-05 17:15:09.541  2177  2247 I DynamiteModule: Selected local version of com.google.android.gms.googlecertificates
-12-05 17:15:09.563  4132  4222 I PlayCommon: [316] Successfully uploaded logs.
-12-05 17:15:09.578  4258  4298 I Finsky:background: [307] [Counters Flush] Computing new checksums
-12-05 17:15:09.578  4258  4298 I Finsky:background: [307] [Counters Flush] Creating SQLite Database
-12-05 17:15:09.595  4258  4270 W System  : A resource failed to call close. 
-12-05 17:15:09.595  4258  4270 I chatty  : uid=10056(com.android.vending) FinalizerDaemon identical 1 line
-12-05 17:15:09.595  4258  4270 W System  : A resource failed to call close. 
-12-05 17:15:09.653  4258  4295 I Finsky:background: [304] playLoggingServerUrl: https://play.googleapis.com/play/log
-12-05 17:15:09.653  4258  4295 I Finsky:background: [304] playLoggingServerTimestampUrl: https://play.googleapis.com/play/log/timestamp
-12-05 17:15:09.688  4258  4374 I PlayCommon: [346] Preparing logs for uploading
-12-05 17:15:09.700  4258  4298 I Finsky:background: [307] [Counters Flush] Successfully flushed counter events
-12-05 17:15:09.703   385   385 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A97746091913911911 10050
-12-05 17:15:09.703   385   385 I keystore: del USRSKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A97746091913911911 10050
-12-05 17:15:09.703   385   385 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.A97746091913911911 10050
-12-05 17:15:09.703   385   385 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.A97746091913911911 10050
-12-05 17:15:09.718  4258  4374 I PlayCommon: [346] Connecting to server for timestamp: https://play.googleapis.com/play/log/timestamp
-12-05 17:15:09.725  4132  4371 I Finsky  : [373] Wrote 21 rows to frosting DB
-12-05 17:15:09.729  4132  4209 W Finsky  : [304] SLM: no metadata property com.android.vending.derived.apk.id found for shared library com.google.android.trichromelibrary_443009131:
-12-05 17:15:09.729  4132  4209 W Finsky  : [304] SLM: no metadata property com.android.vending.sdk.version.patch found for shared library com.google.android.trichromelibrary_443009131:
-12-05 17:15:09.735   385   385 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A97746091913911911 10050
-12-05 17:15:09.736   385   385 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.A97746091913911911 10050
-12-05 17:15:09.736   385   385 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.A97746091913911911 10050
-12-05 17:15:09.736   385   385 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.B97746091913911911 10050
-12-05 17:15:09.736   385   385 I keystore: del USRSKEY_unstable.c7202ece89390c490b1b94d5b71225e1.B97746091913911911 10050
-12-05 17:15:09.736   385   385 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.B97746091913911911 10050
-12-05 17:15:09.736   385   385 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.B97746091913911911 10050
-12-05 17:15:09.780  4378  4378 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-05 17:15:09.790  4378  4378 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
-12-05 17:15:09.790  4378  4378 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
-12-05 17:15:09.790  4378  4378 I AndroidRuntime: Using default boot image
-12-05 17:15:09.790  4378  4378 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
-12-05 17:15:09.790  4378  4378 I AndroidRuntime: Leaving lock profiling enabled
-12-05 17:15:09.790  4378  4378 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
-12-05 17:15:09.838  4378  4378 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
-12-05 17:15:09.838  4378  4378 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
-12-05 17:15:09.841  4378  4378 W app_process: Unexpected CPU variant for X86 using defaults: x86
-12-05 17:15:09.842  4378  4378 I app_process: The ClassLoaderContext is a special shared library.
-12-05 17:15:09.842  4378  4378 I app_process: The ClassLoaderContext is a special shared library.
-12-05 17:15:09.852  2434  2434 I chromium: [2434:2434:INFO:metrics_stat_logger.cc(55)] Metrics stat for the past 60 secs : total=31
-12-05 17:15:09.852  2434  2434 I chromium: [metrics_stat_logger] AppReady=1
-12-05 17:15:09.852  2434  2434 I chromium: [metrics_stat_logger] AppStarted=1
-12-05 17:15:09.852  2434  2434 I chromium: [metrics_stat_logger] Cast.Auth.Error.CertMissing=1
-12-05 17:15:09.852  2434  2434 I chromium: [metrics_stat_logger] Cast.CRL.DownloadSuccess=1
-12-05 17:15:09.852  2434  2434 I chromium: [metrics_stat_logger] Cast.DCS.DownloadSuccess=1
-12-05 17:15:09.852  2434  2434 I chromium: [metrics_stat_logger] Cast.Discovery.Mdns.ResponderStarted=2
-12-05 17:15:09.852  2434  2434 I chromium: [metrics_stat_logger] Cast.Discovery.Mdns.ResponderStopped=1
-12-05 17:15:09.852  2434  2434 I chromium: [metrics_stat_logger] Cast.Discovery.Mdns.SocketCreated=2
-12-05 17:15:09.852  2434  2434 I chromium: [metrics_stat_logger] Cast.Discovery.Mdns.SocketDestroyed=1
-12-05 17:15:09.852  2434  2434 I chromium: [metrics_stat_logger] Cast.Network.LocalIpFragment=1
-12-05 17:15:09.852  2434  2434 I chromium: [metrics_stat_logger] Cast.Network.Up=1
-12-05 17:15:09.852  2434  2434 I chromium: [metrics_stat_logger] Cast.Platform.OutputResolution=1
-12-05 17:15:09.852  2434  2434 I chromium: [metrics_stat_logger] Cast.System.Timezone.ChangeSuccessful=1
-12-05 17:15:09.852  2434  2434 I chromium: [metrics_stat_logger] Cast.Usonia.CommonTime.BecomeSource=1
-12-05 17:15:09.852  2434  2434 I chromium: [metrics_stat_logger] CastV2.Connection.Connect.In=2
-12-05 17:15:09.852  2434  2434 I chromium: [metrics_stat_logger] CastV2.Ipc.Sender.Connected=2
-12-05 17:15:09.852  2434  2434 I chromium: [metrics_stat_logger] CastV2.Ipc.System.In.Internal=5
-12-05 17:15:09.852  2434  2434 I chromium: [metrics_stat_logger] CastV2.Ipc.System.Out.Internal=1
-12-05 17:15:09.852  2434  2434 I chromium: [metrics_stat_logger] CastV2.Receiver.DeviceStatus.Out=2
-12-05 17:15:09.852  2434  2434 I chromium: [metrics_stat_logger] CastV2.Receiver.DeviceStatus.Out.Broadcast=1
-12-05 17:15:09.852  2434  2434 I chromium: [metrics_stat_logger] CastV2.Transport.Accept=2
-12-05 17:15:09.852  2434  2434 I chromium: [metrics_stat_logger] Cloud.Transport.Https.GetTrustedDevices.Out=2
-12-05 17:15:09.852  2434  2434 I chromium: [metrics_stat_logger] Cloud.Transport.Https.GetTrustedDevices.Out.Error=2
-12-05 17:15:09.852  2434  2434 I chromium: [metrics_stat_logger] Cloud.Transport.Https.Register.Out=1
-12-05 17:15:09.852  2434  2434 I chromium: [metrics_stat_logger] Cloud.Transport.Https.Register.Out.Error=1
-12-05 17:15:09.852  2434  2434 I chromium: [metrics_stat_logger] Dial.SsdpDeviceDesc.Linux=1
-12-05 17:15:09.852  2434  2434 I chromium: [metrics_stat_logger] Dial.SsdpDeviceDesc.Linux.200=1
-12-05 17:15:09.852  2434  2434 I chromium: [metrics_stat_logger] Gcm.Register.Out=2
-12-05 17:15:09.852  2434  2434 I chromium: [metrics_stat_logger] Gcm.Register.Success=2
-12-05 17:15:09.852  2434  2434 I chromium: [metrics_stat_logger] Setup.eureka_info.Local=4
-12-05 17:15:09.852  2434  2434 I chromium: [metrics_stat_logger] Setup.eureka_info.Local.200=4
-12-05 17:15:09.858  4378  4378 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
-12-05 17:15:09.860  4378  4378 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-12-05 17:15:09.776  4378  4378 W app_process: type=1400 audit(0.0:91): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8449 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
-12-05 17:15:09.788  4378  4378 W app_process: type=1400 audit(0.0:92): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8449 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
-12-05 17:15:09.879  2177  2247 W SystemServiceRegistry: No service published for: persistent_data_block
-12-05 17:15:09.915  4132  4213 W Finsky  : [307] PSR: Package com.google.android.trichromelibrary not installed
-12-05 17:15:09.788  4378  4378 W app_process: type=1400 audit(0.0:93): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8449 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
-12-05 17:15:09.920  4258  4374 W PlayCommon: [346] No account for auth token provided
-12-05 17:15:09.920  4258  4374 I PlayCommon: [346] Connecting to server: https://play.googleapis.com/play/log?format=raw&proto_v2=true
-12-05 17:15:09.932  2177  2247 D EGL_emulation: eglCreateContext: 0xf4222c20: maj 3 min 0 rcv 3
-12-05 17:15:09.788  4378  4378 W app_process: type=1400 audit(0.0:94): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=8449 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
-12-05 17:15:10.044  4258  4374 I PlayCommon: [346] Successfully uploaded logs.
-12-05 17:15:10.058  4132  4210 I Finsky  : [305] playLoggingServerUrl: https://play.googleapis.com/play/log
-12-05 17:15:10.058  4132  4210 I Finsky  : [305] playLoggingServerTimestampUrl: https://play.googleapis.com/play/log/timestamp
-12-05 17:15:10.123  4132  4213 W Finsky  : [307] PSR: Package com.android.apex.cts.shim not installed
-12-05 17:15:10.124  4132  4308 I Finsky  : [347] SCH: jobFinished: 10-12. TimeElapsed: 896ms.
-12-05 17:15:10.124  4132  4308 I Finsky  : [347] WM::SCH: Logging work end for 10-12
-12-05 17:15:10.140  4132  4132 I Finsky  : [2] SCH: Job 10-39 starting
-12-05 17:15:10.140  4132  4132 I Finsky  : [2] WM::SCH: Logging work start for 10-39
-12-05 17:15:10.140  4132  4132 I Finsky  : [2] Running dev-triggered-update hygiene
-12-05 17:15:10.148  2177  2177 W Binder:2177_3: type=1400 audit(0.0:95): avc: denied { read } for name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=8541 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
-12-05 17:15:10.162  2177  2247 E libc    : Access denied finding property "persist.adb.tls_server.enable"
-12-05 17:15:10.162  2177  2247 E libc    : Access denied finding property "service.adb.tls.port"
-12-05 17:15:10.183  4132  4397 I Finsky  : [376] Removed 0 uncompleted downloaded updates.
-12-05 17:15:10.184  4132  4206 I Finsky  : [301] Removed obsolete update files for 0 packages.
-12-05 17:15:10.184  4132  4397 I Finsky  : [376] Reset 0 obsolete 'installing' bits.
-12-05 17:15:10.185  4132  4398 I Finsky  : [377] Finished completion of 0 dev-triggered updates. Successful: 0. Failed: 0.
-12-05 17:15:10.185  4132  4206 I Finsky  : [301] SCH: jobFinished: 10-39. TimeElapsed: 45ms.
-12-05 17:15:10.185  4132  4206 I Finsky  : [301] WM::SCH: Logging work end for 10-39
-12-05 17:15:10.185  4132  4213 W Finsky  : [307] PSR: Package com.android.i18n not installed
-12-05 17:15:10.194  4132  4209 W Finsky  : [304] PSR: Package com.android.apex.cts.shim not installed
-12-05 17:15:10.198  4132  4209 W Finsky  : [304] PSR: Package com.android.i18n not installed
-12-05 17:15:10.199  4132  4132 I Finsky  : [2] SCH: Job 10-42 starting
-12-05 17:15:10.200  4132  4132 I Finsky  : [2] WM::SCH: Logging work start for 10-42
-12-05 17:15:10.200  4132  4132 I Finsky  : [2] SCH: jobFinished: 10-42. TimeElapsed: 0ms.
-12-05 17:15:10.200  4132  4132 I Finsky  : [2] WM::SCH: Logging work end for 10-42
-12-05 17:15:10.201  4132  4132 I Finsky  : [2] SCH: Received scheduling request: Id: 24-77777777, Constraints: [{ L: 1, D: 82800000, C: CHARGING_NONE, I: IDLE_REQUIRED, N: NET_NONE, B: BATTERY_ANY }]
-12-05 17:15:10.205  4132  4201 I Finsky  : [298] WM::SCH: Logging work initialize for 24-77777777
-12-05 17:15:10.213  4132  4132 I Finsky  : [2] SCH: Job 10-47 starting
-12-05 17:15:10.213  4132  4132 I Finsky  : [2] WM::SCH: Logging work start for 10-47
-12-05 17:15:10.225  4132  4237 I Finsky  : [319] [Counters Flush] scheduling.
-12-05 17:15:10.226  4132  4237 I Finsky  : [319] SCH: Received scheduling request: Id: 26-1414141414, Constraints: [{ L: 900000, D: 1800000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_NONE, B: BATTERY_ANY }]
-12-05 17:15:10.226  4132  4206 I Finsky  : [301] SCH: Scheduling phonesky job Id: 24-77777777, CT: 1796490910201, Constraints: [{ L: 1, D: 82800000, C: CHARGING_NONE, I: IDLE_REQUIRED, N: NET_NONE, B: BATTERY_ANY }]
-12-05 17:15:10.231  4132  4201 I Finsky  : [298] WM::SCH: Logging work initialize for 26-1414141414
-12-05 17:15:10.232  4132  4213 W Finsky  : [307] PSR: Package com.google.android.runtime not installed
-12-05 17:15:10.233  4132  4206 I Finsky  : [301] SCH: Scheduling 0 system job(s)
-12-05 17:15:10.239  4132  4213 W Finsky  : [307] PSR: Package com.android.art not installed
-12-05 17:15:10.160  2177  2177 W Binder:2177_3: type=1400 audit(0.0:96): avc: denied { read } for name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=8399 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
-12-05 17:15:10.242  4132  4209 W Finsky  : [304] PSR: Package com.google.android.runtime not installed
-12-05 17:15:10.243  4132  4206 I Finsky  : [301] SCH: Scheduling phonesky job Id: 26-1414141414, CT: 1796490910226, Constraints: [{ L: 900000, D: 1800000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_NONE, B: BATTERY_ANY }]
-12-05 17:15:10.244  4132  4209 W Finsky  : [304] PSR: Package com.android.art not installed
-12-05 17:15:10.244  4132  4209 W Finsky  : [304] PSR: Package com.google.android.vndk.v30 not installed
-12-05 17:15:10.245  4132  4213 W Finsky  : [307] PSR: Package com.google.android.vndk.v30 not installed
-12-05 17:15:10.250  4132  4213 I Finsky  : [307] SCH: Scheduling 0 system job(s)
-12-05 17:15:10.250  4132  4213 I Finsky  : [307] [Counters Flush] finished, scheduled=true
-12-05 17:15:10.250  4132  4213 I Finsky  : [307] SCH: jobFinished: 10-47. TimeElapsed: 37ms.
-12-05 17:15:10.250  4132  4213 I Finsky  : [307] WM::SCH: Logging work end for 10-47
-12-05 17:15:10.260  4132  4132 I Finsky  : [2] SCH: Job 10-49 starting
-12-05 17:15:10.261  4132  4132 I Finsky  : [2] WM::SCH: Logging work start for 10-49
-12-05 17:15:10.261  4132  4132 I Finsky  : [2] PAI late SIM : don't try in hygiene because not triggerable
-12-05 17:15:10.261  4132  4132 I Finsky  : [2] SCH: jobFinished: 10-49. TimeElapsed: 0ms.
-12-05 17:15:10.261  4132  4132 I Finsky  : [2] WM::SCH: Logging work end for 10-49
-12-05 17:15:10.267  4132  4132 I Finsky  : [2] SCH: Job 10-50 starting
-12-05 17:15:10.267  4132  4132 I Finsky  : [2] WM::SCH: Logging work start for 10-50
-12-05 17:15:10.268  4132  4132 I Finsky  : [2] SCH: jobFinished: 10-50. TimeElapsed: 1ms.
-12-05 17:15:10.268  4132  4132 I Finsky  : [2] WM::SCH: Logging work end for 10-50
-12-05 17:15:10.278  4132  4132 I Finsky  : [2] SCH: Job 10-51 starting
-12-05 17:15:10.279  4132  4132 I Finsky  : [2] WM::SCH: Logging work start for 10-51
-12-05 17:15:10.281  4132  4206 I Finsky  : [301] SCH: jobFinished: 10-51. TimeElapsed: 2ms.
-12-05 17:15:10.281  4132  4206 I Finsky  : [301] WM::SCH: Logging work end for 10-51
-12-05 17:15:10.280   334   334 W Binder:334_3: type=1400 audit(0.0:97): avc: denied { search } for name="288" dev="proc" ino=186050 scontext=u:r:surfaceflinger:s0 tcontext=u:r:hal_graphics_composer_default:s0 tclass=dir permissive=0
-12-05 17:15:10.300  4132  4132 I Finsky  : [2] SCH: Job 10-66 starting
-12-05 17:15:10.300  4132  4132 I Finsky  : [2] WM::SCH: Logging work start for 10-66
-12-05 17:15:10.301  4132  4254 I Finsky  : [333] Running asset module service cleaner
-12-05 17:15:10.301  4132  4255 I Finsky  : [334] Removed 0 old sessions.
-12-05 17:15:10.301  4132  4254 I Finsky  : [333] Removed 0 obsolete sessions.
-12-05 17:15:10.302  4132  4254 I Finsky  : [333] Deleted 0 orphaned directories.
-12-05 17:15:10.303  4132  4254 I Finsky  : [333] Logged 0 packages in store.
-12-05 17:15:10.305  4132  4254 I Finsky  : [333] SCH: jobFinished: 10-66. TimeElapsed: 5ms.
-12-05 17:15:10.305  4132  4254 I Finsky  : [333] WM::SCH: Logging work end for 10-66
-12-05 17:15:10.318  4132  4132 I Finsky  : [2] AU2: Performing Standard Run (All apps)
-12-05 17:15:10.319  4132  4198 I Finsky  : [295] AU2: Successfully cleaned-up UpdateFailureHistory
-12-05 17:15:10.329  4132  4132 I Finsky  : [2] SCH: Job 10-77 starting
-12-05 17:15:10.329  4132  4132 I Finsky  : [2] WM::SCH: Logging work start for 10-77
-12-05 17:15:10.330  1019  1019 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.apperrors.service.START_APP_ERROR dat=chimera-action:com.google.android.gms.apperrors.service.START_APP_ERROR cmp=com.google.android.gms/.chimera.PersistentApiService }
-12-05 17:15:10.330  1019  1019 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.apperrors.service.START_APP_ERROR dat=chimera-action:com.google.android.gms.apperrors.service.START_APP_ERROR cmp=com.google.android.gms/.chimera.PersistentApiService }
-12-05 17:15:10.333  4132  4215 W ServiceBindIntentUtils: Dynamic lookup for intent failed for action: com.google.android.gms.securitystate.provider.api.SecurityStateUpdateInfoRegistrationApiService.START
 --------- beginning of system
-12-05 17:15:10.333   475  3145 W ActivityManager: Unable to start service Intent { act=com.google.android.gms.securitystate.provider.api.SecurityStateUpdateInfoRegistrationApiService.START pkg=com.google.android.gms } U=0: not found
-12-05 17:15:10.334   475  3145 W ActivityManager: Unbind failed: could not find connection for android.os.BinderProxy@8fd84de
-12-05 17:15:10.334  4132  4215 W GmsClient: unable to connect to service: com.google.android.gms.securitystate.provider.api.SecurityStateUpdateInfoRegistrationApiService.START on com.google.android.gms
-12-05 17:15:10.344  4132  4362 D DGInternalHandle: maybeAddInteractionEvents(): The EventCollector is not initialized. This means that the client hasn't intended to collect any interaction events so far.
-12-05 17:15:10.357  4132  4209 I Finsky  : [304] setup::PAI: No VPA stub found
-12-05 17:15:10.357  4132  4209 I Finsky  : [304] No PAI stub apk found
-12-05 17:15:10.362  4132  4209 I Finsky  : [304] SCH: jobFinished: 10-77. TimeElapsed: 33ms.
-12-05 17:15:10.364  4132  4209 I Finsky  : [304] WM::SCH: Logging work end for 10-77
-12-05 17:15:10.367  4132  4132 I Finsky  : [2] SCH: Job 10-87 starting
-12-05 17:15:10.367  4132  4132 I Finsky  : [2] WM::SCH: Logging work start for 10-87
-12-05 17:15:10.367  4132  4132 I Finsky  : [2] [PLUS] Hygiene sync job starting...
-12-05 17:15:10.368  4132  4210 I Finsky  : [305] [PLUS] Adding payload case=22
-12-05 17:15:10.380  4132  4210 I Finsky  : [305] Initializing FirebaseApp
-12-05 17:15:10.401  4132  4210 I FirebaseApp: Device unlocked: initializing all Firebase APIs for app [DEFAULT]
-12-05 17:15:10.404  4132  4209 D libEGL  : loaded /vendor/lib/egl/libEGL_emulation.so
-12-05 17:15:10.405  4132  4209 D libEGL  : loaded /vendor/lib/egl/libGLESv1_CM_emulation.so
-12-05 17:15:10.406  4132  4209 D libEGL  : loaded /vendor/lib/egl/libGLESv2_emulation.so
-12-05 17:15:10.413  4132  4210 I Finsky  : [305] Start requesting FCM Reg Id
-12-05 17:15:10.416  4132  4215 W GooglePlayServicesUtil: Google Play services out of date for com.android.vending.  Requires 261200000 but found 223616104
-12-05 17:15:10.416  4132  4215 W GoogleApiManager: The service for abza is not available: ConnectionResult{statusCode=SERVICE_VERSION_UPDATE_REQUIRED, resolution=null, message=null, clientMethodKey=null, errorResolutionInfo=null}
-12-05 17:15:10.435  3546  4152 I cr_CronetLibraryLoader: Cronet version: 105.0.5195.35, arch: i686
-12-05 17:15:10.439   475  2471 D ConnectivityService: requestNetwork for uid/pid:10050/3546 NetworkRequest [ TRACK_DEFAULT id=32, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10050 AdministratorUids: [] RequestorUid: 10050 RequestorPackageName: com.google.android.gms] ]
-12-05 17:15:10.439   475   626 D ConnectivityService: NetReassign [32 : null → 100]
-12-05 17:15:10.439   475   656 D Ethernet: got request NetworkRequest [ TRACK_DEFAULT id=32, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10050 AdministratorUids: [] RequestorUid: 10050 RequestorPackageName: com.google.android.gms] ] with score 60 and providerId 2
-12-05 17:15:10.439   475   622 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=32, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10050 AdministratorUids: [] RequestorUid: 10050 RequestorPackageName: com.google.android.gms] ] with score 60 and providerId 2
-12-05 17:15:10.440   475   622 D WifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=32, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10050 AdministratorUids: [] RequestorUid: 10050 RequestorPackageName: com.google.android.gms] ] with score 60 and providerId 2
-12-05 17:15:10.441   475   626 D ConnectivityService: NetReassign [no changes]
-12-05 17:15:10.452  4132  4407 W DynamiteModule: Local module descriptor class for com.google.android.gms.measurement.dynamite not found.
-12-05 17:15:10.454  4132  4407 I DynamiteModule: Considering local module com.google.android.gms.measurement.dynamite:0 and remote module com.google.android.gms.measurement.dynamite:84
-12-05 17:15:10.454  4132  4407 I DynamiteModule: Selected remote version of com.google.android.gms.measurement.dynamite, version >= 84
-12-05 17:15:10.461  4132  4407 W DynamiteModule: Local module descriptor class for com.google.android.gms.measurement.dynamite not found.
-12-05 17:15:10.477  4132  4210 I Finsky  : [305] [PLUS] Adding payload case=5
-12-05 17:15:10.478  4132  4210 I Finsky  : [305] [PLUS] Triggering sync due to NOW urgency payload
-12-05 17:15:10.493   385   385 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A-8934486952838059920 10050
-12-05 17:15:10.494   385   385 I keystore: del USRSKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A-8934486952838059920 10050
-12-05 17:15:10.494   385   385 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.A-8934486952838059920 10050
-12-05 17:15:10.494   385   385 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.A-8934486952838059920 10050
-12-05 17:15:10.498  4132  4210 I Finsky  : [305] [PLUS] Syncing for users with urgency above: NOW
-12-05 17:15:10.500  4132  4210 I Finsky  : [305] [PLUS] Syncing 1 train(s)
-12-05 17:15:10.500  4132  4210 I Finsky  : [305] [PLUS] Sending payloads for account: [2fKVkThB4QBVOwc88U06EJ4S6Yyqenathz2XlaLEUMg]
-12-05 17:15:10.513   385   385 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.A-8934486952838059920 10050
-12-05 17:15:10.513   385   385 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.A-8934486952838059920 10050
-12-05 17:15:10.513   385   385 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.A-8934486952838059920 10050
-12-05 17:15:10.513   385   385 I keystore: del USRPKEY_unstable.c7202ece89390c490b1b94d5b71225e1.B-8934486952838059920 10050
-12-05 17:15:10.513   385   385 I keystore: del USRSKEY_unstable.c7202ece89390c490b1b94d5b71225e1.B-8934486952838059920 10050
-12-05 17:15:10.513   385   385 I keystore: del USRCERT_unstable.c7202ece89390c490b1b94d5b71225e1.B-8934486952838059920 10050
-12-05 17:15:10.513   385   385 I keystore: del CACERT_unstable.c7202ece89390c490b1b94d5b71225e1.B-8934486952838059920 10050
-12-05 17:15:10.516  1141  1840 E katniss_interactor_LoadCastServiceInfoTaskImpl: error parsing cast info Json {"device_info":{"4k_blocked":0,"capabilities":{"audio_hdr_supported":false,"audio_surround_mode_supported":false,"cast_connect_supported":true,"cloudcast_supported":true,"display_supported":true,"fdr_supported":false,"hdmi_prefer_50hz_supported":false,"hdmi_prefer_high_fps_supported":false,"hotspot_supported":false,"https_setup_supported":true,"keep_hotspot_until_connected_supported":true,"opencast_supported":false,"reboot_supported":false,"renaming_supported":true,"set_group_audio_delay_supported":true,"setup_supported":false,"stats_supported":false,"system_sound_effects_supported":false,"wifi_auto_save_supported":true,"wifi_supported":false},"cloud_device_id":"53772A3693636C12E5CA9A72413E5235","factory_country_code":"","hotspot_bssid":"FA:8F:D8:59:D1:B9","mac_address":"00:00:00:00:00:00","manufacturer":"Google","model_name":"AOSP TV on x86","product_name":"generic_x86","public_key":"MIIBCgKCAQEArmHAg\/ypWQ7lnI1xyLSso+mdw49+3397NjUajYhKI4zIMlGa8rmIHpXTXPNH0q0IWOTW3c9wskb7VpldTUNmGhioxmaWsL2TNDDSZRc7+eD8FX9xJQ9XbwWsU\/3wdzFMG8oQ64GPWY4gMRBS\/mBG\/s+59n+q09TbJVQYvrKL7rZpEOc9O+jtXhsSro27e\/pz6ZkiYYvv9ZQ8hgt9Ls6Cd5G\/YGDUQh2ehdmzHEfH3oPx00Y4T1wOJaJZwOPbsrNZ0EIptt\/vzVm8HE3vhAFRxDqOVvMTlEsZezNksZP+g+PlWuXDrsLiSsnC9zcXi9Z1zjvuUQeiDPyMPL7BXCvtGwIDAQAB","ssdp_udn":"d2dba22a-b7fd-f87d-ddc4-2b2b6d7b10fb","uma_client_id":"9051e01e-6ef4-4914-88dc-7d9941232659","uptime":96.959943,"weave_device_id":""}}
-12-05 17:15:10.516  1141  1840 E katniss_interactor_LoadCastServiceInfoTaskImpl: org.json.JSONException: No value for sign
-12-05 17:15:10.516  1141  1840 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at org.json.JSONObject.get(JSONObject.java:400)
-12-05 17:15:10.516  1141  1840 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at org.json.JSONObject.getJSONObject(JSONObject.java:620)
-12-05 17:15:10.516  1141  1840 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at mrg.a(PG:3)
-12-05 17:15:10.516  1141  1840 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at mrh.call(PG:25)
-12-05 17:15:10.516  1141  1840 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at eiw.a(Unknown Source:2)
-12-05 17:15:10.516  1141  1840 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at vhu.call(PG:2)
-12-05 17:15:10.516  1141  1840 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
-12-05 17:15:10.516  1141  1840 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at tjh.run(PG:1)
-12-05 17:15:10.516  1141  1840 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
-12-05 17:15:10.516  1141  1840 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
-12-05 17:15:10.516  1141  1840 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at til.run(PG:2)
-12-05 17:15:10.516  1141  1840 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at tit.run(PG:3)
-12-05 17:15:10.516  1141  1840 E katniss_interactor_LoadCastServiceInfoTaskImpl: 	at java.lang.Thread.run(Thread.java:923)
-12-05 17:15:10.516  1141  1840 W katniss_interactor_LoadCastServiceInfoTaskImpl: Failed to get cast id and certificate from cast service.
-12-05 17:15:10.517  1141  1829 I katniss_interactor_RetryingFuture: [LoadCastServiceInfoTask] attempt failed. Potentially retrying...
-12-05 17:15:10.517  1141  1829 I katniss_interactor_RetryingFuture: java.lang.Exception: Failed to get cast id and certificate.
-12-05 17:15:10.517  1141  1829 I katniss_interactor_RetryingFuture: 	at mrh.call(PG:68)
-12-05 17:15:10.517  1141  1829 I katniss_interactor_RetryingFuture: 	at eiw.a(Unknown Source:2)
-12-05 17:15:10.517  1141  1829 I katniss_interactor_RetryingFuture: 	at vhu.call(PG:2)
-12-05 17:15:10.517  1141  1829 I katniss_interactor_RetryingFuture: 	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
-12-05 17:15:10.517  1141  1829 I katniss_interactor_RetryingFuture: 	at tjh.run(PG:1)
-12-05 17:15:10.517  1141  1829 I katniss_interactor_RetryingFuture: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
-12-05 17:15:10.517  1141  1829 I katniss_interactor_RetryingFuture: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
-12-05 17:15:10.517  1141  1829 I katniss_interactor_RetryingFuture: 	at til.run(PG:2)
-12-05 17:15:10.517  1141  1829 I katniss_interactor_RetryingFuture: 	at tit.run(PG:3)
-12-05 17:15:10.517  1141  1829 I katniss_interactor_RetryingFuture: 	at java.lang.Thread.run(Thread.java:923)
-12-05 17:15:10.614  4132  4209 D HostConnection: HostConnection::get() New Host Connection established 0xf4203490, tid 4209
-12-05 17:15:10.623  2177  2247 W SystemServiceRegistry: No service published for: persistent_data_block
-12-05 17:15:10.627  4132  4209 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
-12-05 17:15:10.629   155   155 I hwservicemanager: getTransport: Cannot find entry android.hardware.configstore@1.0::ISurfaceFlingerConfigs/default in either framework or device manifest.
-12-05 17:15:10.640  2177  2247 D EGL_emulation: eglCreateContext: 0xf421e540: maj 3 min 0 rcv 3
-12-05 17:15:10.679   278   309 I WVCdm   : [cdm_engine.cpp(114):OpenSession] Opening session
-12-05 17:15:10.679   278   309 D WVCdm   : [crypto_session.cpp(714):Open] Opening crypto session: requested_security_level = Default
-12-05 17:15:10.685   278   309 I WVCdm   : [cdm_engine.cpp(148):OpenSession] New session ID: sid3
-12-05 17:15:10.685   278   309 I WVCdm   : [cdm_engine.cpp(871):QueryOemCryptoSessionId] Querying OEMCrypto Session ID: session_id = sid3
-12-05 17:15:10.687   278   309 I WVCdm   : [cdm_engine.cpp(194):CloseSession] Closing session: session_id = sid3
-12-05 17:15:10.689  2434  2516 I cr_ClientAuthCredsWidevine: ensureProvisioned: already provisioned, nothing more to do.
-12-05 17:15:10.689   278   309 I WVCdm   : [cdm_engine.cpp(911):GetProvisioningRequest] Getting provisioning request
-12-05 17:15:10.689   278   309 D WVCdm   : [crypto_session.cpp(714):Open] Opening crypto session: requested_security_level = Default
-12-05 17:15:10.760  4132  4209 D EGL_emulation: eglCreateContext: 0xf4203650: maj 1 min 0 rcv 1
-12-05 17:15:10.780  4132  4132 I Finsky  : [2] [PLUS] Received response
-12-05 17:15:10.784  4132  4198 I Finsky  : [295] [PLUS] Successfully updated PayloadValueStore
-12-05 17:15:10.785  4132  4213 I Finsky  : [307] [PLUS] Sync complete, number synced: 1, number failed: 0
-12-05 17:15:10.785  4132  4213 E Finsky  : [307] [Counters] attempted to use a non-positive increment for: 3703
-12-05 17:15:10.811  2177  2247 E libc    : Access denied finding property "persist.adb.tls_server.enable"
-12-05 17:15:10.811  2177  2247 E libc    : Access denied finding property "service.adb.tls.port"
-12-05 17:15:10.840  2434  2516 D cr_ClientAuthCredsWidevine: [ClientAuthCredsWidevine.java:276] PostRequest:https://www.googleapis.com/certificateprovisioning/v1/devicecertificates/create?key=AIzaSyB-5OLKTx2iU5mko18DfdwK5611JIjbUhE&signedRequest=CugYEgREfaPNGhMIARIPY2FzdC5nb29nbGUuY29tKqgYCgx3aWRldmluZS5jb20SEFFDT-KkTHY7zCyCai1u-aca8BX3dq9YhElMkjbvBohVUPvy_Pd6wx6PItCoDWL_pOxZbktMEsWwHT-i-XwUUlVML0Q4kCyfu5RJHA9dn2Qo5c7LNor9-NnOEd2QSfZzopsNqh_CxYXcmK7m4J92nMsnqMbY7CUGwnFRnhHI-zVbjhZE68_9QXmmjGqVztZLfE8o3_2CPvoHkLOKN_l3rJEfgDuiXoIDsZW8VDKtHZj57N-CSVi3WoHqF5S-66f5Mnu_orY6_CHUoE2q4PatSb1mohH-1nlv1UoXW7mt8NIH-ezVNkrmDe8a6sNDBH2LR6iOex-8kseMra57UmsSOy7CGuGwiKh5GV1mBqhM_ioDL7JFuoXdBrDjWBb29EULk46E5a-nb_ja2KCVopbGhIsKUD3RkApIjuX3AS5J4rjKTkysonz0ousObkdkUegl-_AsO0UNQ55lbpd4B33s_5S3c6wTsUhzm2tpZjyDfh4K-99--IGqlp1cQrq9O0ealDPEMQbomTnEEmcDW70djKjEfNDcsBNd-j_TFdlPuBB-Pl91o21fzKuUAmS1GPMEsTA_EgWtd8QtVtPKyrplD_m3-NVT3-USRvXBJj_dfGiyBmX3bcDQVtG90Cv6h8Dk5INUnThgQPy4qQTGktKunYydyD3US-BHZlw4R0yY4cWLQwyI0D3io2cNtep_TpY2KC5M6wFCzk66MALQBNmEVpEJwN7UqrYIoNtzCyVezi7Q3Nvd-95MEd9IkGQUOzJwlJaVeP8r4XbC0IOzGKQVHov89G7sAPQ_R134N0_4ccdGBTYxUg5bJPWAwEbLXwu5S_nLuE7xNif1IyPIQi2ikGB2dBJsq3ck0wD_wgAHHhn9UnI5e96A-pwb9uMB_a1zd2teBWqS8p1sprlmgtYGI0qkAtWqbJ2-8exO2S8pyEU7FGnr3DCWbvo4nyS3NY_sCXfw-t9SPqE5N8yQM5HNqfRQNlbqPEPOevYZUv3iOtcVPLd8TiAMfyG6xMBvTHHlCCElNwtWunw6JPEY17SYZfVqztjuek0j_GpMDry1JLNTEdp6r9P8oP2xjoVeGysBuUVNsz8E_o2qFemYDr2XPHDkNtgZtsp-ra_4gUg63wYo6vIXaVyyZrL-2GqEdIuW4mYY4blhJv2aPqjD1xepnyEwGBvX-vC1bN0RNaPICBDsr-Hc7yMYat3-m5RcNPpxpoBPlKrMX-HJv5M0jriFxjCxmuYUKSAp9hwIsfEqKDTorvdrAib1uZssbyv0e-ULBtPZsuD3_MqFa7z2ps8d2DXjJP-bu-Sf1dslqXyQG03RTadQWeFTJgZ56Nfe18EBI1pvaMtlfvnjosMI8Aj6FqNDUH2N8WLLfd5wEd1all9feVpV7EZTsQ7b4OT7KvxLYWLasHXRgcdxNABBjJrLyoLQGms0attwQWGqb65S9O7zf95XqRi9TAU_vFg2WsjzUwjMc1bRkLb-dCWXNg13t4UA0QXYo7CKH93ESxcbep6gAlB92PzRP95TKsD4aedOt-qKGlK1HEYZwWtSSIfSutffIbkrs5mWRvL7Ju36JT1hPdcQB4G8eQvytbMtAHXPiqzJYY0rhGK4Hua2FAcQKabhRQa3VfOxL25V2iWdfrdykqu45GIezIy2BU-n38BoY_aUdcZy7A12x0Le5lYr_BSAIhJHG_S0Y9VgOY7IYNClQpWH8U0I0e4SwW8dSk4Rz7In0bSKAZDwyzjryamrSBBT-afieSt8pIkG30IJRva54OGFSxfCiNveY3eYfsXnarGpQHuyv0A0dtlAcJvmWXbSxT53IYcZLX3ozGdQqWZoQAhG4_5g6oh1XRnEkP09dX_IuGKAK42NznUqpDfNFHdT11zwypBLk0fYjrKe0Y9kyF21YdDYKeQ420gyl7YPVjdJ-8g6h6Fy_zhi9R2oxZnS8kBu-qDi0N2yWINtoJcf7C4WhUASgjF3UUubNOXpJHqOP6w-zDHjLlU7TZhZRJbv5z_5OPRnyNzxMFPJHF92-IHogqVetOHfSygW9sd5GAmC5KNysi3chZvzMpCpO8LnxflSEb92Q_mTScNIb7PNZJ8SAK54pz4H-MdnKtRPp4i7Kbtiw9Tml2P4NMPTW09pQ7310Dv0fbShv6ZVLxfLuoQD4T_qNkFmkk0I67KJBrx_JvKaakXFm5yhC_IBfsU0zLzYsjFFGzFz8YVi9OhUcxfpJe3jlGTsTLhBBm77ix7RnOcnRk4DbEHVaXcR1PMXJb8_-7F1rbDesO4sZiAIibBH-WmTViLwqqxVnYsXb1qfwJn6SneausO102CVuJfM7Ndbhnzb09yGuG7KtNiIQIddNjpFdFCgDbU5MV8CAck3E8RVE8pbVHG2v_eM8IMNBv2mKxN6jjgVou7YOMbfteeMfWxr1UndxXM6GVjZCAu1QCIdaf8dJ3e88d4jbnEO2d5E0ALLGjutiKj6Nq4sky4a5BAYoQgYK4ub3CkHjGWCCkMUsLprKRRA2bdnqa53uzTAy0P36s6yaZLIU16NmAwHfcuF7Ckl22NIsN48tzzV1g7vx5QcVyxlmETvA_SozdP8hNtnZWoCqr6mVP21g58GVVhB77cpRE5J2KgB0ucZfMhhlk_43DYI3uEoredcstYe2toVtCccXeYTuvoz86i1NrqHDHEcKC1RwzdNyMuuM28_eGBamh0FTRNqgS30Xg280V0eEy_tvZZ2FCfN8a0_EJ_bYE0Vh2C4QChVWfOUIWP1j_RaW8pWHfAQ9YC8Mg0QlfLll4lQbyt4FzeH9GacfmR0LFy9wYNzNJT_4djEIcwcWBYjKk09qOqds9RMH8GFETRP8bQ2KNqMJBJFy7i7CyT-yCrYzw-LD90X9V9cHItqsWzQDI3fx_GQohXAhzhAexEWhqgXM-5L5Ojmfg0cPQAojofVNaDB5vxQ4ZocfXloncnVKug6a5jnnTxQiQl4MYWR_cPh0xHprH3BzcmQnaaG5RseHVsyDKbGF5NrX-txlWsGY4wn1evv-dS9oUIdSBDkFVoDB4n3o71kQnxhwEIle3nbbhUzMqOjneYMyB1aRb26e3IsrMVuhpssVlyeGx2pGqQ54F_YI-vW6ZQU8GI-bTU8bD7GhSzmU9M77ifapTO-Mk2BhcqqlHURHTB3xehh8SlnpQMvPabbiaj45lH4Kk8U1YhtUs7QJNzFE56UdUDEVEUQpR8_NwCsRbcVdcf-ZzrT88hXiNAlyjQgECp1AmNKtnvPqvBjrZjrT3XVlCKOLl0IaN9Dv7ErwoqRskerxiSr1n6tgDqd60xjZX07Lo8m8Yd8ZlcJ4Cbab3ihjVNJNlvGMG_j-S6uVqEaL3pM4upgftmcMYUZHuFldsd2pyrwTCew-ilRZIwNi7GwT3rvOG-6MAL8CbabDXfATaK2XHoPpCe2Xw0iK-4Em2VxeHoqWo_3QswDzQ7uA3xosMv9CjIE7b6DqK8DdvoncoCr9WZ68aIU-hHRVGIih_EZXYelKG9gs3TFZrVEqkX-fpIL7UUHc-5hhBZdnU99Glul8OlTWqyD75k1k5qTjJlDEOFb8KfCbFpRzpl4ocNZM-a-vY5BpSqIPI1zAk2iST8nEQRremDDgFF1D5uj1KC_mpHC6-wmXfVr72e_EKe3WZrrQAhWOzheYhvJAGiL42F491NqHs0Y3NN9cXhLIL8xP_xW2-hi-A2FF750zcfOi0UsinXGWVBAbCqfyh6-tTzjqezYHwpAgq4ZopP5IhD1T8UVr9G232A9ksxpgS-JKoACf4
-12-05 17:15:10.847  4132  4433 I FA      : App measurement initialized, version: 73015
-12-05 17:15:10.847  4132  4433 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
-12-05 17:15:10.847  4132  4433 I FA      : To enable faster debug mode event logging run:
-12-05 17:15:10.847  4132  4433 I FA      :   adb shell setprop debug.firebase.analytics.app com.android.vending
-12-05 17:15:10.901  4132  4210 I PlayCore: UID: [10056]  PID: [4132] OnWarmUpIntegrityTokenCallback : onWarmUpExpressIntegrityToken
-12-05 17:15:10.902  4132  4353 I PlayCore: UID: [10056]  PID: [4132] StandardIntegrity : Unbind from service.
-12-05 17:15:10.902  4132  4191 I PlayCore: UID: [10056]  PID: [4132] StandardIntegrity : requestExpressIntegrityToken(8832942612830246478)
-12-05 17:15:10.906  4132  4215 W GooglePlayServicesUtil: Google Play services out of date for com.android.vending.  Requires 240400000 but found 223616104
-12-05 17:15:10.906  4132  4215 W GoogleApiManager: The service for adbf is not available: ConnectionResult{statusCode=SERVICE_VERSION_UPDATE_REQUIRED, resolution=null, message=null, clientMethodKey=null, errorResolutionInfo=null}
-12-05 17:15:10.910  4378  4378 W AccessibilityNodeInfoDumper: Fetch time: 11ms
-12-05 17:15:10.911  4132  4209 D EGL_emulation: eglMakeCurrent: 0xf4203650: ver 1 0 (tinfo 0xbf3cdc90) (first time)
-12-05 17:15:10.911   475  2471 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@fe01ed6
-12-05 17:15:10.911  4132  4209 D EGL_emulation: eglMakeCurrent: 0xf4203650: ver 1 0 (tinfo 0xbf3cdc90) (first time)
-12-05 17:15:10.917  4132  4353 I PlayCore: UID: [10056]  PID: [4132] StandardIntegrity : Initiate binding to the service.
-12-05 17:15:10.918  4132  4210 I Finsky  : [305] FCM registered djFvK58rQH-JkRj0QhiYOy:APA91bF7b7wYcxIt7s0buNNyYchAzriznh_BT5soA9S9ZD13SmvmPa6_XQkTKokNgI5_Fs-ToME737akDx9-EUGXTdWIIUZSmmpiq6jaxuUCHmLZBHBvBb4
-12-05 17:15:10.922  4132  4209 D EGL_emulation: eglCreateContext: 0xf4203650: maj 3 min 0 rcv 3
-12-05 17:15:10.925  4132  4132 I PlayCore: UID: [10056]  PID: [4132] StandardIntegrity : ServiceConnectionImpl.onServiceConnected(ComponentInfo{com.android.vending/com.google.android.finsky.expressintegrityservice.ExpressIntegrityService})
-12-05 17:15:10.925  4378  4378 D AndroidRuntime: Shutting down VM
-12-05 17:15:10.925  4132  4353 I PlayCore: UID: [10056]  PID: [4132] StandardIntegrity : linkToDeath
-12-05 17:15:10.928  4132  4192 I PlayCore: UID: [10056]  PID: [4132] OnRequestIntegrityTokenCallback : onRequestExpressIntegrityToken
-12-05 17:15:10.928  4132  4353 I PlayCore: UID: [10056]  PID: [4132] StandardIntegrity : Unbind from service.
-12-05 17:15:10.932  2434  2516 E cr_ClientAuthCredsWidevine: Server returned HTTP error code 401
-12-05 17:15:10.932  2434  2516 E cr_ClientAuthCredsWidevine: attemptCredsProvisioning. Received null response.
-12-05 17:15:10.932  2434  2516 I cr_ClientAuthCredsProvisioning: ClientAuthCredsProvisioning. Next attempt(secs): 60
-12-05 17:15:10.808  2177  2177 W Binder:2177_3: type=1400 audit(0.0:98): avc: denied { read } for name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=8541 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
-12-05 17:15:11.036  4132  4362 D DGInternalHandle: maybeAddInteractionEvents(): The EventCollector is not initialized. This means that the client hasn't intended to collect any interaction events so far.
-12-05 17:15:11.061  4132  4302 I Finsky  : [344] Cleaning the verify apps datastore
-12-05 17:15:11.077  4132  4355 I Finsky  : [363] SCH: jobFinished: 10-3. TimeElapsed: 1898ms.
-12-05 17:15:11.077  4132  4355 I Finsky  : [363] WM::SCH: Logging work end for 10-3
-12-05 17:15:11.093  3546  3556 I gle.android.gm: Background concurrent copying GC freed 17055(4238KB) AllocSpace objects, 1029(36MB) LOS objects, 49% free, 13MB/27MB, paused 36us total 320.735ms
-12-05 17:15:11.095  4132  4209 D EGL_emulation: eglCreateContext: 0xf4233380: maj 1 min 0 rcv 1
-12-05 17:15:11.103  4132  4132 I Finsky  : [2] SCH: Job 10-98 starting
-12-05 17:15:11.103  4132  4132 I Finsky  : [2] WM::SCH: Logging work start for 10-98
-12-05 17:15:11.105  4132  4209 D EGL_emulation: eglCreateContext: 0xf4232190: maj 3 min 0 rcv 3
-12-05 17:15:11.111  4132  4245 I Finsky  : [326] SCH: jobFinished: 10-98. TimeElapsed: 8ms.
-12-05 17:15:11.111  4132  4245 I Finsky  : [326] WM::SCH: Logging work end for 10-98
-12-05 17:15:11.113  3546  3546 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
-12-05 17:15:11.113  3546  3546 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
-12-05 17:15:11.120  4132  4132 I Finsky  : [2] SCH: Job 10-113 starting
-12-05 17:15:11.121  4132  4132 I Finsky  : [2] WM::SCH: Logging work start for 10-113
-12-05 17:15:11.124  4132  4213 I Finsky  : [307] SCH: jobFinished: 10-113. TimeElapsed: 2ms.
-12-05 17:15:10.808  2177  2177 W Binder:2177_3: type=1400 audit(0.0:99): avc: denied { read } for name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=8399 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
-12-05 17:15:11.135  4132  4213 I Finsky  : [307] WM::SCH: Logging work end for 10-113
-12-05 17:15:11.138  4132  4209 D EGL_emulation: eglCreateContext: 0xf4233e70: maj 1 min 0 rcv 1
-12-05 17:15:11.142  4132  4132 I Finsky  : [2] SCH: Job 10-118 starting
-12-05 17:15:11.143  4132  4132 I Finsky  : [2] WM::SCH: Logging work start for 10-118
-12-05 17:15:11.152  4132  4210 I Finsky  : [305] SCH: jobFinished: 10-118. TimeElapsed: 9ms.
-12-05 17:15:11.153  4132  4210 I Finsky  : [305] WM::SCH: Logging work end for 10-118
-12-05 17:15:11.157  4132  4209 D EGL_emulation: eglCreateContext: 0xf4233e70: maj 3 min 0 rcv 3
-12-05 17:15:11.164  3546  4443 I FA-SVC  : App measurement initialized, version: 223616
-12-05 17:15:11.184  4132  4209 D EGL_emulation: eglCreateContext: 0xf4233e70: maj 1 min 0 rcv 1
-12-05 17:15:11.191  2434  2434 W chromium: [2434:2434:WARNING:ccs_manager_impl.cc(1522)] Device does not have a weave device id
-12-05 17:15:11.191  2434  2434 I chromium: [2434:2434:INFO:ccs_transport_https.cc(1242)] No cloud settings for register request
-12-05 17:15:11.191  2434  2434 W chromium: [2434:2434:WARNING:client_auth_signer.cc(168)] No private key, hence empty signature.
-12-05 17:15:11.191  2434  2434 I chromium: [2434:2434:INFO:ccs_manager_impl.cc(1452)] Registering device with CCS: message_id = 5ce98929-b682-4249-b7fb-f9028ba209ee
-12-05 17:15:11.191  2434  2434 I chromium: [2434:2434:INFO:application_identification_settings.cc(1437)] CreateJwt completed; running all done signing callbacks.
-12-05 17:15:11.191  2434  2434 I chromium: [2434:2434:INFO:application_identification_settings.cc(1442)] Missing signature, return empty JWT
-12-05 17:15:11.191  2434  2434 E chromium: [2434:2434:ERROR:ccs_transport_https.cc(1198)] CreateAndSignJwtAsync() returned invalid JWT. Not attaching to headers.
-12-05 17:15:11.191  2434  2434 E chromium: [2434:2434:ERROR:cast_auth_headers.cc(169)] Unable to update signature header
-12-05 17:15:11.191  2434  2434 I chromium: [2434:2434:INFO:metrics_recorder.cc(188)] cast event: Cloud.Transport.Https.Register.Out
-12-05 17:15:11.195  4132  4132 I Finsky  : [2] SCH: Job 10-122 starting
-12-05 17:15:11.195  4132  4132 I Finsky  : [2] WM::SCH: Logging work start for 10-122
-12-05 17:15:11.202  4258  4323 I Finsky:background: [318] SCH: Received scheduling request: Id: 47-15, Constraints: [{ L: 0, D: 14891012, C: CHARGING_NONE, I: IDLE_REQUIRED, N: NET_NONE, B: BATTERY_ANY }]
-12-05 17:15:11.216  4258  4283 I Finsky:background: [296] WM::SCH: Logging work initialize for 47-15
-12-05 17:15:11.223  4258  4299 I Finsky:background: [308] SCH: Scheduling phonesky job Id: 47-15, CT: 1796490911202, Constraints: [{ L: 0, D: 14891012, C: CHARGING_NONE, I: IDLE_REQUIRED, N: NET_NONE, B: BATTERY_ANY }]
-12-05 17:15:11.224  4258  4294 I Finsky:background: [303] SCH: Scheduling 1 system job(s)
-12-05 17:15:11.224  4258  4294 I Finsky:background: [303] SCH: Scheduling system job Id: 10016, L: 0, D: 14890990, C: false, I: true, N: 0
-12-05 17:15:11.227  4132  4192 I Finsky  : [291] SCH: jobFinished: 10-122. TimeElapsed: 32ms.
-12-05 17:15:11.227  4132  4192 I Finsky  : [291] WM::SCH: Logging work end for 10-122
-12-05 17:15:11.236  4132  4209 D EGL_emulation: eglCreateContext: 0xf4233e70: maj 3 min 0 rcv 3
-12-05 17:15:11.241  4132  4132 I Finsky  : [2] SCH: Job 10-124 starting
-12-05 17:15:11.241  4132  4132 I Finsky  : [2] WM::SCH: Logging work start for 10-124
-12-05 17:15:11.242  4132  4210 I Finsky  : [305] Deprecated ValueStore MONOLITHIC_MULTI_PROC_WARM_VALUESTORE exists with file size 0 bytes.
-12-05 17:15:11.242  4132  4210 I Finsky  : [305] Deprecated ValueStore MONOLITHIC_MULTI_PROC_WARM_VALUESTORE deleted.
-12-05 17:15:11.242  4132  4210 I Finsky  : [305] Deprecated ValueStore BACKGROUND_LOGGER_VALUESTORE exists with file size 2 bytes.
-12-05 17:15:11.242  4132  4210 I Finsky  : [305] Deprecated ValueStore BACKGROUND_LOGGER_VALUESTORE deleted.
-12-05 17:15:11.256  4132  4210 I Finsky  : [305] Deprecated ValueStore INSTALLER_V2_MIGRATION_VALUESTORE exists with file size 4 bytes.
-12-05 17:15:11.256  4132  4210 I Finsky  : [305] Deprecated ValueStore INSTALLER_V2_MIGRATION_VALUESTORE deleted.
-12-05 17:15:11.257  2434  2434 E chromium: [2434:2434:ERROR:ccs_transport_https.cc(1846)] Received response code 403 for message_id = 5ce98929-b682-4249-b7fb-f9028ba209ee - 
-12-05 17:15:11.257  2434  2434 I chromium: [2434:2434:INFO:metrics_recorder.cc(188)] cast event: Cloud.Transport.Https.Register.Out.Error
-12-05 17:15:11.257  2434  2434 I chromium: [2434:2434:INFO:ccs_manager_impl.cc(2465)] Scheduling next register for device in time: 110.572 s
-12-05 17:15:11.265  4132  4210 I Finsky  : [305] SCH: jobFinished: 10-124. TimeElapsed: 24ms.
-12-05 17:15:11.265  4132  4210 I Finsky  : [305] WM::SCH: Logging work end for 10-124
-12-05 17:15:11.271  4132  4132 I Finsky  : [2] SCH: Job 10-130 starting
-12-05 17:15:11.271  4132  4132 I Finsky  : [2] WM::SCH: Logging work start for 10-130
-12-05 17:15:11.272  4132  4210 I Finsky  : [305] Gservices Disk: calling write to disk
-12-05 17:15:11.273  4132  4210 I Finsky  : [305] SCH: jobFinished: 10-130. TimeElapsed: 2ms.
-12-05 17:15:11.276  4132  4210 I Finsky  : [305] WM::SCH: Logging work end for 10-130
-12-05 17:15:11.279  4132  4132 I Finsky  : [2] SCH: Job 10-131 starting
-12-05 17:15:11.279  4132  4132 I Finsky  : [2] WM::SCH: Logging work start for 10-131
-12-05 17:15:11.279  4132  4210 I Finsky  : [305] Running play integrity cleaner.
-12-05 17:15:11.280  4132  4201 I Finsky  : [298] Old intermediate tokens deleted successfully.
-12-05 17:15:11.280  4132  4196 I Finsky  : [293] Old developer configs deleted successfully.
-12-05 17:15:11.282  4132  4210 I Finsky  : [305] SCH: jobFinished: 10-131. TimeElapsed: 3ms.
-12-05 17:15:11.284  4132  4209 D EGL_emulation: eglCreateContext: 0xf42322e0: maj 1 min 0 rcv 1
-12-05 17:15:11.287  4132  4210 I Finsky  : [305] WM::SCH: Logging work end for 10-131
-12-05 17:15:11.291  4132  4132 I Finsky  : [2] SCH: Job 10-135 starting
-12-05 17:15:11.291  4132  4132 I Finsky  : [2] WM::SCH: Logging work start for 10-135
-12-05 17:15:11.291  4132  4132 I Finsky  : [2] SUHJ: self-update hygiene task started
-12-05 17:15:11.305  4132  4209 D EGL_emulation: eglCreateContext: 0xf42322e0: maj 3 min 0 rcv 3
-12-05 17:15:11.341  4132  4209 D EGL_emulation: eglCreateContext: 0xf42322e0: maj 1 min 0 rcv 1
-12-05 17:15:11.365  4132  4209 D EGL_emulation: eglCreateContext: 0xf42322e0: maj 3 min 0 rcv 3
-12-05 17:15:11.380  4132  4209 D EGL_emulation: eglCreateContext: 0xf42322e0: maj 1 min 0 rcv 1
-12-05 17:15:11.431  4132  4209 D EGL_emulation: eglCreateContext: 0xf42318d0: maj 3 min 0 rcv 3
-12-05 17:15:11.438  4132  4302 I Finsky  : [344] Finished cleaning the verify apps datastore
-12-05 17:15:11.443  4132  4210 E AbstractLogEventBuilder: The provided ProductIdOrigin 3 is not one of the process-level expected values: 1 or 2
-12-05 17:15:11.444  4132  4210 I Finsky  : [305] [PLUS] Adding payload case=8
-12-05 17:15:11.444  4132  4210 I Finsky  : [305] [PLUS] Adding payload case=10
-12-05 17:15:11.444  4132  4210 I Finsky  : [305] [PLUS] Adding payload case=11
-12-05 17:15:11.444  4132  4210 I Finsky  : [305] [PLUS] Adding payload case=12
-12-05 17:15:11.444  4132  4210 I Finsky  : [305] [PLUS] Adding payload case=13
-12-05 17:15:11.444  4132  4210 I Finsky  : [305] [PLUS] Adding payload case=14
-12-05 17:15:11.444  4132  4210 I Finsky  : [305] [PLUS] Adding payload case=15
-12-05 17:15:11.444  4132  4210 I Finsky  : [305] [PLUS] Adding payload case=16
-12-05 17:15:11.444  4132  4210 I Finsky  : [305] [PLUS] Adding payload case=18
-12-05 17:15:11.444  4132  4210 I Finsky  : [305] [PLUS] Adding payload case=19
-12-05 17:15:11.444  4132  4210 I Finsky  : [305] [PLUS] Adding payload case=20
-12-05 17:15:11.444  4132  4210 I Finsky  : [305] [PLUS] Adding payload case=21
-12-05 17:15:11.444  4132  4210 I Finsky  : [305] [PLUS] Adding payload case=24
-12-05 17:15:11.444  4132  4210 I Finsky  : [305] [PLUS] Adding payload case=34
-12-05 17:15:11.444  4132  4210 I Finsky  : [305] [PLUS] Adding payload case=5
-12-05 17:15:11.453  4132  4210 I Finsky  : [305] [PLUS] Syncing for users with urgency above: HYGIENE
-12-05 17:15:11.454  4132  4210 I Finsky  : [305] [PLUS] Syncing 1 train(s)
-12-05 17:15:11.456  4132  4132 I Finsky  : [2] UCtl: autoUpdateItems with size=0 is fulfilled from responseFuture
-12-05 17:15:11.456  4132  4132 I Finsky  : [2] AMU: No need profile check, single profile
-12-05 17:15:11.457  4132  4132 I Finsky  : [2] UChk::Mainline: Evaluate if the pending 0 trains need to be canceled
-12-05 17:15:11.465  4132  4132 I Finsky  : [2] SCH: jobFinished: 10-135. TimeElapsed: 174ms.
-12-05 17:15:11.466  4132  4132 I Finsky  : [2] WM::SCH: Logging work end for 10-135
-12-05 17:15:11.466  4132  4132 I Finsky  : [2] VerifyApps: Notify enable GPP task disabled by feature flag.
-12-05 17:15:11.466  4132  4132 I Finsky  : [2] VerifyApps: Done verifying installed packages (AutoScan)
+12-05 17:20:51.057   469   469 I PackageWatchdog: Syncing health check requests for packages: {}
+12-05 17:20:51.057   469   469 D ExplicitHealthCheckController: Getting health check supported packages
+12-05 17:20:51.057   469  1209 I ExplicitHealthCheckController: Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-05 17:20:51.057   469  1209 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-05 17:20:51.057   469  1209 I PackageWatchdog: Updated health check state for package android: PASSED -> PASSED
+12-05 17:20:51.057   469  1209 I PackageWatchdog: Updated health check state for package com.google.android.networkstack: PASSED -> PASSED
+12-05 17:20:51.057   469  1209 I PackageWatchdog: Updated health check state for package com.android.systemui: PASSED -> PASSED
+12-05 17:20:51.057   469  1209 D ExplicitHealthCheckController: Getting health check requested packages
+12-05 17:20:51.058   469  1209 I ExplicitHealthCheckController: Explicit health check requested packages []
+12-05 17:20:51.058   469  1209 I ExplicitHealthCheckController: No more health check requests, unbinding...
+12-05 17:20:51.058   469  1209 I ExplicitHealthCheckController: Explicit health check service is unbound
+--------- beginning of main
+12-05 17:20:51.221  3799  4107 I Finsky  : [359] xqk.d(2): registerListener
+12-05 17:20:51.221  3799  4107 I Finsky  : [359] ixv.r(1): getDownloads()
+12-05 17:20:51.224  3799  3799 I Finsky  : [2] lqz.onDestroy(8): IPC-SERVER: Stopping gRPC host service...
+12-05 17:20:51.224  3799  3799 I Finsky  : [2] pjq.run(16): Detected restoreservicev2://recovery not needed, will not run
+12-05 17:20:51.224  3799  4107 I Finsky  : [359] rj.run(9): Initialized AssetModuleDownloader.
+12-05 17:20:51.225  3889  4080 I Finsky:background: [315] jim.h(1): getDownloads()
+12-05 17:20:51.547  3711  4012 I ChimeraSrvcProxy: NullBinder for com.google.android.gms.auth.cryptauth.cryptauthservice.START triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-05 17:20:51.556  1001  1426 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 536)
+12-05 17:20:51.556  1001  1426 W GmsClient: IGmsServiceBroker.getService failed
+12-05 17:20:51.556  1001  1426 W GmsClient: android.os.DeadObjectException: Transaction failed on small parcel; remote process probably died
+12-05 17:20:51.556  1001  1426 W GmsClient: 	at android.os.BinderProxy.transactNative(Native Method)
+12-05 17:20:51.556  1001  1426 W GmsClient: 	at android.os.BinderProxy.transact(BinderProxy.java:540)
+12-05 17:20:51.556  1001  1426 W GmsClient: 	at nut.fj(:com.google.android.gms@223616104@22.36.16 (180706-476895098):5)
+12-05 17:20:51.556  1001  1426 W GmsClient: 	at nsz.s(:com.google.android.gms@223616104@22.36.16 (180706-476895098):13)
+12-05 17:20:51.556  1001  1426 W GmsClient: 	at ncr.run(:com.google.android.gms@223616104@22.36.16 (180706-476895098):5)
+12-05 17:20:51.556  1001  1426 W GmsClient: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-05 17:20:51.556  1001  1426 W GmsClient: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-05 17:20:51.556  1001  1426 W GmsClient: 	at zla.hP(:com.google.android.gms@223616104@22.36.16 (180706-476895098):0)
+12-05 17:20:51.556  1001  1426 W GmsClient: 	at zla.dispatchMessage(:com.google.android.gms@223616104@22.36.16 (180706-476895098):11)
+12-05 17:20:51.556  1001  1426 W GmsClient: 	at android.os.Looper.loop(Looper.java:223)
+12-05 17:20:51.556  1001  1426 W GmsClient: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-05 17:20:51.740  4111  4111 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-05 17:20:51.741  4111  4111 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-05 17:20:51.741  4111  4111 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-05 17:20:51.741  4111  4111 I AndroidRuntime: Using default boot image
+12-05 17:20:51.736  4111  4111 W app_process: type=1400 audit(0.0:55): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1246 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:20:51.741  4111  4111 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-05 17:20:51.741  4111  4111 I AndroidRuntime: Leaving lock profiling enabled
+12-05 17:20:51.741  4111  4111 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-05 17:20:51.740  4111  4111 W app_process: type=1400 audit(0.0:56): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1246 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:20:51.740  4111  4111 I chatty  : uid=2000(shell) app_process identical 1 line
+12-05 17:20:51.740  4111  4111 W app_process: type=1400 audit(0.0:58): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1246 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:20:51.777  4111  4111 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-05 17:20:51.777  4111  4111 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-05 17:20:51.779  4111  4111 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-05 17:20:51.780  4111  4111 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:20:51.781  4111  4111 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:20:51.787  4111  4111 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-05 17:20:51.788  4111  4111 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-05 17:20:52.644  3799  3899 I android.vendin: oneway function results will be dropped but finished with status UNKNOWN_TRANSACTION and parcel size 0
+12-05 17:20:52.754  3799  3814 I android.vendin: oneway function results will be dropped but finished with status UNKNOWN_TRANSACTION and parcel size 0
+12-05 17:20:52.754  4038  4038 I Finsky:quick_launch: [2] lqz.onDestroy(8): IPC-SERVER: Stopping gRPC host service...
+12-05 17:20:52.802   469  4059 D CompatibilityChangeReporter: Compat change id reported: 149924527; UID 2000; state: ENABLED
+12-05 17:20:52.803   469  4059 D CompatibilityChangeReporter: Compat change id reported: 132649864; UID 2000; state: DISABLED
+12-05 17:20:52.811  4111  4111 W AccessibilityNodeInfoDumper: Fetch time: 9ms
+12-05 17:20:52.812   469  4059 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@42e768a
+12-05 17:20:52.814  4111  4111 D AndroidRuntime: Shutting down VM
+12-05 17:20:53.262  4134  4134 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-05 17:20:53.263  4134  4134 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-05 17:20:53.263  4134  4134 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-05 17:20:53.263  4134  4134 I AndroidRuntime: Using default boot image
+12-05 17:20:53.263  4134  4134 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-05 17:20:53.263  4134  4134 I AndroidRuntime: Leaving lock profiling enabled
+12-05 17:20:53.263  4134  4134 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-05 17:20:53.260  4134  4134 W app_process: type=1400 audit(0.0:59): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1246 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:20:53.260  4134  4134 I chatty  : uid=2000(shell) app_process identical 2 lines
+12-05 17:20:53.260  4134  4134 W app_process: type=1400 audit(0.0:62): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1246 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:20:53.291  4134  4134 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-05 17:20:53.291  4134  4134 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-05 17:20:53.293  4134  4134 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-05 17:20:53.293  4134  4134 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:20:53.294  4134  4134 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:20:53.298  4134  4134 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-05 17:20:53.300  4134  4134 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-05 17:20:54.311  4134  4134 W AccessibilityNodeInfoDumper: Fetch time: 4ms
+12-05 17:20:54.312   469   989 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@999963a
+12-05 17:20:54.314  4134  4134 D AndroidRuntime: Shutting down VM
+12-05 17:20:55.690  3711  3711 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.mdd.service.START dat=chimera-action:com.google.android.mdd.service.START cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-05 17:20:55.761   283  3241 D goldfish-address-space: claimShared: Ask to claim region [0x3fc7ea000 0x3fcfd3000]
+12-05 17:20:55.791   159   159 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device manifest.
+12-05 17:20:55.791  4155  4155 I Gralloc4: mapper 4.x is not supported
+12-05 17:20:55.799  4155  4155 D HostConnection: createUnique: call
+12-05 17:20:55.800  4155  4155 D HostConnection: HostConnection::get() New Host Connection established 0xf4780240, tid 4155
+12-05 17:20:55.801  4155  4155 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-05 17:20:55.801  4155  4155 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-05 17:20:55.810  4155  4155 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-05 17:20:56.002  3711  3711 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.safetynet.service.START pkg=com.google.android.gms }
+12-05 17:20:56.024  4157  4157 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-05 17:20:56.025  4157  4157 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-05 17:20:56.025  4157  4157 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-05 17:20:56.025  4157  4157 I AndroidRuntime: Using default boot image
+12-05 17:20:56.025  4157  4157 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-05 17:20:56.025  4157  4157 I AndroidRuntime: Leaving lock profiling enabled
+12-05 17:20:56.025  4157  4157 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-05 17:20:56.020  4157  4157 W app_process: type=1400 audit(0.0:63): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1246 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:20:56.020  4157  4157 I chatty  : uid=2000(shell) app_process identical 2 lines
+12-05 17:20:56.020  4157  4157 W app_process: type=1400 audit(0.0:66): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1246 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:20:56.054  4157  4157 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-05 17:20:56.054  4157  4157 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-05 17:20:56.055  4157  4157 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-05 17:20:56.056  4157  4157 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:20:56.056  4157  4157 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:20:56.060  4157  4157 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-05 17:20:56.062  4157  4157 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-05 17:20:56.068  3711  4012 I ChimeraSrvcProxy: NullBinder for com.google.android.gms.languageprofile.service.START triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-05 17:20:56.077  1799  1860 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 556)
+12-05 17:20:56.077  1799  1860 W GmsClient: IGmsServiceBroker.getService failed
+12-05 17:20:56.077  1799  1860 W GmsClient: android.os.DeadObjectException: Transaction failed on small parcel; remote process probably died
+12-05 17:20:56.077  1799  1860 W GmsClient: 	at android.os.BinderProxy.transactNative(Native Method)
+12-05 17:20:56.077  1799  1860 W GmsClient: 	at android.os.BinderProxy.transact(BinderProxy.java:540)
+12-05 17:20:56.077  1799  1860 W GmsClient: 	at qjo.v(PG:14)
+12-05 17:20:56.077  1799  1860 W GmsClient: 	at qhf.run(PG:5)
+12-05 17:20:56.077  1799  1860 W GmsClient: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-05 17:20:56.077  1799  1860 W GmsClient: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-05 17:20:56.077  1799  1860 W GmsClient: 	at android.os.Looper.loop(Looper.java:223)
+12-05 17:20:56.077  1799  1860 W GmsClient: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-05 17:20:56.085  2466  2466 I chromium: [2466:2466:INFO:debug_endpoint_manager_grpc_client.cc(365)] gRPC client channel state changed to GRPC_CHANNEL_TRANSIENT_FAILURE
+12-05 17:20:56.114  3799  3899 I android.vendin: oneway function results will be dropped but finished with status UNKNOWN_TRANSACTION and parcel size 0
+12-05 17:20:56.193  3711  3711 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:com.google.android.gms.feedback.internal.IFeedbackService cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-05 17:20:56.566  3711  4012 I ChimeraSrvcProxy: NullBinder for com.google.android.gms.auth.cryptauth.cryptauthservice.START triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-05 17:20:56.575  1001  1426 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 536)
+12-05 17:20:56.575  1001  1426 W GmsClient: IGmsServiceBroker.getService failed
+12-05 17:20:56.575  1001  1426 W GmsClient: android.os.DeadObjectException: Transaction failed on small parcel; remote process probably died
+12-05 17:20:56.575  1001  1426 W GmsClient: 	at android.os.BinderProxy.transactNative(Native Method)
+12-05 17:20:56.575  1001  1426 W GmsClient: 	at android.os.BinderProxy.transact(BinderProxy.java:540)
+12-05 17:20:56.575  1001  1426 W GmsClient: 	at nut.fj(:com.google.android.gms@223616104@22.36.16 (180706-476895098):5)
+12-05 17:20:56.575  1001  1426 W GmsClient: 	at nsz.s(:com.google.android.gms@223616104@22.36.16 (180706-476895098):13)
+12-05 17:20:56.575  1001  1426 W GmsClient: 	at ncr.run(:com.google.android.gms@223616104@22.36.16 (180706-476895098):5)
+12-05 17:20:56.575  1001  1426 W GmsClient: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-05 17:20:56.575  1001  1426 W GmsClient: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-05 17:20:56.575  1001  1426 W GmsClient: 	at zla.hP(:com.google.android.gms@223616104@22.36.16 (180706-476895098):0)
+12-05 17:20:56.575  1001  1426 W GmsClient: 	at zla.dispatchMessage(:com.google.android.gms@223616104@22.36.16 (180706-476895098):11)
+12-05 17:20:56.575  1001  1426 W GmsClient: 	at android.os.Looper.loop(Looper.java:223)
+12-05 17:20:56.575  1001  1426 W GmsClient: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-05 17:20:56.675  3799  3799 I Finsky  : [2] kzl.run(4): SU: Self-update installation running.
+12-05 17:20:56.752  3799  3839 W aadg    : IOException thrown while closing Closeable.
+12-05 17:20:56.752  3799  3839 W aadg    : java.io.IOException: write failed: EBADF (Bad file descriptor)
+12-05 17:20:56.752  3799  3839 W aadg    : 	at libcore.io.IoBridge.write(IoBridge.java:540)
+12-05 17:20:56.752  3799  3839 W aadg    : 	at android.os.FileBridge$FileBridgeOutputStream.writeCommandAndBlock(FileBridge.java:167)
+12-05 17:20:56.752  3799  3839 W aadg    : 	at android.os.FileBridge$FileBridgeOutputStream.close(FileBridge.java:154)
+12-05 17:20:56.752  3799  3839 W aadg    : 	at java.io.FilterOutputStream.close(FilterOutputStream.java:185)
+12-05 17:20:56.752  3799  3839 W aadg    : 	at aadg.a(PG:1)
+12-05 17:20:56.752  3799  3839 W aadg    : 	at pqm.b(PG:22)
+12-05 17:20:56.752  3799  3839 W aadg    : 	at kdw.call(PG:6)
+12-05 17:20:56.752  3799  3839 W aadg    : 	at aakq.a(Unknown Source:2)
+12-05 17:20:56.752  3799  3839 W aadg    : 	at aaju.run(PG:3)
+12-05 17:20:56.752  3799  3839 W aadg    : 	at aakr.run(Unknown Source:4)
+12-05 17:20:56.752  3799  3839 W aadg    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-05 17:20:56.752  3799  3839 W aadg    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-05 17:20:56.752  3799  3839 W aadg    : 	at jdq.run(PG:8)
+12-05 17:20:56.752  3799  3839 W aadg    : 	at java.lang.Thread.run(Thread.java:923)
+12-05 17:20:56.752  3799  3839 W aadg    : Caused by: android.system.ErrnoException: write failed: EBADF (Bad file descriptor)
+12-05 17:20:56.752  3799  3839 W aadg    : 	at libcore.io.Linux.writeBytes(Native Method)
+12-05 17:20:56.752  3799  3839 W aadg    : 	at libcore.io.Linux.write(Linux.java:293)
+12-05 17:20:56.752  3799  3839 W aadg    : 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+12-05 17:20:56.752  3799  3839 W aadg    : 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:418)
+12-05 17:20:56.752  3799  3839 W aadg    : 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+12-05 17:20:56.752  3799  3839 W aadg    : 	at libcore.io.IoBridge.write(IoBridge.java:535)
+12-05 17:20:56.752  3799  3839 W aadg    : 	... 13 more
+12-05 17:20:56.756  3799  3839 W aadg    : IOException thrown while closing Closeable.
+12-05 17:20:56.756  3799  3839 W aadg    : java.io.IOException: write failed: EBADF (Bad file descriptor)
+12-05 17:20:56.756  3799  3839 W aadg    : 	at libcore.io.IoBridge.write(IoBridge.java:540)
+12-05 17:20:56.756  3799  3839 W aadg    : 	at android.os.FileBridge$FileBridgeOutputStream.writeCommandAndBlock(FileBridge.java:167)
+12-05 17:20:56.756  3799  3839 W aadg    : 	at android.os.FileBridge$FileBridgeOutputStream.close(FileBridge.java:154)
+12-05 17:20:56.756  3799  3839 W aadg    : 	at java.io.FilterOutputStream.close(FilterOutputStream.java:185)
+12-05 17:20:56.756  3799  3839 W aadg    : 	at aadg.a(PG:1)
+12-05 17:20:56.756  3799  3839 W aadg    : 	at pqm.b(PG:22)
+12-05 17:20:56.756  3799  3839 W aadg    : 	at kdw.call(PG:8)
+12-05 17:20:56.756  3799  3839 W aadg    : 	at aakq.a(Unknown Source:2)
+12-05 17:20:56.756  3799  3839 W aadg    : 	at aaju.run(PG:3)
+12-05 17:20:56.756  3799  3839 W aadg    : 	at aakr.run(Unknown Source:4)
+12-05 17:20:56.756  3799  3839 W aadg    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-05 17:20:56.756  3799  3839 W aadg    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-05 17:20:56.756  3799  3839 W aadg    : 	at jdq.run(PG:8)
+12-05 17:20:56.756  3799  3839 W aadg    : 	at java.lang.Thread.run(Thread.java:923)
+12-05 17:20:56.756  3799  3839 W aadg    : Caused by: android.system.ErrnoException: write failed: EBADF (Bad file descriptor)
+12-05 17:20:56.756  3799  3839 W aadg    : 	at libcore.io.Linux.writeBytes(Native Method)
+12-05 17:20:56.756  3799  3839 W aadg    : 	at libcore.io.Linux.write(Linux.java:293)
+12-05 17:20:56.756  3799  3839 W aadg    : 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+12-05 17:20:56.756  3799  3839 W aadg    : 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:418)
+12-05 17:20:56.756  3799  3839 W aadg    : 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+12-05 17:20:56.756  3799  3839 W aadg    : 	at libcore.io.IoBridge.write(IoBridge.java:535)
+12-05 17:20:56.756  3799  3839 W aadg    : 	... 13 more
+12-05 17:20:56.793  3799  3839 I chatty  : uid=10056(com.android.vending) identical 1 line
+12-05 17:20:56.795  3799  3839 W aadg    : IOException thrown while closing Closeable.
+12-05 17:20:56.795  3799  3839 W aadg    : java.io.IOException: write failed: EBADF (Bad file descriptor)
+12-05 17:20:56.795  3799  3839 W aadg    : 	at libcore.io.IoBridge.write(IoBridge.java:540)
+12-05 17:20:56.795  3799  3839 W aadg    : 	at android.os.FileBridge$FileBridgeOutputStream.writeCommandAndBlock(FileBridge.java:167)
+12-05 17:20:56.795  3799  3839 W aadg    : 	at android.os.FileBridge$FileBridgeOutputStream.close(FileBridge.java:154)
+12-05 17:20:56.795  3799  3839 W aadg    : 	at java.io.FilterOutputStream.close(FilterOutputStream.java:185)
+12-05 17:20:56.795  3799  3839 W aadg    : 	at aadg.a(PG:1)
+12-05 17:20:56.795  3799  3839 W aadg    : 	at pqm.b(PG:22)
+12-05 17:20:56.795  3799  3839 W aadg    : 	at kdw.call(PG:8)
+12-05 17:20:56.795  3799  3839 W aadg    : 	at aakq.a(Unknown Source:2)
+12-05 17:20:56.795  3799  3839 W aadg    : 	at aaju.run(PG:3)
+12-05 17:20:56.795  3799  3839 W aadg    : 	at aakr.run(Unknown Source:4)
+12-05 17:20:56.795  3799  3839 W aadg    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-05 17:20:56.795  3799  3839 W aadg    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-05 17:20:56.795  3799  3839 W aadg    : 	at jdq.run(PG:8)
+12-05 17:20:56.795  3799  3839 W aadg    : 	at java.lang.Thread.run(Thread.java:923)
+12-05 17:20:56.795  3799  3839 W aadg    : Caused by: android.system.ErrnoException: write failed: EBADF (Bad file descriptor)
+12-05 17:20:56.795  3799  3839 W aadg    : 	at libcore.io.Linux.writeBytes(Native Method)
+12-05 17:20:56.795  3799  3839 W aadg    : 	at libcore.io.Linux.write(Linux.java:293)
+12-05 17:20:56.795  3799  3839 W aadg    : 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+12-05 17:20:56.795  3799  3839 W aadg    : 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:418)
+12-05 17:20:56.795  3799  3839 W aadg    : 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+12-05 17:20:56.795  3799  3839 W aadg    : 	at libcore.io.IoBridge.write(IoBridge.java:535)
+12-05 17:20:56.795  3799  3839 W aadg    : 	... 13 more
+12-05 17:20:56.879  3799  3799 I Finsky  : [2] suy.c(8): VerifyApps: Install-time verification requested for package com.android.vending, id = 2
+12-05 17:20:56.880   469   522 I PackageManager: Integrity check passed for file:///data/app/vmdl137258066.tmp
+12-05 17:20:56.910  3799  4014 I Finsky  : [355] VerifyAppsInstallTask.ZL(3): VerifyApps: Anti-malware verification task started for package=com.android.vending
+12-05 17:20:56.910  3799  4014 I Finsky  : [355] VerifyAppsInstallTask.ZL(9): VerifyApps: Skipping verification because own installation
+12-05 17:20:56.910  3799  4014 I Finsky  : [355] VerifyAppsInstallTask.ZL(223): VerifyApps: Skipping anti malware verification (preconditions not met). package=com.android.vending
+12-05 17:20:56.913  3799  3799 I Finsky  : [2] VerifyInstallTask.k(2): VerifyApps: Returning package verification result id=2, result=ALLOW
+12-05 17:20:56.914  3799  3799 I Finsky  : [2] VerifyInstallTask.ZK(7): VerifyApps: Verification complete: id=2, package_name=com.android.vending
+12-05 17:20:56.917   469   522 W PackageParsing: Unknown element under <application>: property at /data/app/vmdl137258066.tmp/base.apk Binary XML file line #712
+12-05 17:20:56.919   469   522 W PackageParsing: Unknown element under <manifest>: uses-sdk at /data/app/vmdl137258066.tmp/base.apk Binary XML file line #0
+12-05 17:20:56.919   469   522 W PackageParsing: Unknown element under <manifest>: uses-sdk at /data/app/vmdl137258066.tmp/base.apk Binary XML file line #0
+12-05 17:20:56.928   469   506 I ActivityManager: Force stopping com.android.vending appid=10056 user=-1: installPackageLI
+12-05 17:20:56.928   469   506 I ActivityManager: Killing 3959:com.android.vending:instant_app_installer/u0a56 (adj 905): stop com.android.vending due to installPackageLI
+12-05 17:20:56.928   469   522 I PackageManager: Update system package com.android.vending code path from /data/app/~~psoOuuQBWbGYXgCLs72fIw==/com.android.vending-Fz-Bve9Bvrrp3_2-WH1wFg== to /data/app/~~XyqkhqxJPpIqybyXqvAr8w==/com.android.vending-l9A3w3FiNfVU4RoLtYgN3Q==; Retain data and using new
+12-05 17:20:56.928   469   522 I PackageManager: Update system package com.android.vending resource path from /data/app/~~psoOuuQBWbGYXgCLs72fIw==/com.android.vending-Fz-Bve9Bvrrp3_2-WH1wFg== to /data/app/~~XyqkhqxJPpIqybyXqvAr8w==/com.android.vending-l9A3w3FiNfVU4RoLtYgN3Q==; Retain data and using new
+12-05 17:20:56.929   469   522 D CompatibilityChangeReporter: Compat change id reported: 135549675; UID 10056; state: ENABLED
+12-05 17:20:56.929   469   522 I PackageManager: Removing permission com.android.vending.setup.PLAY_PROGRESS_BIND that used to be declared by com.android.vending
+12-05 17:20:56.929   469   522 I PackageManager: Removing permission com.android.vending.p2p.APP_INSTALL_API that used to be declared by com.android.vending
+12-05 17:20:56.930   469   522 I PackageManager: Permission ownership changed. Updating all permissions.
+12-05 17:20:56.931   469   506 I ActivityManager: Killing 3799:com.android.vending/u0a56 (adj 700): stop com.android.vending due to installPackageLI
+12-05 17:20:56.932  3889  3889 I Finsky:background: [2] lqz.onDestroy(8): IPC-SERVER: Stopping gRPC host service...
+12-05 17:20:56.933   469   506 I ActivityManager: Killing 3889:com.android.vending:background/u0a56 (adj 0): stop com.android.vending due to installPackageLI
+12-05 17:20:56.936   469   506 I ActivityManager: Killing 4038:com.android.vending:quick_launch/u0a56 (adj 905): stop com.android.vending due to installPackageLI
+12-05 17:20:56.940   469  1431 W ActivityManager: Service done with onDestroy, but not inDestroying: ServiceRecord{b791a62 u0 com.android.vending/com.google.android.finsky.ipcservers.background.BackgroundGrpcServerAndroidService}, app=ProcessRecord{dfcce45 0:com.android.vending:background/u0a56}
+12-05 17:20:56.940   265   265 I Zygote  : Process 3959 exited due to signal 9 (Killed)
+12-05 17:20:56.941   265   265 I Zygote  : Process 4038 exited due to signal 9 (Killed)
+12-05 17:20:56.942   469  1431 D ConnectivityService: ConnectivityService NetworkRequestInfo binderDied(NetworkRequest [ TRACK_DEFAULT id=29, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10056 AdministratorUids: [] RequestorUid: 10056 RequestorPackageName: com.android.vending] ], android.os.BinderProxy@256a6a2)
+12-05 17:20:56.942   469   617 D ConnectivityService: releasing NetworkRequest [ TRACK_DEFAULT id=29, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10056 AdministratorUids: [] RequestorUid: 10056 RequestorPackageName: com.android.vending] ] (release request)
+12-05 17:20:56.942   265   265 I Zygote  : Process 3889 exited due to signal 9 (Killed)
+12-05 17:20:56.958   469   508 I libprocessgroup: Successfully killed process cgroup uid 10056 pid 3959 in 27ms
+12-05 17:20:56.965   265   265 I Zygote  : Process 3799 exited due to signal 9 (Killed)
+12-05 17:20:57.003   469   508 I libprocessgroup: Successfully killed process cgroup uid 10056 pid 3799 in 45ms
+12-05 17:20:57.003   469   508 I libprocessgroup: Successfully killed process cgroup uid 10056 pid 3889 in 0ms
+12-05 17:20:57.003   469   508 I libprocessgroup: Successfully killed process cgroup uid 10056 pid 4038 in 0ms
+12-05 17:20:57.072  4178  4178 W profman : profman took 124.340ms
+12-05 17:20:57.074  4157  4157 W AccessibilityNodeInfoDumper: Fetch time: 4ms
+12-05 17:20:57.074   469   522 I PackageDexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/~~XyqkhqxJPpIqybyXqvAr8w==/com.android.vending-l9A3w3FiNfVU4RoLtYgN3Q==/base.apk pkg=com.android.vending isa=x86 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/~~XyqkhqxJPpIqybyXqvAr8w==/com.android.vending-l9A3w3FiNfVU4RoLtYgN3Q==/oat classLoaderContext=PCL[]{PCL[/system/framework/org.apache.http.legacy.jar]#PCL[/vendor/framework/androidx.window.sidecar.jar]}
+12-05 17:20:57.074   469  2636 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@d8d2860
+12-05 17:20:57.075   378  1134 V installd: DexInv: --- BEGIN '/data/app/~~XyqkhqxJPpIqybyXqvAr8w==/com.android.vending-l9A3w3FiNfVU4RoLtYgN3Q==/base.apk' ---
+12-05 17:20:57.077  4157  4157 D AndroidRuntime: Shutting down VM
+12-05 17:20:57.082  4179  4179 W dex2oat32: Unexpected CPU variant for X86 using defaults: x86
+12-05 17:20:57.082  4179  4179 W dex2oat32: Mismatch between dex2oat instruction set features to use (ISA: X86 Feature string: -ssse3,-sse4.1,-sse4.2,-avx,-avx2,-popcnt) and those from CPP defines (ISA: X86 Feature string: ssse3,-sse4.1,-sse4.2,-avx,-avx2,-popcnt) for the command line:
+12-05 17:20:57.082  4179  4179 W dex2oat32: /apex/com.android.art/bin/dex2oat32 --zip-fd=7 --zip-location=base.apk --input-vdex-fd=-1 --output-vdex-fd=9 --oat-fd=8 --oat-location=/data/app/~~XyqkhqxJPpIqybyXqvAr8w==/com.android.vending-l9A3w3FiNfVU4RoLtYgN3Q==/oat/x86/base.odex --instruction-set=x86 --instruction-set-variant=x86 --instruction-set-features=default --runtime-arg -Xbootclasspath:/apex/com.android.art/javalib/core-oj.jar:/apex/com.android.art/javalib/core-libart.jar:/apex/com.android.art/javalib/core-icu4j.jar:/apex/com.android.art/javalib/okhttp.jar:/apex/com.android.art/javalib/bouncycastle.jar:/apex/com.android.art/javalib/apache-xml.jar:/system/framework/framework.jar:/system/framework/ext.jar:/system/framework/telephony-common.jar:/system/framework/voip-common.jar:/system/framework/ims-common.jar:/system/framework/framework-atb-backward-compatibility.jar --runtime-arg -Xms64m --runtime-arg -Xmx512m --updatable-bcp-packages-file=/system/etc/updatable-bcp-packages.txt --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=speed-profile --swap-fd=10 --app-image-fd=12 --image-format=lz4 --profile-file-fd=11 --classpath-dir=/data/app/~~XyqkhqxJPpIqybyXqvAr8w==/com.android.vending-l9A3w3FiNfVU4RoLtYgN3Q== --class-loader-context=PCL[]{PCL[/system/framework/org.apache.http.legacy.jar]#PCL[/vendor/framework/androidx.window.sidecar.jar]} --generate-mini-debug-info --compact-dex-level=none --runtime-arg -Xtarget-sdk-version:37 --runtime-arg -Xhidden-api-policy:enabled --dm-fd=13 --compilation-reason=install-dm
+12-05 17:20:57.085  4179  4179 I dex2oat32: No primary.vdex file in DexMetadata archive. Not doing fast verification.
+12-05 17:20:57.085  4179  4179 I dex2oat32: /apex/com.android.art/bin/dex2oat32 --input-vdex-fd=-1 --output-vdex-fd=9 --updatable-bcp-packages-file=/system/etc/updatable-bcp-packages.txt --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=speed-profile --profile-file-fd=11 --classpath-dir=/data/app/~~XyqkhqxJPpIqybyXqvAr8w==/com.android.vending-l9A3w3FiNfVU4RoLtYgN3Q== --class-loader-context=PCL[]{PCL[/system/framework/org.apache.http.legacy.jar]#PCL[/vendor/framework/androidx.window.sidecar.jar]} --generate-mini-debug-info --compact-dex-level=none --dm-fd=13 --compilation-reason=install-dm
+12-05 17:20:57.085  4179  4179 I dex2oat32: setting boot class path to /apex/com.android.art/javalib/core-oj.jar:/apex/com.android.art/javalib/core-libart.jar:/apex/com.android.art/javalib/core-icu4j.jar:/apex/com.android.art/javalib/okhttp.jar:/apex/com.android.art/javalib/bouncycastle.jar:/apex/com.android.art/javalib/apache-xml.jar:/system/framework/framework.jar:/system/framework/ext.jar:/system/framework/telephony-common.jar:/system/framework/voip-common.jar:/system/framework/ims-common.jar:/system/framework/framework-atb-backward-compatibility.jar
+12-05 17:20:57.526  4183  4183 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-05 17:20:57.527  4183  4183 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-05 17:20:57.527  4183  4183 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-05 17:20:57.527  4183  4183 I AndroidRuntime: Using default boot image
+12-05 17:20:57.527  4183  4183 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-05 17:20:57.527  4183  4183 I AndroidRuntime: Leaving lock profiling enabled
+12-05 17:20:57.527  4183  4183 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-05 17:20:57.524  4183  4183 W app_process: type=1400 audit(0.0:67): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1246 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:20:57.551  4183  4183 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-05 17:20:57.551  4183  4183 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-05 17:20:57.552  4183  4183 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-05 17:20:57.553  4183  4183 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:20:57.553  4183  4183 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:20:57.524  4183  4183 W app_process: type=1400 audit(0.0:68): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1246 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:20:57.563  4183  4183 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-05 17:20:57.565  4183  4183 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-05 17:20:57.524  4183  4183 W app_process: type=1400 audit(0.0:69): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1246 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:20:57.524  4183  4183 W app_process: type=1400 audit(0.0:70): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1246 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:20:58.423  1001  1001 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.scheduler.ACTION_PROXY_SCHEDULE dat=chimera-action:com.google.android.gms.scheduler.ACTION_PROXY_SCHEDULE cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-05 17:20:58.582  4183  4183 W AccessibilityNodeInfoDumper: Fetch time: 4ms
+12-05 17:20:58.583   469  1403 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@d0fdb8f
+12-05 17:20:58.585  4183  4183 D AndroidRuntime: Shutting down VM
+12-05 17:20:58.937  4179  4199 W dex2oat32: Accessing hidden method Landroid/view/ScrollCaptureTarget;-><init>(Landroid/view/View;Landroid/graphics/Rect;Landroid/graphics/Point;Landroid/view/ScrollCaptureCallback;)V (blacklist, linking, denied)
+12-05 17:20:58.972  4179  4199 W dex2oat32: Accessing hidden method Landroid/app/job/JobParameters;->getStopReason()I (greylist-max-o, linking, denied)
+12-05 17:20:58.972  4179  4199 W dex2oat32: Accessing hidden method Landroid/view/ScrollCaptureSession;->getSurface()Landroid/view/Surface; (blacklist, linking, denied)
+12-05 17:20:58.973  4179  4199 W dex2oat32: Accessing hidden method Landroid/graphics/Canvas;->drawPatch(Landroid/graphics/NinePatch;Landroid/graphics/Rect;Landroid/graphics/Paint;)V (greylist-max-o, linking, denied)
+12-05 17:20:58.973  4179  4199 W dex2oat32: Accessing hidden method Landroid/graphics/Canvas;->drawPatch(Landroid/graphics/NinePatch;Landroid/graphics/RectF;Landroid/graphics/Paint;)V (greylist-max-o, linking, denied)
+12-05 17:20:58.973  4179  4199 W dex2oat32: Accessing hidden method Landroid/view/ScrollCaptureTarget;->setScrollBounds(Landroid/graphics/Rect;)V (blacklist, linking, denied)
+12-05 17:20:58.973  4179  4199 W dex2oat32: Accessing hidden method Landroid/os/UserManager;->isHeadlessSystemUserMode()Z (blacklist, linking, denied)
+12-05 17:20:58.973  4179  4199 W dex2oat32: Accessing hidden method Landroid/content/Context;->isUiContext()Z (blacklist, linking, denied)
+12-05 17:20:59.158  4202  4202 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-05 17:20:59.159  4202  4202 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-05 17:20:59.159  4202  4202 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-05 17:20:59.159  4202  4202 I AndroidRuntime: Using default boot image
+12-05 17:20:59.159  4202  4202 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-05 17:20:59.159  4202  4202 I AndroidRuntime: Leaving lock profiling enabled
+12-05 17:20:59.159  4202  4202 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-05 17:20:59.156  4202  4202 W app_process: type=1400 audit(0.0:71): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1246 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:20:59.184  4202  4202 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-05 17:20:59.184  4202  4202 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-05 17:20:59.186  4202  4202 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-05 17:20:59.186  4202  4202 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:20:59.186  4202  4202 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:20:59.156  4202  4202 W app_process: type=1400 audit(0.0:72): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1246 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:20:59.192  4202  4202 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-05 17:20:59.194  4202  4202 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-05 17:20:59.156  4202  4202 W app_process: type=1400 audit(0.0:73): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1246 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:20:59.156  4202  4202 W app_process: type=1400 audit(0.0:74): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1246 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:20:59.620  4179  4179 W dex2oat32: Accessing hidden method Landroid/view/accessibility/AccessibilityNodeInfo;->setExtraRenderingInfo(Landroid/view/accessibility/AccessibilityNodeInfo$ExtraRenderingInfo;)V (blacklist, linking, denied)
+12-05 17:21:00.212  4202  4202 W AccessibilityNodeInfoDumper: Fetch time: 3ms
+12-05 17:21:00.212   469  2833 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@60d43a1
+12-05 17:21:00.214  4202  4202 D AndroidRuntime: Shutting down VM
+12-05 17:21:00.686  4220  4220 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-05 17:21:00.686  4220  4220 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-05 17:21:00.686  4220  4220 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-05 17:21:00.686  4220  4220 I AndroidRuntime: Using default boot image
+12-05 17:21:00.686  4220  4220 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-05 17:21:00.686  4220  4220 I AndroidRuntime: Leaving lock profiling enabled
+12-05 17:21:00.686  4220  4220 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-05 17:21:00.687  4220  4220 W app_process: Could not reserve sentinel fault page
+12-05 17:21:00.684  4220  4220 W app_process: type=1400 audit(0.0:75): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1246 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:21:00.713  4220  4220 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-05 17:21:00.713  4220  4220 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-05 17:21:00.715  4220  4220 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-05 17:21:00.718  4220  4220 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:21:00.684  4220  4220 W app_process: type=1400 audit(0.0:76): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1246 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:21:00.726  4220  4220 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-05 17:21:00.728  4220  4220 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-05 17:21:00.684  4220  4220 W app_process: type=1400 audit(0.0:77): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1246 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:21:00.684  4220  4220 W app_process: type=1400 audit(0.0:78): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1246 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:21:01.105  3711  4012 I ChimeraSrvcProxy: NullBinder for com.google.android.gms.languageprofile.service.START triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-05 17:21:01.119  1799  1860 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 556)
+12-05 17:21:01.119  1799  1860 W GmsClient: IGmsServiceBroker.getService failed
+12-05 17:21:01.119  1799  1860 W GmsClient: android.os.DeadObjectException: Transaction failed on small parcel; remote process probably died
+12-05 17:21:01.119  1799  1860 W GmsClient: 	at android.os.BinderProxy.transactNative(Native Method)
+12-05 17:21:01.119  1799  1860 W GmsClient: 	at android.os.BinderProxy.transact(BinderProxy.java:540)
+12-05 17:21:01.119  1799  1860 W GmsClient: 	at qjo.v(PG:14)
+12-05 17:21:01.119  1799  1860 W GmsClient: 	at qhf.run(PG:5)
+12-05 17:21:01.119  1799  1860 W GmsClient: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-05 17:21:01.119  1799  1860 W GmsClient: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-05 17:21:01.119  1799  1860 W GmsClient: 	at android.os.Looper.loop(Looper.java:223)
+12-05 17:21:01.119  1799  1860 W GmsClient: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-05 17:21:01.243  4220  4220 D AndroidRuntime: Shutting down VM
+12-05 17:21:01.403  4179  4179 I dex2oat32: Explicit concurrent copying GC freed 218947(29MB) AllocSpace objects, 0(0B) LOS objects, 49% free, 3222KB/6445KB, paused 9us total 8.056ms
+12-05 17:21:01.410  4179  4179 W dex2oat32: Accessing hidden method Landroid/app/job/JobParameters;->getStopReason()I (greylist-max-o, linking, denied)
+12-05 17:21:01.410  4179  4179 W dex2oat32: Accessing hidden method Landroid/content/Context;->isUiContext()Z (blacklist, linking, denied)
+12-05 17:21:01.577  3711  4012 I ChimeraSrvcProxy: NullBinder for com.google.android.gms.auth.cryptauth.cryptauthservice.START triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-05 17:21:01.586  1001  1426 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 536)
+12-05 17:21:01.586  1001  1426 W GmsClient: IGmsServiceBroker.getService failed
+12-05 17:21:01.586  1001  1426 W GmsClient: android.os.DeadObjectException: Transaction failed on small parcel; remote process probably died
+12-05 17:21:01.586  1001  1426 W GmsClient: 	at android.os.BinderProxy.transactNative(Native Method)
+12-05 17:21:01.586  1001  1426 W GmsClient: 	at android.os.BinderProxy.transact(BinderProxy.java:540)
+12-05 17:21:01.586  1001  1426 W GmsClient: 	at nut.fj(:com.google.android.gms@223616104@22.36.16 (180706-476895098):5)
+12-05 17:21:01.586  1001  1426 W GmsClient: 	at nsz.s(:com.google.android.gms@223616104@22.36.16 (180706-476895098):13)
+12-05 17:21:01.586  1001  1426 W GmsClient: 	at ncr.run(:com.google.android.gms@223616104@22.36.16 (180706-476895098):5)
+12-05 17:21:01.586  1001  1426 W GmsClient: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-05 17:21:01.586  1001  1426 W GmsClient: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-05 17:21:01.586  1001  1426 W GmsClient: 	at zla.hP(:com.google.android.gms@223616104@22.36.16 (180706-476895098):0)
+12-05 17:21:01.586  1001  1426 W GmsClient: 	at zla.dispatchMessage(:com.google.android.gms@223616104@22.36.16 (180706-476895098):11)
+12-05 17:21:01.586  1001  1426 W GmsClient: 	at android.os.Looper.loop(Looper.java:223)
+12-05 17:21:01.586  1001  1426 W GmsClient: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-05 17:21:01.937  4179  4179 I dex2oat32: dex2oat took 4.855s (6.868s cpu) (threads: 2) arena alloc=6908KB (7074256B) java alloc=3238KB (3316264B) native alloc=58MB (61411984B) free=33MB (34837008B)
+12-05 17:21:01.948   378  1134 V installd: DexInv: --- END '/data/app/~~XyqkhqxJPpIqybyXqvAr8w==/com.android.vending-l9A3w3FiNfVU4RoLtYgN3Q==/base.apk' (success) ---
+12-05 17:21:01.951   378  1134 E installd: Couldn't opendir /data/app/vmdl137258066.tmp: No such file or directory
+12-05 17:21:01.951   378  1134 E installd: Failed to delete /data/app/vmdl137258066.tmp: No such file or directory
+12-05 17:21:01.952   469   522 I ActivityManager: Force stopping com.android.vending appid=10056 user=0: pkg removed
+12-05 17:21:01.959   663   663 V AvrcpMediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_REMOVED
+12-05 17:21:01.962   663   663 V AvrcpMediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_ADDED
+12-05 17:21:01.962   663   663 D AvrcpMediaPlayerList: Name of package changed: com.android.vending
+12-05 17:21:01.968  1145  1145 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.android.vending. Reason: package android.intent.action.PACKAGE_REMOVED
+12-05 17:21:01.968  1145  1145 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.android.vending. Reason: package android.intent.action.PACKAGE_ADDED
+12-05 17:21:01.971   469   551 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS | 
+12-05 17:21:01.961   469   522 I ActivityManager: Force stopping com.android.vending appid=10056 user=0: pkg removed
+12-05 17:21:01.971   469   497 I RoleManagerService: Granting default roles...
+12-05 17:21:01.974   469   551 I chatty  : uid=1000(system) InputReader identical 1 line
+12-05 17:21:01.974   469   551 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS | 
+12-05 17:21:01.975   685   702 I PermissionControllerServiceImpl: Updating user sensitive for uid 10056
+12-05 17:21:01.977   469   505 W TextServicesManagerService: no available spell checker services found
+12-05 17:21:01.978   469   505 W Searchables: No web search activity found
+12-05 17:21:01.982   469   505 W Searchables: No web search activity found
+12-05 17:21:01.984   685  4243 W Role    : Cannot get ApplicationInfo for default holder: com.android.messaging
+12-05 17:21:01.987   685  4243 W Role    : Cannot get ApplicationInfo for default holder: com.android.gallery3d
+12-05 17:21:01.988  3711  4246 I PackageIntentOperation: Feature flags not enabled, skipping. [CONTEXT service_id=258 ]
+12-05 17:21:01.998  3711  4262 I Auth    : [SupervisedAccountIntentOperation] onHandleIntent(): android.intent.action.PACKAGE_ADDED
+12-05 17:21:01.999  3711  4258 I PackageIntentOperation: Feature flags not enabled, skipping. [CONTEXT service_id=258 ]
+12-05 17:21:02.009  3711  3711 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-05 17:21:02.009  3711  3711 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-05 17:21:02.018  3711  4256 W SQLiteLog: (28) double-quoted string literal: "com.android.vending"
+12-05 17:21:02.022  3711  4246 I PhoneskyRecoveryLogs: (REDACTED) No recent notifications shown - organic recovery
+12-05 17:21:02.024  3711  3711 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-05 17:21:02.025  3711  3868 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=AppsCorpus serviceId=36
+12-05 17:21:02.026  1001  4249 I akwz    : Scheduling Phenotype for a PhenotypeSyncImmediately(7, com.google.android.gms.clearcut_client#com.android.vending) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-05 17:21:02.037  3711  3742 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-05 17:21:02.037   425   425 E netmgr  : qemu_pipe_open_ns:62: Could not connect to the 'pipe:qemud:network' service: Invalid argument
+12-05 17:21:02.037   425   425 E netmgr  : Failed to open QEMU pipe 'qemud:network': Invalid argument
+12-05 17:21:02.049  3711  3742 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-05 17:21:02.051  3711  3742 I Icing   : Indexing done com.google.android.gms-apps
+12-05 17:21:02.053  3711  3789 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=null serviceId=30
+12-05 17:21:02.058  3711  3742 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-05 17:21:02.069   433   433 E wifi_forwarder: qemu_pipe_open_ns:62: Could not connect to the 'pipe:qemud:wififorward' service: Invalid argument
+12-05 17:21:02.069   433   433 E wifi_forwarder: RemoteConnection failed to initialize: RemoteConnection failed to open pipe
+12-05 17:21:03.024   469  4281 I ActivityManager: Killing 1236:com.android.tv.provision/u0a51 (adj 985): empty #17
+12-05 17:21:03.024   469  4281 I ActivityManager: Killing 1671:com.android.externalstorage/u0a29 (adj 985): empty #18
+12-05 17:21:03.027   265   265 I Zygote  : Process 1671 exited due to signal 9 (Killed)
+12-05 17:21:03.028   265   265 I Zygote  : Process 1236 exited due to signal 9 (Killed)
+12-05 17:21:03.070   469   508 I libprocessgroup: Successfully killed process cgroup uid 10051 pid 1236 in 45ms
+12-05 17:21:03.078   469   508 I libprocessgroup: Successfully killed process cgroup uid 10029 pid 1671 in 0ms
+12-05 17:21:03.179  4282  4282 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-05 17:21:03.180  4282  4282 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-05 17:21:03.180  4282  4282 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-05 17:21:03.180  4282  4282 I AndroidRuntime: Using default boot image
+12-05 17:21:03.180  4282  4282 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-05 17:21:03.180  4282  4282 I AndroidRuntime: Leaving lock profiling enabled
+12-05 17:21:03.180  4282  4282 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-05 17:21:03.181  4282  4282 W app_process: Could not reserve sentinel fault page
+12-05 17:21:03.176  4282  4282 W app_process: type=1400 audit(0.0:79): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1246 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:21:03.176  4282  4282 I chatty  : uid=2000(shell) app_process identical 1 line
+12-05 17:21:03.176  4282  4282 W app_process: type=1400 audit(0.0:81): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1246 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:21:03.203  4282  4282 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-05 17:21:03.203  4282  4282 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-05 17:21:03.205  4282  4282 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-05 17:21:03.205  4282  4282 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:21:03.176  4282  4282 W app_process: type=1400 audit(0.0:82): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1246 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:21:03.205  4282  4282 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:21:03.210  4282  4282 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-05 17:21:03.211  4282  4282 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-05 17:21:04.222  4282  4282 W AccessibilityNodeInfoDumper: Fetch time: 4ms
+12-05 17:21:04.222   469  3695 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@5c5cf70
+12-05 17:21:04.224  4282  4282 D AndroidRuntime: Shutting down VM
+12-05 17:21:04.677  4300  4300 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-05 17:21:04.678  4300  4300 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-05 17:21:04.678  4300  4300 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-05 17:21:04.678  4300  4300 I AndroidRuntime: Using default boot image
+12-05 17:21:04.678  4300  4300 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-05 17:21:04.678  4300  4300 I AndroidRuntime: Leaving lock profiling enabled
+12-05 17:21:04.678  4300  4300 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-05 17:21:04.678  4300  4300 W app_process: Could not reserve sentinel fault page
+12-05 17:21:04.676  4300  4300 W app_process: type=1400 audit(0.0:83): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1246 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:21:04.676  4300  4300 I chatty  : uid=2000(shell) app_process identical 1 line
+12-05 17:21:04.676  4300  4300 W app_process: type=1400 audit(0.0:85): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1246 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:21:04.701  4300  4300 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-05 17:21:04.701  4300  4300 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-05 17:21:04.702  4300  4300 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-05 17:21:04.703  4300  4300 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:21:04.676  4300  4300 W app_process: type=1400 audit(0.0:86): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1246 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:21:04.707  4300  4300 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-05 17:21:04.709  4300  4300 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-05 17:21:05.209  4300  4300 D AndroidRuntime: Shutting down VM
+12-05 17:21:06.109  1001  1001 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.phenotype.service.START dat=chimera-action:com.google.android.gms.phenotype.service.START cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-05 17:21:06.144  3711  3988 I ChimeraSrvcProxy: NullBinder for com.google.android.gms.languageprofile.service.START triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-05 17:21:06.152  1799  1860 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 556)
+12-05 17:21:06.152  1799  1860 W GmsClient: IGmsServiceBroker.getService failed
+12-05 17:21:06.152  1799  1860 W GmsClient: android.os.DeadObjectException: Transaction failed on small parcel; remote process probably died
+12-05 17:21:06.152  1799  1860 W GmsClient: 	at android.os.BinderProxy.transactNative(Native Method)
+12-05 17:21:06.152  1799  1860 W GmsClient: 	at android.os.BinderProxy.transact(BinderProxy.java:540)
+12-05 17:21:06.152  1799  1860 W GmsClient: 	at qjo.v(PG:14)
+12-05 17:21:06.152  1799  1860 W GmsClient: 	at qhf.run(PG:5)
+12-05 17:21:06.152  1799  1860 W GmsClient: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-05 17:21:06.152  1799  1860 W GmsClient: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-05 17:21:06.152  1799  1860 W GmsClient: 	at android.os.Looper.loop(Looper.java:223)
+12-05 17:21:06.152  1799  1860 W GmsClient: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-05 17:21:06.611  3711  3988 I ChimeraSrvcProxy: NullBinder for com.google.android.gms.auth.cryptauth.cryptauthservice.START triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-05 17:21:06.619  1001  1426 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 536)
+12-05 17:21:06.619  1001  1426 W GmsClient: IGmsServiceBroker.getService failed
+12-05 17:21:06.619  1001  1426 W GmsClient: android.os.DeadObjectException: Transaction failed on small parcel; remote process probably died
+12-05 17:21:06.619  1001  1426 W GmsClient: 	at android.os.BinderProxy.transactNative(Native Method)
+12-05 17:21:06.619  1001  1426 W GmsClient: 	at android.os.BinderProxy.transact(BinderProxy.java:540)
+12-05 17:21:06.619  1001  1426 W GmsClient: 	at nut.fj(:com.google.android.gms@223616104@22.36.16 (180706-476895098):5)
+12-05 17:21:06.619  1001  1426 W GmsClient: 	at nsz.s(:com.google.android.gms@223616104@22.36.16 (180706-476895098):13)
+12-05 17:21:06.619  1001  1426 W GmsClient: 	at ncr.run(:com.google.android.gms@223616104@22.36.16 (180706-476895098):5)
+12-05 17:21:06.619  1001  1426 W GmsClient: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-05 17:21:06.619  1001  1426 W GmsClient: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-05 17:21:06.619  1001  1426 W GmsClient: 	at zla.hP(:com.google.android.gms@223616104@22.36.16 (180706-476895098):0)
+12-05 17:21:06.619  1001  1426 W GmsClient: 	at zla.dispatchMessage(:com.google.android.gms@223616104@22.36.16 (180706-476895098):11)
+12-05 17:21:06.619  1001  1426 W GmsClient: 	at android.os.Looper.loop(Looper.java:223)
+12-05 17:21:06.619  1001  1426 W GmsClient: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-05 17:21:07.147  4313  4313 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-05 17:21:07.148  4313  4313 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-05 17:21:07.148  4313  4313 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-05 17:21:07.148  4313  4313 I AndroidRuntime: Using default boot image
+12-05 17:21:07.148  4313  4313 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-05 17:21:07.148  4313  4313 I AndroidRuntime: Leaving lock profiling enabled
+12-05 17:21:07.148  4313  4313 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-05 17:21:07.144  4313  4313 W app_process: type=1400 audit(0.0:87): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1246 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:21:07.144  4313  4313 I chatty  : uid=2000(shell) app_process identical 1 line
+12-05 17:21:07.144  4313  4313 W app_process: type=1400 audit(0.0:89): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1246 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:21:07.171  4313  4313 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-05 17:21:07.171  4313  4313 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-05 17:21:07.172  4313  4313 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-05 17:21:07.173  4313  4313 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:21:07.173  4313  4313 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:21:07.144  4313  4313 W app_process: type=1400 audit(0.0:90): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1246 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:21:07.177  4313  4313 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-05 17:21:07.179  4313  4313 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-05 17:21:08.188  4313  4313 W AccessibilityNodeInfoDumper: Fetch time: 3ms
+12-05 17:21:08.188   469  1331 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@ebe7934
+12-05 17:21:08.190  4313  4313 D AndroidRuntime: Shutting down VM
+12-05 17:21:08.634  4331  4331 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-05 17:21:08.635  4331  4331 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-05 17:21:08.635  4331  4331 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-05 17:21:08.635  4331  4331 I AndroidRuntime: Using default boot image
+12-05 17:21:08.635  4331  4331 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-05 17:21:08.635  4331  4331 I AndroidRuntime: Leaving lock profiling enabled
+12-05 17:21:08.635  4331  4331 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-05 17:21:08.636  4331  4331 W app_process: Could not reserve sentinel fault page
+12-05 17:21:08.632  4331  4331 W app_process: type=1400 audit(0.0:91): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1246 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:21:08.632  4331  4331 I chatty  : uid=2000(shell) app_process identical 2 lines
+12-05 17:21:08.632  4331  4331 W app_process: type=1400 audit(0.0:94): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1246 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:21:08.660  4331  4331 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-05 17:21:08.660  4331  4331 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-05 17:21:08.662  4331  4331 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-05 17:21:08.662  4331  4331 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:21:08.667  4331  4331 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-05 17:21:08.668  4331  4331 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-05 17:21:09.176  4331  4331 D AndroidRuntime: Shutting down VM
+12-05 17:21:09.583  2466  2531 I chromium: [2466:2531:INFO:structure_info_from_trusted_devices.cc(311)] Getting trusted devices from HDS, num_in_flight_requests = 1
+12-05 17:21:09.584  2466  2466 W chromium: [2466:2466:WARNING:client_auth_signer.cc(168)] No private key, hence empty signature.
+12-05 17:21:09.584  2466  2466 I chromium: [2466:2466:INFO:application_identification_settings.cc(1437)] CreateJwt completed; running all done signing callbacks.
+12-05 17:21:09.584  2466  2466 I chromium: [2466:2466:INFO:application_identification_settings.cc(1442)] Missing signature, return empty JWT
+12-05 17:21:09.584  2466  2466 E chromium: [2466:2466:ERROR:ccs_transport_https.cc(1198)] CreateAndSignJwtAsync() returned invalid JWT. Not attaching to headers.
+12-05 17:21:09.584  2466  2466 E chromium: [2466:2466:ERROR:cast_auth_headers.cc(169)] Unable to update signature header
+12-05 17:21:09.584  2466  2466 I chromium: [2466:2466:INFO:metrics_recorder.cc(188)] cast event: Cloud.Transport.Https.GetTrustedDevices.Out
+12-05 17:21:09.633  2466  2466 E chromium: [2466:2466:ERROR:ccs_transport_https.cc(1846)] Received response code 401 for message_id = 0f648596-5e5b-4dd2-ab2a-212f06bad876 - 
+12-05 17:21:09.633  2466  2466 I chromium: [2466:2466:INFO:metrics_recorder.cc(188)] cast event: Cloud.Transport.Https.GetTrustedDevices.Out.Error
+12-05 17:21:09.633  2466  2531 E chromium: [2466:2531:ERROR:structure_info_from_trusted_devices.cc(379)] Failed to get trusted devices from HDS.
+12-05 17:21:11.114  4344  4344 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-05 17:21:11.115  4344  4344 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-05 17:21:11.115  4344  4344 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-05 17:21:11.115  4344  4344 I AndroidRuntime: Using default boot image
+12-05 17:21:11.115  4344  4344 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-05 17:21:11.115  4344  4344 I AndroidRuntime: Leaving lock profiling enabled
+12-05 17:21:11.115  4344  4344 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-05 17:21:11.112  4344  4344 W app_process: type=1400 audit(0.0:95): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1246 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:21:11.112  4344  4344 I chatty  : uid=2000(shell) app_process identical 2 lines
+12-05 17:21:11.112  4344  4344 W app_process: type=1400 audit(0.0:98): avc: denied { read } for name="u:object_r:device_config_runtime_native_boot_prop:s0" dev="tmpfs" ino=1246 scontext=u:r:shell:s0 tcontext=u:object_r:device_config_runtime_native_boot_prop:s0 tclass=file permissive=0
+12-05 17:21:11.139  4344  4344 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-05 17:21:11.139  4344  4344 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt66l.dat
+12-05 17:21:11.140  4344  4344 W app_process: Unexpected CPU variant for X86 using defaults: x86
+12-05 17:21:11.141  4344  4344 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:21:11.141  4344  4344 I app_process: The ClassLoaderContext is a special shared library.
+12-05 17:21:11.145  4344  4344 W app_process: JNI RegisterNativeMethods: attempt to register 0 native methods for android.media.AudioAttributes
+12-05 17:21:11.147  4344  4344 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-05 17:21:11.181  3711  3988 I ChimeraSrvcProxy: NullBinder for com.google.android.gms.languageprofile.service.START triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-05 17:21:11.192  1799  1860 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 556)
+12-05 17:21:11.192  1799  1860 W GmsClient: IGmsServiceBroker.getService failed
+12-05 17:21:11.192  1799  1860 W GmsClient: android.os.DeadObjectException: Transaction failed on small parcel; remote process probably died
+12-05 17:21:11.192  1799  1860 W GmsClient: 	at android.os.BinderProxy.transactNative(Native Method)
+12-05 17:21:11.192  1799  1860 W GmsClient: 	at android.os.BinderProxy.transact(BinderProxy.java:540)
+12-05 17:21:11.192  1799  1860 W GmsClient: 	at qjo.v(PG:14)
+12-05 17:21:11.192  1799  1860 W GmsClient: 	at qhf.run(PG:5)
+12-05 17:21:11.192  1799  1860 W GmsClient: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-05 17:21:11.192  1799  1860 W GmsClient: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-05 17:21:11.192  1799  1860 W GmsClient: 	at android.os.Looper.loop(Looper.java:223)
+12-05 17:21:11.192  1799  1860 W GmsClient: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-05 17:21:11.644  3711  3988 I ChimeraSrvcProxy: NullBinder for com.google.android.gms.auth.cryptauth.cryptauthservice.START triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-05 17:21:11.652  1001  1426 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 536)
+12-05 17:21:11.652  1001  1426 W GmsClient: IGmsServiceBroker.getService failed
+12-05 17:21:11.652  1001  1426 W GmsClient: android.os.DeadObjectException: Transaction failed on small parcel; remote process probably died
+12-05 17:21:11.652  1001  1426 W GmsClient: 	at android.os.BinderProxy.transactNative(Native Method)
+12-05 17:21:11.652  1001  1426 W GmsClient: 	at android.os.BinderProxy.transact(BinderProxy.java:540)
+12-05 17:21:11.652  1001  1426 W GmsClient: 	at nut.fj(:com.google.android.gms@223616104@22.36.16 (180706-476895098):5)
+12-05 17:21:11.652  1001  1426 W GmsClient: 	at nsz.s(:com.google.android.gms@223616104@22.36.16 (180706-476895098):13)
+12-05 17:21:11.652  1001  1426 W GmsClient: 	at ncr.run(:com.google.android.gms@223616104@22.36.16 (180706-476895098):5)
+12-05 17:21:11.652  1001  1426 W GmsClient: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-05 17:21:11.652  1001  1426 W GmsClient: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-05 17:21:11.652  1001  1426 W GmsClient: 	at zla.hP(:com.google.android.gms@223616104@22.36.16 (180706-476895098):0)
+12-05 17:21:11.652  1001  1426 W GmsClient: 	at zla.dispatchMessage(:com.google.android.gms@223616104@22.36.16 (180706-476895098):11)
+12-05 17:21:11.652  1001  1426 W GmsClient: 	at android.os.Looper.loop(Looper.java:223)
+12-05 17:21:11.652  1001  1426 W GmsClient: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-05 17:21:12.157  4344  4344 W AccessibilityNodeInfoDumper: Fetch time: 4ms
+12-05 17:21:12.158   469  1475 W WindowManager: removeWindowToken: Attempted to remove non-existing token: android.os.Binder@d23bacc
+12-05 17:21:12.168  4344  4344 D AndroidRuntime: Shutting down VM
