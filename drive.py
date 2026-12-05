@@ -57,20 +57,11 @@ def main():
     sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
     time.sleep(12)
     sh("root"); time.sleep(3)
-    sh("shell", "am", "start", "-n", PKG + "/com.mbm_soft.maxshowtv.ui.home.HomeActivity"); time.sleep(14)
-    tap("لاحقاً", 3); tap("دخول للتطبيق", 3); time.sleep(1); shot("r1_menu"); report("r1_menu")
-    for _ in range(5):
-        if find("تحديث المحتوى", exact=True): break
-        sh("shell", "input", "swipe", "260", "900", "260", "300", "500"); time.sleep(1.5)
-    report("r2_menu_scrolled")
-    sh("logcat", "-c")
-    if tap("تحديث المحتوى", 0.6, True):
-        shot("r3_after_tap")
-        time.sleep(3); shot("r4_after3s"); report("r4_after3s")
-    with open(os.path.join(OUT, "log_refresh.txt"), "w") as f: f.write(sh("logcat", "-d"))
+    sh("shell", "am", "start", "-n", PKG + "/com.mbm_soft.maxshowtv.ui.home.HomeActivity"); time.sleep(16)
+    tap("لاحقاً", 3); shot("q1_adscreen"); report("q1_adscreen")
+    tap("دخول للتطبيق", 3); shot("q2_after_enter"); report("q2_after_enter")
     with open(os.path.join(OUT, "crash.txt"), "w") as f: f.write(sh("logcat", "-d", "-b", "crash"))
-
-try:
+\ntry:
     main()
 except Exception:
     traceback.print_exc()
