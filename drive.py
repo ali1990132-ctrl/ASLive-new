@@ -57,72 +57,38 @@ def main():
     sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
     time.sleep(12)
     sh("root"); time.sleep(3)
+    sh("logcat", "-c")
     sh("shell", "am", "start", "-n", PKG + "/com.mbm_soft.maxshowtv.ui.home.HomeActivity"); time.sleep(14)
-    tap("لاحقاً", 3); time.sleep(1); shot("n1_menu"); report("n1_menu")
-    for _ in range(4):
-        if find("بحث", exact=True): break
+    tap("لاحقاً", 3); time.sleep(1); shot("t1_menu"); report("t1_menu")
+    # 1) side menu: tap المباريات
+    for _ in range(3):
+        if find("المباريات", exact=True): break
         sh("shell", "input", "swipe", "260", "900", "260", "300", "500"); time.sleep(1.5)
-    shot("n1b_menu"); report("n1b_menu")
-    if tap("بحث", 3, True):
-        time.sleep(3); shot("n2_search"); report("n2_search")
-        if tap("🎤", 3): time.sleep(4); shot("n3_voice"); back()
-    sh("shell", "am", "force-stop", PKG); time.sleep(2)
+    if tap("المباريات", 6, True):
+        shot("t2_after_matches_tap"); report("t2_after_matches_tap")
+    with open(os.path.join(OUT, "log_matches_menu.txt"), "w") as f: f.write(sh("logcat", "-d", "-t", "400"))
+    back(); time.sleep(2)
+    # 2) حسابي → المباريات tile
+    sh("logcat", "-c")
+    sh("shell", "am", "start", "-n", PKG + "/com.mbm_soft.maxshowtv.ui.home.HomeActivity"); time.sleep(8)
+    for _ in range(3):
+        if find("حسابي", exact=True): break
+        sh("shell", "input", "swipe", "260", "300", "260", "900", "500"); time.sleep(1.5)
+    if tap("حسابي", 6, True):
+        shot("t3_account"); report("t3_account")
+        for _ in range(4):
+            if find("المباريات"): break
+            scroll_down()
+        if tap("المباريات", 6):
+            shot("t4_after_tile"); report("t4_after_tile")
+    with open(os.path.join(OUT, "log_matches_tile.txt"), "w") as f: f.write(sh("logcat", "-d", "-t", "600"))
+    # 3) deep link straight to matches
+    sh("logcat", "-c")
+    sh("shell", "am", "start", "-a", "android.intent.action.VIEW", "-d", "aslive://open?t=matches", PKG); time.sleep(12)
+    shot("t5_deeplink"); report("t5_deeplink")
+    with open(os.path.join(OUT, "log_deeplink.txt"), "w") as f: f.write(sh("logcat", "-d", "-t", "400"))
     with open(os.path.join(OUT, "crash.txt"), "w") as f: f.write(sh("logcat", "-d", "-b", "crash"))
-    return
-    sh("shell", "am", "start", "-a", "android.intent.action.VIEW", "-d", "aslive://open?t=games", PKG); time.sleep(15)
-    shot("g1_games"); report("g1_games")
-    for name, tag in [("معركة الدبابات", "t"), ("حرب الطيارات", "p"), ("مغامرة القفز", "j")]:
-        if tap(name, 3):
-            time.sleep(3); sh("shell", "input", "keyevent", "KEYCODE_ENTER"); time.sleep(1)
-            for k in ["DPAD_RIGHT"] * 6 + ["DPAD_UP"] * 3 + ["DPAD_CENTER"] * 3:
-                sh("shell", "input", "keyevent", "KEYCODE_" + k)
-            time.sleep(4); shot("r_" + tag + "1"); time.sleep(6); shot("r_" + tag + "2")
-            back(); time.sleep(2)
-    sh("shell", "am", "force-stop", PKG); time.sleep(2)
-    sh("shell", "am", "start", "-a", "android.intent.action.VIEW", "-d", "aslive://open?t=vip", PKG); time.sleep(15)
-    shot("v1_vip"); report("v1_vip")
-    if tap("فلم حصري", 3): shot("v2_locked"); report("v2_locked")
-    if tap("اشترك VIP حتى", 3): shot("v3_plans"); report("v3_plans")
-    back()
-    shot("v3b_after_back")
-    if tap("Big Buck", 3):
-        shot("v4_free"); report("v4_free")
-        if tap("▶  تشغيل", 25, True): shot("v5_play"); time.sleep(6); shot("v6_play")
-    sh("shell", "am", "force-stop", PKG); time.sleep(2)
-    sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1"); time.sleep(15)
-    tap("لاحقاً", 3)
-    shot("a0_login"); report("a0_login")
-    if tap("الدعم الفني", 5):
-        shot("a1_chat"); report("a1_chat")
-        tap("شنو الأسعار؟", 2); time.sleep(40)
-        shot("a2_answer"); report("a2_answer")
-        tap("القنوات ما تشتغل", 2); time.sleep(40)
-        shot("a3_answer"); report("a3_answer")
-    sh("shell", "am", "force-stop", PKG); time.sleep(2)
-    sh("root"); time.sleep(4)
-    sh("shell", "am", "start", "-n", PKG + "/com.mbm_soft.maxshowtv.ui.home.HomeActivity"); time.sleep(12)
-    shot("h1_home"); report("h1_home")
-    tap("لاحقاً", 3); shot("h1b_home")
-    if tap("عكس الشاشة", 5): shot("h2_cast"); report("h2_cast")
-    with open(os.path.join(OUT, "focus.txt"), "w") as f: f.write(sh("shell", "dumpsys", "activity", "activities")[:6000])
-    sh("shell", "am", "force-stop", PKG); time.sleep(2)
-    sh("shell", "am", "start", "-a", "android.intent.action.VIEW", "-d", "aslive://open?t=matches", PKG)
-    time.sleep(20)
-    shot("m1_today"); report("m1_today")
-    if tap("أمس", 20): shot("m2_yesterday"); report("m2_yesterday"); scroll_down(); shot("m3_yesterday_scrolled")
-    if tap("باچر", 20): shot("m4_tomorrow"); report("m4_tomorrow")
-    r = dump()
-    cards = [n for n in nodes(r) if n.get("clickable") == "true" and n.get("class", "").endswith("LinearLayout")]
-    if cards:
-        x1, y1, x2, y2 = map(int, re.findall(r"\d+", cards[0].get("bounds")))
-        sh("shell", "input", "tap", str((x1 + x2) // 2), str((y1 + y2) // 2)); time.sleep(3)
-        shot("m5_actions"); report("m5_actions")
-        if tap("ذكّرني", 3): shot("m6_after_bell"); report("m6_after_bell")
-        p = find("فريقي المفضل")
-        if p: sh("shell", "input", "tap", str(p[0]), str(p[1])); time.sleep(3)
-        shot("m7_after_fav"); report("m7_after_fav")
-    with open(os.path.join(OUT, "alarms.txt"), "w") as f: f.write(sh("shell", "dumpsys", "alarm")[:200000])
-    with open(os.path.join(OUT, "crash.txt"), "w") as f: f.write(sh("logcat", "-d", "-b", "crash"))
+
 try:
     main()
 except Exception:
