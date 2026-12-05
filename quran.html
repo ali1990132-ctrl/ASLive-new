@@ -71,7 +71,7 @@ for(var i=0,st=document.getElementById('stars');i<70;i++){var s=document.createE
 for(var j=0;j<10;j++){var f=document.createElement('div');f.className='firefly';f.style.left=(10+Math.random()*80)+'%';f.style.bottom=(5+Math.random()*30)+'%';f.style.animationDelay=(Math.random()*12)+'s';document.body.appendChild(f)}
 
 var now=document.getElementById('now'), tap=document.getElementById('tap'), a=document.getElementById('a');
-var VID="fCXxJezF8Xo", NAME="نامق مصطفى", apiReady=false, cfgReady=false, player=null, started=false;
+var AD_YT="", AD_MODE=false, VID="fCXxJezF8Xo", NAME="نامق مصطفى", apiReady=false, cfgReady=false, player=null, started=false;
 var FB=["https://Qurango.net/radio/mix","https://Qurango.net/radio/tarateel","https://backup.qurango.net/radio/mix"];
 
 function ytId(u){if(!u)return'';u=(''+u).trim();var m=u.match(/(?:v=|youtu\.be\/|\/embed\/|\/shorts\/|\/live\/)([\w-]{11})/);if(m)return m[1];if(/^[\w-]{11}$/.test(u))return u;return'';}
@@ -83,7 +83,7 @@ function setBg(bg){ if(!bg)return; var box=document.getElementById('bg'); var yi
   document.getElementById('scene').style.display='none'; box.style.display='block';
 }
 
-function radio(){ var qi=0; a.onerror=function(){ if(qi<FB.length){a.src=FB[qi++];a.play().catch(function(){});} else now.textContent="تعذّر تشغيل التلاوة"; };
+function radio(){ if(AD_MODE){ tap.textContent='اضغط لتشغيل الصوت 🔊'; tap.style.display='flex'; return; } var qi=0; a.onerror=function(){ if(qi<FB.length){a.src=FB[qi++];a.play().catch(function(){});} else now.textContent="تعذّر تشغيل التلاوة"; };
   now.textContent=NAME+" — (إذاعة بديلة)"; a.src=FB[qi++]; a.play().catch(function(){ tap.style.display='flex'; }); }
 
 function tryInit(){ if(!(apiReady&&cfgReady)||player) return;
@@ -105,7 +105,8 @@ function showAd(ad){ var box=document.getElementById('ad'), u=ad.src||'';
     var v=box.querySelector('video'); var p=v.play(); if(p&&p.catch)p.catch(function(){ v.muted=true; v.play().catch(function(){}); tap.textContent='اضغط لتشغيل الصوت 🔊'; tap.style.display='flex'; });
     tap.onclick=function(){ tap.style.display='none'; v.muted=false; v.play().catch(function(){}); };
   } else { box.innerHTML='<img src="'+u+'">';
-    if(ad.audio){ a.src=ad.audio; a.loop=true; var pa=a.play(); if(pa&&pa.catch)pa.catch(function(){ tap.textContent='اضغط لتشغيل الصوت 🔊'; tap.style.display='flex'; });
+    if(ad.audio && ytId(ad.audio)){ AD_YT=ytId(ad.audio); }
+    else if(ad.audio){ a.src=ad.audio; a.loop=true; var pa=a.play(); if(pa&&pa.catch)pa.catch(function(){ tap.textContent='اضغط لتشغيل الصوت 🔊'; tap.style.display='flex'; });
       tap.onclick=function(){ tap.style.display='none'; a.play().catch(function(){}); }; }
   }
   if(ad.fit!=='contain') box.classList.add('cover');
@@ -114,7 +115,7 @@ function showAd(ad){ var box=document.getElementById('ad'), u=ad.src||'';
   var c=document.querySelector('.card'); if(c)c.style.display='none';
 }
 fetch('quran.json?t='+Date.now()).then(function(r){return r.json()}).then(function(c){
-  if(c.mode==='ad'&&c.ad&&c.ad.src){ showAd(c.ad); return 'ad'; }
+  if(c.mode==='ad'&&c.ad&&c.ad.src){ AD_MODE=true; showAd(c.ad); if(AD_YT){ VID=AD_YT; return 'adyt'; } return 'ad'; }
   if(c.v)VID=c.v; if(c.name){NAME=c.name;now.textContent="القارئ: "+c.name;} if(c.bg)setBg(c.bg);
 }).catch(function(){}).then(function(m){ if(m==='ad')return; cfgReady=true;
   var s2=document.createElement('script'); s2.src="https://www.youtube.com/iframe_api"; document.body.appendChild(s2); tryInit(); });

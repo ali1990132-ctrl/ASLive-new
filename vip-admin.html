@@ -180,9 +180,9 @@ button.g{background:var(--green)}button.r{background:var(--red)}button.o{backgro
     <label>ملف الإعلان (صورة أو فيديو من المعرض — حد أقصى 40 ميگا)</label>
     <p><input type="file" id="adFile" accept="image/*,video/*"> <button onclick="uploadAd()">⬆️ رفع الإعلان</button></p>
     <label>أو الصق رابط صورة/فيديو مباشر</label><input id="adSrc" placeholder="https://… (jpg / png / mp4)">
-    <label>🎵 مقطع صوت مع الصورة (اختياري — mp3 / m4a، حد أقصى 15 ميگا)</label>
+    <label>🎵 صوت مع الصورة (اختياري): الصق رابط يوتيوب، أو ارفع mp3 / m4a (حد أقصى 15 ميگا)</label>
     <p><input type="file" id="adAudFile" accept="audio/*"> <button onclick="uploadAdAudio()">⬆️ رفع الصوت</button> <button onclick="$('adAud').value='';toast('انشال الصوت — اضغط حفظ ونشر')">✖ بدون صوت</button></p>
-    <input id="adAud" placeholder="أو الصق رابط mp3 مباشر">
+    <input id="adAud" placeholder="رابط يوتيوب (https://youtu.be/...) أو رابط mp3">
     <p class="hint">الصوت يشتغل ويعيد نفسه مع الصورة فقط (الفيديو يستخدم صوته). </p>
     <label><input type="checkbox" id="adCover" checked> ملء الشاشة بالكامل (ممكن يقص شوية من الأطراف — خلّي الكلام المهم بالنص)</label>
     <label>نص تحت الإعلان (اختياري)</label><input id="adText" placeholder="مثلاً: عرض خاص — خصم 5,000 دينار">
