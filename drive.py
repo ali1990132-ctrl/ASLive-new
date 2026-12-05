@@ -57,37 +57,17 @@ def main():
     sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
     time.sleep(12)
     sh("root"); time.sleep(3)
-    sh("logcat", "-c")
     sh("shell", "am", "start", "-n", PKG + "/com.mbm_soft.maxshowtv.ui.home.HomeActivity"); time.sleep(14)
-    tap("لاحقاً", 3); tap("دخول للتطبيق", 3); time.sleep(1); shot("t1_menu"); report("t1_menu")
-    # 1) side menu: tap المباريات
-    for _ in range(3):
-        if find("المباريات", exact=True): break
+    tap("لاحقاً", 3); tap("دخول للتطبيق", 3); time.sleep(1); shot("r1_menu"); report("r1_menu")
+    for _ in range(5):
+        if find("تحديث المحتوى", exact=True): break
         sh("shell", "input", "swipe", "260", "900", "260", "300", "500"); time.sleep(1.5)
-    if tap("المباريات", 6, True):
-        shot("t2_after_matches_tap"); report("t2_after_matches_tap")
-    with open(os.path.join(OUT, "log_matches_menu.txt"), "w") as f: f.write(sh("logcat", "-d", "-t", "400"))
-    back(); time.sleep(2)
-    # 2) حسابي → المباريات tile
+    report("r2_menu_scrolled")
     sh("logcat", "-c")
-    sh("shell", "am", "start", "-n", PKG + "/com.mbm_soft.maxshowtv.ui.home.HomeActivity"); time.sleep(8)
-    for _ in range(3):
-        if find("حسابي", exact=True): break
-        sh("shell", "input", "swipe", "260", "300", "260", "900", "500"); time.sleep(1.5)
-    tap("دخول للتطبيق", 3)
-    if tap("حسابي", 6, True):
-        shot("t3_account"); report("t3_account")
-        for _ in range(4):
-            if find("المباريات"): break
-            scroll_down()
-        if tap("المباريات", 6):
-            shot("t4_after_tile"); report("t4_after_tile")
-    with open(os.path.join(OUT, "log_matches_tile.txt"), "w") as f: f.write(sh("logcat", "-d", "-t", "600"))
-    # 3) deep link straight to matches
-    sh("logcat", "-c")
-    sh("shell", "am", "start", "-a", "android.intent.action.VIEW", "-d", "aslive://open?t=matches", PKG); time.sleep(12)
-    shot("t5_deeplink"); report("t5_deeplink")
-    with open(os.path.join(OUT, "log_deeplink.txt"), "w") as f: f.write(sh("logcat", "-d", "-t", "400"))
+    if tap("تحديث المحتوى", 0.4, True):
+        shot("r3_after_tap")
+        time.sleep(3); shot("r4_after3s"); report("r4_after3s")
+    with open(os.path.join(OUT, "log_refresh.txt"), "w") as f: f.write(sh("logcat", "-d"))
     with open(os.path.join(OUT, "crash.txt"), "w") as f: f.write(sh("logcat", "-d", "-b", "crash"))
 
 try:
