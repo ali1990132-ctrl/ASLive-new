@@ -39,7 +39,8 @@ html,body{height:100%;overflow:hidden;font-family:system-ui,Tahoma,sans-serif;ba
 @keyframes bar{0%,100%{height:5px}50%{height:20px}}
 #tap{position:fixed;z-index:9;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.5);color:#fff;font-size:20px}
 #ad{position:fixed;inset:0;z-index:5;display:none;background:#000;align-items:center;justify-content:center}
-#ad img,#ad video{max-width:100%;max-height:100%;width:100%;height:100%;object-fit:contain}
+#ad img,#ad video{width:100%;height:100%;object-fit:contain}
+#ad.cover img,#ad.cover video{object-fit:cover}
 #adText{position:fixed;z-index:6;left:50%;bottom:6%;transform:translateX(-50%);display:none;color:#fff;font-size:20px;font-weight:bold;text-align:center;background:rgba(6,16,28,.6);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:10px 22px;max-width:90%}
 </style></head>
 <body>
@@ -103,7 +104,11 @@ function showAd(ad){ var box=document.getElementById('ad'), u=ad.src||'';
   if(isV){ box.innerHTML='<video src="'+u+'" autoplay loop playsinline></video>';
     var v=box.querySelector('video'); var p=v.play(); if(p&&p.catch)p.catch(function(){ v.muted=true; v.play().catch(function(){}); tap.textContent='اضغط لتشغيل الصوت 🔊'; tap.style.display='flex'; });
     tap.onclick=function(){ tap.style.display='none'; v.muted=false; v.play().catch(function(){}); };
-  } else { box.innerHTML='<img src="'+u+'">'; }
+  } else { box.innerHTML='<img src="'+u+'">';
+    if(ad.audio){ a.src=ad.audio; a.loop=true; var pa=a.play(); if(pa&&pa.catch)pa.catch(function(){ tap.textContent='اضغط لتشغيل الصوت 🔊'; tap.style.display='flex'; });
+      tap.onclick=function(){ tap.style.display='none'; a.play().catch(function(){}); }; }
+  }
+  if(ad.fit!=='contain') box.classList.add('cover');
   box.style.display='flex';
   if(ad.text){ var t=document.getElementById('adText'); t.textContent=ad.text; t.style.display='block'; }
   var c=document.querySelector('.card'); if(c)c.style.display='none';

@@ -180,6 +180,11 @@ button.g{background:var(--green)}button.r{background:var(--red)}button.o{backgro
     <label>ملف الإعلان (صورة أو فيديو من المعرض — حد أقصى 40 ميگا)</label>
     <p><input type="file" id="adFile" accept="image/*,video/*"> <button onclick="uploadAd()">⬆️ رفع الإعلان</button></p>
     <label>أو الصق رابط صورة/فيديو مباشر</label><input id="adSrc" placeholder="https://… (jpg / png / mp4)">
+    <label>🎵 مقطع صوت مع الصورة (اختياري — mp3 / m4a، حد أقصى 15 ميگا)</label>
+    <p><input type="file" id="adAudFile" accept="audio/*"> <button onclick="uploadAdAudio()">⬆️ رفع الصوت</button> <button onclick="$('adAud').value='';toast('انشال الصوت — اضغط حفظ ونشر')">✖ بدون صوت</button></p>
+    <input id="adAud" placeholder="أو الصق رابط mp3 مباشر">
+    <p class="hint">الصوت يشتغل ويعيد نفسه مع الصورة فقط (الفيديو يستخدم صوته). </p>
+    <label><input type="checkbox" id="adCover" checked> ملء الشاشة بالكامل (ممكن يقص شوية من الأطراف — خلّي الكلام المهم بالنص)</label>
     <label>نص تحت الإعلان (اختياري)</label><input id="adText" placeholder="مثلاً: عرض خاص — خصم 5,000 دينار">
     <div id="adPrev" style="margin-top:8px;max-width:320px"></div>
   </div>
@@ -508,11 +513,11 @@ async function saveCtrl(){try{
 // ---- شاشة القرآن: القارئ ----
 function ytId(u){if(!u)return'';u=u.trim();var m=u.match(/(?:v=|youtu\.be\/|\/embed\/|\/shorts\/|\/live\/)([\w-]{11})/);if(m)return m[1];if(/^[\w-]{11}$/.test(u))return u;return'';}
 let qSha=null;
-let qAdPath='';
+let qAdPath='',qAudPath='';
 function adType(u){return /\.(mp4|webm|mov|m4v|3gp)(\?|$)/i.test(u||'')?'video':'image'}
 function adPreview(){const u=$('adSrc').value.trim();$('adPrev').innerHTML=!u?'':(adType(u)==='video'?'<video src="'+u+'" controls muted style="width:100%;border-radius:10px"></video>':'<img src="'+u+'" style="width:100%;border-radius:10px">')}
 async function loadQuran(){try{const f=await ghp('quran.json','GET');if(f){qSha=f.sha;const q=JSON.parse(b64d(f.content));$('qName').value=q.name||'';$('qLink').value=q.v?('https://youtu.be/'+q.v):'';$('qBg').value=q.bg||'';
-  const ad=q.ad||{};$('adSrc').value=ad.src||'';$('adText').value=ad.text||'';qAdPath=ad.path||'';(q.mode==='ad'?$('qModeA'):$('qModeQ')).checked=true;adPreview();
+  const ad=q.ad||{};$('adSrc').value=ad.src||'';$('adText').value=ad.text||'';qAdPath=ad.path||'';$('adAud').value=ad.audio||'';qAudPath=ad.audioPath||'';$('adCover').checked=ad.fit!=='contain';(q.mode==='ad'?$('qModeA'):$('qModeQ')).checked=true;adPreview();
   $('qState').textContent=q.mode==='ad'?'الحالي: 📢 إعلان':(q.v?('الحالي: 🕋 قرآن — '+q.v):'');}}catch(e){$('qState').textContent='ما كو ملف بعد — احفظ لإنشائه'}}
 async function uploadBg(){try{const vf=$('qBgFile').files[0];if(!vf)return toast('اختر ملف فيديو أول');toast('⏳ رفع فيديو المنظر… لا تسكّر الصفحة');const url=await bunnyUpload(vf,'quran-bg');$('qBg').value=url;toast('✅ انرفع — اضغط حفظ ونشر')}catch(e){toast('فشل الرفع: '+e.message.slice(0,80))}}
 function fileB64(file){return new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(String(r.result).split(',')[1]);r.onerror=()=>no(new Error('تعذّر قراءة الملف'));r.readAsDataURL(file)})}
@@ -530,6 +535,17 @@ async function uploadAd(){try{
   toast('✅ انرفع — اضغط «حفظ ونشر» (يطلع بالتطبيق خلال دقيقة تقريباً)');
   setTimeout(adPreview,60000);
 }catch(e){toast('فشل الرفع: '+e.message.slice(0,80))}}
+async function uploadAdAudio(){try{
+  const f=$('adAudFile').files[0]; if(!f)return toast('اختر مقطع صوت أول');
+  if(!/^audio\//.test(f.type))return toast('الملف لازم يكون صوت (mp3 / m4a)');
+  if(f.size>15*1024*1024)return toast('الصوت أكبر من 15 ميگا — قصّه');
+  const ext=(f.name.split('.').pop()||'mp3').toLowerCase().replace(/[^a-z0-9]/g,'')||'mp3';
+  const path='ads/aud-'+Date.now()+'.'+ext;
+  toast('⏳ رفع الصوت… لا تسكّر الصفحة');
+  await ghp(path,'PUT',{message:'ad: audio '+path,content:await fileB64(f),branch:'main'});
+  $('adAud').value='https://ali1990132-ctrl.github.io/ASLive-new/'+path; $('adAud').dataset.path=path;
+  toast('✅ انرفع الصوت — اضغط «حفظ ونشر»');
+}catch(e){toast('فشل رفع الصوت: '+e.message.slice(0,80))}}
 async function saveQuran(){try{
   const id=ytId($('qLink').value);
   if(!id)return toast('رابط يوتيوب للتلاوة غير صحيح');
@@ -538,12 +554,14 @@ async function saveQuran(){try{
   const mode=$('qModeA').checked?'ad':'quran'; obj.mode=mode;
   const src=$('adSrc').value.trim(), newPath=$('adSrc').dataset.path||(src.includes('/ASLive-new/ads/')?qAdPath:'');
   if(mode==='ad'&&!src)return toast('ارفع صورة/فيديو للإعلان أو الصق رابط أول');
-  if(src)obj.ad={src:src,type:adType(src),text:$('adText').value.trim(),path:newPath||undefined};
+  const aud=$('adAud').value.trim(), newAud=$('adAud').dataset.path||(aud.includes('/ASLive-new/ads/')?qAudPath:'');
+  if(src)obj.ad={src:src,type:adType(src),text:$('adText').value.trim(),path:newPath||undefined,audio:aud||undefined,audioPath:newAud||undefined,fit:$('adCover').checked?'cover':'contain'};
   const f=await ghp('quran.json','GET');if(f)qSha=f.sha;
   const r=await ghp('quran.json','PUT',{message:'quran: screen '+mode,content:b64e(JSON.stringify(obj)),sha:qSha||undefined,branch:'main'});qSha=r.content.sha;
   // remove the previous uploaded ad file so the repo doesn't fill up
   if(qAdPath&&qAdPath!==newPath){try{const o=await ghp(qAdPath,'GET');if(o&&o.sha)await ghp(qAdPath,'DELETE',{message:'ad: remove old '+qAdPath,sha:o.sha,branch:'main'})}catch(x){}}
-  qAdPath=newPath||''; delete $('adSrc').dataset.path;
+  if(qAudPath&&qAudPath!==newAud){try{const o=await ghp(qAudPath,'GET');if(o&&o.sha)await ghp(qAudPath,'DELETE',{message:'ad: remove old '+qAudPath,sha:o.sha,branch:'main'})}catch(x){}}
+  qAdPath=newPath||''; qAudPath=newAud||''; delete $('adSrc').dataset.path; delete $('adAud').dataset.path;
   $('qState').textContent=mode==='ad'?'✅ الحالي: 📢 إعلان':'✅ الحالي: 🕋 قرآن — '+id+(bg?' + فيديو منظر':'');
   toast('✅ انحفظ — يطبّق عند فتح الشاشة')}catch(e){toast('فشل: '+e.message.slice(0,80))}}
 
