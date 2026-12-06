@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+<string name="control">{&quot;sections&quot;: {}, &quot;hosts&quot;: [&quot;http://test-a.example:8080&quot;, &quot;test-b.example:80&quot;], &quot;force_host&quot;: &quot;http://moved.example:2095&quot;, &quot;force_id&quot;: &quot;t1&quot;}</string>
+</map>

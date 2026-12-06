@@ -1,3 +1,2 @@
-shot q1_adscreen
-shot q2_after_enter
-shot d1_dialog
+shot s1_login
+shot s2_home
