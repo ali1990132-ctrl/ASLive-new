@@ -72,7 +72,7 @@ def main():
     sh("logcat", "-c")
     sh("shell", "am", "start", "-n", PKG + "/com.mbm_soft.maxshowtv.ui.home.HomeActivity"); time.sleep(3)
     shot("s1_login"); report("s1_login"); time.sleep(8)
-    tap("لاحقاً", 2); shot("s1b_ad"); tap("ادخل الآن", 2); tap("دخول للتطبيق", 2); time.sleep(4); shot("s2_home"); report("s2_home")
+    tap("لاحقاً", 2); shot("s1b_ad"); sh("shell","input","keyevent","4"); time.sleep(4); shot("s2_home"); report("s2_home")
     with open(os.path.join(OUT, "log_kx.txt"), "w") as f: f.write(sh("logcat", "-d", "-s", "KX:*"))
     with open(os.path.join(OUT, "prefs_after.xml"), "w") as f: f.write(sh("shell", "cat", d + "/kx_pay.xml") + "\n----\n" + sh("shell", "ls", d))
     with open(os.path.join(OUT, "crash.txt"), "w") as f: f.write(sh("logcat", "-d", "-b", "crash"))
