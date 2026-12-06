@@ -61,7 +61,8 @@ def main():
     tap("لاحقاً", 3); shot("q1_adscreen"); report("q1_adscreen")
     tap("دخول للتطبيق", 3); shot("q2_after_enter"); report("q2_after_enter")
     with open(os.path.join(OUT, "crash.txt"), "w") as f: f.write(sh("logcat", "-d", "-b", "crash"))
-\ntry:
+
+try:
     main()
 except Exception:
     traceback.print_exc()
