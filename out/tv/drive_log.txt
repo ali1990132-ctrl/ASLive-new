@@ -1,6 +1,4 @@
 shot s1_login
 NOT FOUND: لاحقاً
 shot s1b_ad
-NOT FOUND: ادخل الآن
-NOT FOUND: دخول للتطبيق
 shot s2_home
