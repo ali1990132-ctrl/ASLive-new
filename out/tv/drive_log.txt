@@ -1,4 +1,3 @@
-shot s1_login
 NOT FOUND: لاحقاً
-shot s1b_ad
-shot s2_home
+shot e1_screen
+shot e2_screen
