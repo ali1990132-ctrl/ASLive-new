@@ -1,3 +1,8 @@
 NOT FOUND: لاحقاً
-shot e1_screen
-shot e2_screen
+NOT FOUND: دخول للتطبيق
+NOT FOUND: لاحقاً
+shot k0_home
+NOT FOUND: حسابي
+shot k1_account
+NOT FOUND: قفل الأطفال
+NOT FOUND: مشاهدة سوا
