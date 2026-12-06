@@ -224,6 +224,9 @@ button.g{background:var(--green)}button.r{background:var(--red)}button.o{backgro
     <label><input type="checkbox" id="adCover" checked> ملء الشاشة بالكامل (ممكن يقص شوية من الأطراف — خلّي الكلام المهم بالنص)</label>
     <label>نص تحت الإعلان (اختياري)</label><input id="adText" placeholder="مثلاً: عرض خاص — خصم 5,000 دينار">
     <div id="adPrev" style="margin-top:8px;max-width:320px"></div>
+    <h3 style="margin-top:14px">📞 أزرار التواصل بجنب الإعلان</h3>
+    <p class="hint">تطلع ثابتة على يمين شاشة الإعلان ومتحرّكة، والإعلان ياخذ المساحة الباقية بدون ما يتداخل وياها. فعّل اللي تريده، واكتب الرقم أو الرابط — لما المشترك يضغط يفتحله الاتصال أو الواتساب أو الصفحة.</p>
+    <div id="ctRows"></div>
   </div>
   <p id="qState" class="hint"></p>
   <p><button class="g" onclick="saveQuran()">💾 حفظ ونشر</button></p>
@@ -613,8 +616,16 @@ let qSha=null;
 let qAdPath='',qAudPath='';
 function adType(u){return /\.(mp4|webm|mov|m4v|3gp)(\?|$)/i.test(u||'')?'video':'image'}
 function adPreview(){const u=$('adSrc').value.trim();$('adPrev').innerHTML=!u?'':(adType(u)==='video'?'<video src="'+u+'" controls muted style="width:100%;border-radius:10px"></video>':'<img src="'+u+'" style="width:100%;border-radius:10px">')}
-async function loadQuran(){try{const f=await ghp('quran.json','GET');if(f){qSha=f.sha;const q=JSON.parse(b64d(f.content));$('qName').value=q.name||'';$('qLink').value=q.v?('https://youtu.be/'+q.v):'';$('qBg').value=q.bg||'';
-  const ad=q.ad||{};$('adSrc').value=ad.src||'';$('adText').value=ad.text||'';qAdPath=ad.path||'';$('adAud').value=ad.audio||'';qAudPath=ad.audioPath||'';$('adCover').checked=ad.fit!=='contain';(q.mode==='ad'?$('qModeA'):$('qModeQ')).checked=true;adPreview();
+
+const CT_DEF=[['phone','اتصال هاتفي','رقم الهاتف — 0771…'],['wa','واتساب','رقم الواتساب — 0771… أو رابط wa.me'],['fb','صفحة فيسبوك','رابط صفحة الفيسبوك'],['ig','صفحة إنستغرام','رابط صفحة الإنستغرام'],['web','زيارة الموقع الإلكتروني','رابط الموقع']];
+function fillContacts(list){const m={};(list||[]).forEach(c=>m[c.t]=c);
+  $('ctRows').innerHTML=CT_DEF.map(([t,lbl,ph])=>{const c=m[t]||{};return `<div style="background:#0f1d3d;border:1px solid #334155;border-radius:8px;padding:8px;margin:6px 0">
+   <label><input type="checkbox" id="ctOn_${t}" ${c.v&&c.on!==false?'checked':''}> ${lbl}</label>
+   <input id="ctL_${t}" placeholder="نص الزر: ${lbl}" value="${esc(c.label||'')}">
+   <input id="ctV_${t}" dir="ltr" placeholder="${ph}" value="${esc(c.v||'')}" oninput="if(this.value.trim())$('ctOn_${t}').checked=true"></div>`}).join('')}
+function readContacts(){return CT_DEF.map(([t])=>{const v=$('ctV_'+t).value.trim(),l=$('ctL_'+t).value.trim();if(!v)return null;const o={t,v,on:$('ctOn_'+t).checked};if(l)o.label=l;return o}).filter(Boolean)}
+async function loadQuran(){fillContacts([]);try{const f=await ghp('quran.json','GET');if(f){qSha=f.sha;const q=JSON.parse(b64d(f.content));$('qName').value=q.name||'';$('qLink').value=q.v?('https://youtu.be/'+q.v):'';$('qBg').value=q.bg||'';
+  fillContacts(q.contacts);const ad=q.ad||{};$('adSrc').value=ad.src||'';$('adText').value=ad.text||'';qAdPath=ad.path||'';$('adAud').value=ad.audio||'';qAudPath=ad.audioPath||'';$('adCover').checked=ad.fit!=='contain';(q.mode==='ad'?$('qModeA'):$('qModeQ')).checked=true;adPreview();
   $('qState').textContent=q.mode==='ad'?'الحالي: 📢 إعلان':(q.v?('الحالي: 🕋 قرآن — '+q.v):'');}}catch(e){$('qState').textContent='ما كو ملف بعد — احفظ لإنشائه'}}
 async function uploadBg(){try{const vf=$('qBgFile').files[0];if(!vf)return toast('اختر ملف فيديو أول');toast('⏳ رفع فيديو المنظر… لا تسكّر الصفحة');const url=await bunnyUpload(vf,'quran-bg');$('qBg').value=url;toast('✅ انرفع — اضغط حفظ ونشر')}catch(e){toast('فشل الرفع: '+e.message.slice(0,80))}}
 function fileB64(file){return new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(String(r.result).split(',')[1]);r.onerror=()=>no(new Error('تعذّر قراءة الملف'));r.readAsDataURL(file)})}
@@ -649,6 +660,7 @@ async function saveQuran(){try{
   const obj={v:id,name:$('qName').value.trim()||'القرآن الكريم'};
   const bg=$('qBg').value.trim(); if(bg)obj.bg=bg;
   const mode=$('qModeA').checked?'ad':'quran'; obj.mode=mode;
+  const cts=readContacts(); if(cts.length)obj.contacts=cts;
   const src=$('adSrc').value.trim(), newPath=$('adSrc').dataset.path||(src.includes('/ASLive-new/ads/')?qAdPath:'');
   if(mode==='ad'&&!src)return toast('ارفع صورة/فيديو للإعلان أو الصق رابط أول');
   const aud=$('adAud').value.trim(), newAud=$('adAud').dataset.path||(aud.includes('/ASLive-new/ads/')?qAudPath:'');
