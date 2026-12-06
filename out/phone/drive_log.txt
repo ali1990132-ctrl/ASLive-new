@@ -1,6 +1,5 @@
 shot s1_login
 dump fail no element found: line 1, column 0
+dump fail no element found: line 1, column 0
 shot s1b_ad
-NOT FOUND: ادخل الآن
-NOT FOUND: دخول للتطبيق
 shot s2_home
