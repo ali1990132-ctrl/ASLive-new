@@ -1,4 +1,4 @@
-TextView [175,405,349,477] - A&S Live
+TextView [171,405,354,477] - A&S PRO
 LinearLayout [71,493,454,632] C 
 TextView [198,530,422,595] - حسابي
 LinearLayout [71,632,454,771] C 
