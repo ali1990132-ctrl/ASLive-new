@@ -1,4 +1,4 @@
+dump fail no element found: line 1, column 0
 NOT FOUND: لاحقاً
-shot m0_menu
-shot m1_menu
-shot m2_ads
+shot l1_launch
+shot l2_after_enter
