@@ -40,6 +40,11 @@ html,body{height:100%;overflow:hidden;font-family:system-ui,Tahoma,sans-serif;ba
 #tap{position:fixed;z-index:9;top:0;left:0;right:0;bottom:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.5);color:#fff;font-size:20px}
 #ad{position:fixed;top:0;left:0;right:0;bottom:0;z-index:5;display:none;background:#000;align-items:center;justify-content:center}
 #ad img,#ad video{width:100%;height:100%;object-fit:contain}
+#ad .slide{position:absolute;top:0;left:0;opacity:0;transition:opacity .7s ease}
+#ad .slide.on{opacity:1}
+#adDots{position:fixed;z-index:6;left:50%;top:10px;transform:translateX(-50%);display:flex;gap:6px}
+#adDots i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.4);transition:all .3s}
+#adDots i.on{background:#fff;width:22px;border-radius:6px}
 #ad.cover img,#ad.cover video{object-fit:cover}
 #adText{position:fixed;z-index:6;left:50%;bottom:6%;transform:translateX(-50%);display:none;color:#fff;font-size:20px;font-weight:bold;text-align:center;background:rgba(6,16,28,.6);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:10px 22px;max-width:90%}
 #cts{position:fixed;z-index:7;top:0;bottom:0;right:0;width:26vw;min-width:190px;display:none;flex-direction:column;justify-content:center;padding:2vh 1.6vw;box-sizing:border-box;direction:rtl}
@@ -105,7 +110,7 @@ function radio(){ if(AD_MODE){ tap.textContent='اضغط لتشغيل الصوت
 function tryInit(){ if(!(apiReady&&cfgReady)||player) return;
   player=new YT.Player('yt',{videoId:VID,playerVars:{autoplay:1,controls:0,loop:1,playlist:VID,modestbranding:1,playsinline:1,rel:0,fs:0,iv_load_policy:3},
     events:{
-      onReady:function(e){ try{e.target.unMute();e.target.setVolume(100);e.target.playVideo();}catch(x){} },
+      onReady:function(e){ try{e.target.unMute();e.target.setVolume(100); if(window.__adVid)e.target.pauseVideo(); else e.target.playVideo();}catch(x){} },
       onStateChange:function(e){ if(e.data==1){started=true;tap.style.display='none';} },
       onError:function(){ if(!started){ try{player.destroy();}catch(x){} radio(); } }
     }});
@@ -147,27 +152,42 @@ function showContacts(list){ var box=document.getElementById('cts'), html='', n=
 }
 
 // ad mode: the same screen shows an image/video advert instead of the recitation
-function showAd(ad){ var box=document.getElementById('ad'), u=ad.src||'';
-  var isV=(ad.type==='video')||/\.(mp4|webm|mov|m4v|3gp)(\?|$)/i.test(u);
-  if(isV){ box.innerHTML='<video src="'+u+'" autoplay loop playsinline></video>';
-    var v=box.querySelector('video'); var p=v.play(); if(p&&p.catch)p.catch(function(){ v.muted=true; v.play().catch(function(){}); tap.textContent='اضغط لتشغيل الصوت 🔊'; tap.style.display='flex'; });
-    tap.onclick=function(){ tap.style.display='none'; v.muted=false; v.play().catch(function(){}); };
-  } else { box.innerHTML='<img src="'+u+'">';
-    if(ad.audio && ytId(ad.audio)){ AD_YT=ytId(ad.audio); tap.textContent="اضغط لتشغيل الصوت 🔊"; }
-    else if(ad.audio){ a.src=ad.audio; a.loop=true; var pa=a.play(); if(pa&&pa.catch)pa.catch(function(){ tap.textContent='اضغط لتشغيل الصوت 🔊'; tap.style.display='flex'; });
-      tap.onclick=function(){ tap.style.display='none'; a.play().catch(function(){}); }; }
-  }
+// one or more adverts: images change every SEC seconds, a video plays to its end, then the next one
+function showAd(ad,list,sec){ var box=document.getElementById('ad'), T=document.getElementById('adText');
+  list=(list&&list.length)?list:[ad]; sec=Math.max(3,+sec||8);
+  var hasVid=false; list.forEach(function(x){ x.v=(x.type==='video')||/\.(mp4|webm|mov|m4v|3gp)(\?|$)/i.test(x.src||''); if(x.v)hasVid=true; });
+  // background sound (from the first ad) goes with the pictures; a video uses its own sound
+  var bgYT=false; if(ad.audio && ytId(ad.audio)){ AD_YT=ytId(ad.audio); bgYT=true; tap.textContent="اضغط لتشغيل الصوت 🔊"; }
+  else if(ad.audio){ a.src=ad.audio; a.loop=true; }
+  function bg(on){ try{ if(bgYT){ if(player&&player.pauseVideo){ on?player.playVideo():player.pauseVideo(); } }
+    else if(ad.audio){ if(on){ var pa=a.play(); if(pa&&pa.catch)pa.catch(function(){ tap.textContent='اضغط لتشغيل الصوت 🔊'; tap.style.display='flex'; tap.onclick=function(){ tap.style.display='none'; a.play().catch(function(){}); }; }); } else a.pause(); } }catch(e){} }
+  window.__adBg=bg;
   if(ad.fit!=='contain') box.classList.add('cover');
-  box.style.display='flex';
-  if(ad.text){ var t=document.getElementById('adText'); t.textContent=ad.text; t.style.display='block'; }
+  box.style.display='flex'; box.style.position='fixed';
   var c=document.querySelector('.card'); if(c)c.style.display='none';
+  var dots=null; if(list.length>1){ dots=document.createElement('div'); dots.id='adDots'; dots.innerHTML=list.map(function(){return '<i></i>'}).join(''); document.body.appendChild(dots); }
+  var i=-1, timer=null, cur=null, unmuted=false;
+  function next(){ clearTimeout(timer); i=(i+1)%list.length; var x=list[i], el;
+    if(x.v){ el=document.createElement('video'); el.src=x.src; el.autoplay=true; el.setAttribute('playsinline',''); el.loop=(list.length===1); el.muted=false; }
+    else { el=document.createElement('img'); el.src=x.src; }
+    el.className='slide'; box.appendChild(el);
+    requestAnimationFrame(function(){ el.classList.add('on'); });
+    var old=cur; cur=el; if(old){ setTimeout(function(){ try{ if(old.pause)old.pause(); old.remove(); }catch(e){} },700); }
+    if(x.text){ T.textContent=x.text; T.style.display='block'; } else T.style.display='none';
+    if(dots){ [].forEach.call(dots.children,function(d,k){ d.className=k===i?'on':''; }); }
+    window.__adVid=x.v;
+    if(x.v){ bg(false); var pv=el.play(); if(pv&&pv.catch)pv.catch(function(){ el.muted=true; el.play().catch(function(){}); tap.textContent='اضغط لتشغيل الصوت 🔊'; tap.style.display='flex'; tap.onclick=function(){ tap.style.display='none'; unmuted=true; el.muted=false; el.play().catch(function(){}); }; });
+      if(list.length>1){ el.onended=next; el.onerror=function(){ timer=setTimeout(next,1500); }; timer=setTimeout(next,180000); } }
+    else { if(i===0||list[(i-1+list.length)%list.length].v) bg(true); if(list.length>1) timer=setTimeout(next,sec*1000); }
+  }
+  next();
 }
 // hide the Quran scene until quran.json says which mode (no flash of the Quran screen before the ad)
 document.body.style.visibility='hidden';
 function reveal(){ document.body.style.visibility='visible'; }
 setTimeout(reveal,6000);
 fetch('quran.json?t='+Date.now()).then(function(r){return r.json()}).then(function(c){ setTimeout(reveal,50);
-  if(c.mode==='ad'&&c.ad&&c.ad.src){ AD_MODE=true; showAd(c.ad); showContacts(c.contacts); if(AD_YT){ VID=AD_YT; return 'adyt'; } return 'ad'; }
+  if(c.mode==='ad'&&c.ad&&c.ad.src){ AD_MODE=true; showAd(c.ad,c.ads,c.adSec); showContacts(c.contacts); if(AD_YT){ VID=AD_YT; return 'adyt'; } return 'ad'; }
   if(c.v)VID=c.v; if(c.name){NAME=c.name;now.textContent="القارئ: "+c.name;} if(c.bg)setBg(c.bg);
 }).catch(function(){ reveal(); }).then(function(m){ if(m==='ad')return; cfgReady=true;
   var s2=document.createElement('script'); s2.src="https://www.youtube.com/iframe_api"; document.body.appendChild(s2); tryInit(); });

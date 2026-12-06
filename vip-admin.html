@@ -216,16 +216,20 @@ button.g{background:var(--green)}button.r{background:var(--red)}button.o{backgro
   <p class="hint">الشاشة اللي تطلع عند فتح التطبيق ومن «الإعلانات»: صورة أو فيديو من المعرض. يطبّق فوراً بدون تحديث تطبيق.</p>
   <span style="display:none"><input type="radio" name="qMode" id="qModeQ" value="quran"><input type="radio" name="qMode" id="qModeA" value="ad" checked></span>
   <div id="adBox" style="margin-top:8px">
-    <label>ملف الإعلان (صورة أو فيديو من المعرض — حد أقصى 40 ميگا)</label>
-    <p><input type="file" id="adFile" accept="image/*,video/*"> <button onclick="uploadAd()">⬆️ رفع الإعلان</button></p>
-    <label>أو الصق رابط صورة/فيديو مباشر</label><input id="adSrc" placeholder="https://… (jpg / png / mp4)">
+    <h3>🖼️ الإعلانات (تتبدّل وحدة ورا الثانية)</h3>
+    <p class="hint">ضيف أكثر من إعلان: الصور تتبدّل كل كم ثانية، والفيديو يكمل لآخره وبعدين يطلع اللي بعده. رتّبهم بالأسهم.</p>
+    <div id="adList"></div>
+    <label>➕ إضافة إعلان: اختر صورة أو فيديو من المعرض (حد أقصى 40 ميگا) — تكدر تختار أكثر من ملف</label>
+    <p><input type="file" id="adFile" accept="image/*,video/*" multiple> <button onclick="uploadAd()">⬆️ رفع وإضافة</button></p>
+    <label>أو الصق رابط صورة/فيديو مباشر</label>
+    <p><input id="adSrc" placeholder="https://… (jpg / png / mp4)" style="width:70%"> <button onclick="addAdLink()">➕ إضافة الرابط</button></p>
+    <label>⏱️ مدة عرض كل صورة (ثواني)</label><input id="adSec" type="number" min="3" max="120" value="8" style="width:90px">
     <label>🎵 صوت مع الصورة (اختياري): الصق رابط يوتيوب، أو ارفع mp3 / m4a (حد أقصى 15 ميگا)</label>
     <p><input type="file" id="adAudFile" accept="audio/*"> <button onclick="uploadAdAudio()">⬆️ رفع الصوت</button> <button onclick="$('adAud').value='';toast('انشال الصوت — اضغط حفظ ونشر')">✖ بدون صوت</button></p>
     <input id="adAud" placeholder="رابط يوتيوب (https://youtu.be/...) أو رابط mp3">
     <p class="hint">الصوت يشتغل ويعيد نفسه مع الصورة فقط (الفيديو يستخدم صوته). </p>
     <label><input type="checkbox" id="adCover" checked> ملء الشاشة بالكامل (ممكن يقص شوية من الأطراف — خلّي الكلام المهم بالنص)</label>
-    <label>نص تحت الإعلان (اختياري)</label><input id="adText" placeholder="مثلاً: عرض خاص — خصم 5,000 دينار">
-    <div id="adPrev" style="margin-top:8px;max-width:320px"></div>
+    <input id="adText" type="hidden"><div id="adPrev" style="display:none"></div>
     <h3 style="margin-top:14px">📞 أزرار التواصل بجنب الإعلان</h3>
     <p class="hint">تطلع ثابتة على يمين شاشة الإعلان ومتحرّكة، والإعلان ياخذ المساحة الباقية بدون ما يتداخل وياها. فعّل اللي تريده، واكتب الرقم أو الرابط — لما المشترك يضغط يفتحله الاتصال أو الواتساب أو الصفحة.</p>
     <div id="ctRows"></div>
@@ -436,7 +440,7 @@ function renderShop(){$('st').value=shop.title||'';$('sc').value=(shop.cats||[])
 function saveShopSettings(){shop.title=$('st').value.trim()||'المتجر';shop.cats=$('sc').value.split('\n').map(x=>x.trim()).filter(Boolean);shop.delivery=$('sd').value.trim();shop.wa=$('sw').value.trim();shop.note=$('sn').value.trim();dirty=true;renderShop();toast('تمام — لا تنسى تنشر')}
 let pendingImg=null;
 $('pf').onchange=async e=>{const f=e.target.files[0];if(!f)return;const img=new Image();img.src=URL.createObjectURL(f);try{await img.decode()}catch(er){pendingImg=null;return fail('ما گدرنا نقرأ الصورة، جرّب صورة JPG أو PNG')}const m=900,s=Math.min(1,m/Math.max(img.width,img.height));const cv=document.createElement('canvas');cv.width=Math.round(img.width*s);cv.height=Math.round(img.height*s);const x=cv.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,cv.width,cv.height);x.drawImage(img,0,0,cv.width,cv.height);pendingImg=cv.toDataURL('image/jpeg',.85);$('pv').src=pendingImg;$('pv').style.display='block'};
-$('adSrc').oninput=adPreview;
+
 $('pg').oninput=()=>{if($('pg').value.trim()){pendingImg=null;$('pv').src=$('pg').value.trim();$('pv').style.display='block'}};
 function clearProd(){['pn','pp','po','pg','pd'].forEach(i=>$(i).value='');$('pf').value='';$('px').checked=false;$('pi').value=-1;pendingImg=null;$('pv').style.display='none'}
 function editProd(i){const p=shop.products[i];$('pn').value=p.n;$('pc').value=p.cat;$('pp').value=p.price;$('po').value=p.old||'';$('pg').value=p.img||'';$('pd').value=p.d||'';$('px').checked=!!p.out;$('pi').value=i;pendingImg=null;$('pv').src=p.img;$('pv').style.display=p.img?'block':'none';scrollTo({top:0,behavior:'smooth'})}
@@ -615,7 +619,17 @@ async function cancelForce(){try{
 // ---- شاشة القرآن: القارئ ----
 function ytId(u){if(!u)return'';u=u.trim();var m=u.match(/(?:v=|youtu\.be\/|\/embed\/|\/shorts\/|\/live\/)([\w-]{11})/);if(m)return m[1];if(/^[\w-]{11}$/.test(u))return u;return'';}
 let qSha=null;
-let qAdPath='',qAudPath='';
+let qAdPath='',qAudPath='',ADS=[],ADS0=[];
+function renderAds(){const L=$('adList');if(!ADS.length){L.innerHTML='<p class="hint">⚠️ ما كو إعلانات بعد — ضيف صورة أو فيديو.</p>';return}
+  L.innerHTML=ADS.map((x,i)=>`<div style="display:flex;gap:8px;align-items:center;background:#0f1d3d;border:1px solid #334155;border-radius:8px;padding:6px;margin:6px 0">
+   <b style="min-width:22px">${i+1}</b>
+   ${x.type==='video'?`<video src="${esc(x.src)}" muted style="width:110px;height:62px;object-fit:cover;border-radius:6px;background:#000"></video>`:`<img src="${esc(x.src)}" style="width:110px;height:62px;object-fit:cover;border-radius:6px;background:#000">`}
+   <div style="flex:1;min-width:0"><div class="hint" style="margin:0 0 4px">${x.type==='video'?'🎬 فيديو':'🖼️ صورة'}</div>
+   <input placeholder="نص تحت هذا الإعلان (اختياري)" value="${esc(x.text||'')}" oninput="ADS[${i}].text=this.value" style="width:100%"></div>
+   <button onclick="moveAd(${i},-1)" ${i?'':'disabled'}>▲</button><button onclick="moveAd(${i},1)" ${i<ADS.length-1?'':'disabled'}>▼</button>
+   <button onclick="ADS.splice(${i},1);renderAds()" style="background:#7f1d1d">🗑</button></div>`).join('')}
+function moveAd(i,d){const j=i+d;if(j<0||j>=ADS.length)return;[ADS[i],ADS[j]]=[ADS[j],ADS[i]];renderAds()}
+function addAdLink(){const u=$('adSrc').value.trim();if(!/^https?:\/\//i.test(u))return toast('الصق رابط يبدي بـ https://');ADS.push({src:u,type:adType(u)});$('adSrc').value='';renderAds();toast('✅ انضاف — اضغط «حفظ ونشر»')}
 function adType(u){return /\.(mp4|webm|mov|m4v|3gp)(\?|$)/i.test(u||'')?'video':'image'}
 function adPreview(){const u=$('adSrc').value.trim();$('adPrev').innerHTML=!u?'':(adType(u)==='video'?'<video src="'+u+'" controls muted style="width:100%;border-radius:10px"></video>':'<img src="'+u+'" style="width:100%;border-radius:10px">')}
 
@@ -627,23 +641,23 @@ function fillContacts(list){const m={};(list||[]).forEach(c=>m[c.t]=c);
    <input id="ctV_${t}" dir="ltr" placeholder="${ph}" value="${esc(c.v||'')}" oninput="if(this.value.trim())$('ctOn_${t}').checked=true"></div>`}).join('')}
 function readContacts(){return CT_DEF.map(([t])=>{const v=$('ctV_'+t).value.trim(),l=$('ctL_'+t).value.trim();if(!v)return null;const o={t,v,on:$('ctOn_'+t).checked};if(l)o.label=l;return o}).filter(Boolean)}
 async function loadQuran(){fillContacts([]);try{const f=await ghp('quran.json','GET');if(f){qSha=f.sha;const q=JSON.parse(b64d(f.content));$('qName').value=q.name||'';$('qLink').value=q.v?('https://youtu.be/'+q.v):'';$('qBg').value=q.bg||'';
-  fillContacts(q.contacts);const ad=q.ad||{};$('adSrc').value=ad.src||'';$('adText').value=ad.text||'';qAdPath=ad.path||'';$('adAud').value=ad.audio||'';qAudPath=ad.audioPath||'';$('adCover').checked=ad.fit!=='contain';$('qModeA').checked=true;adPreview();
+  fillContacts(q.contacts);const ad=q.ad||{};ADS=(Array.isArray(q.ads)&&q.ads.length?q.ads:(ad.src?[{src:ad.src,type:ad.type,text:ad.text,path:ad.path}]:[])).map(x=>({src:x.src,type:x.type||adType(x.src),text:x.text||'',path:x.path||undefined}));ADS0=ADS.map(x=>x.path).filter(Boolean);$('adSec').value=q.adSec||8;renderAds();$('adAud').value=ad.audio||'';qAudPath=ad.audioPath||'';$('adCover').checked=ad.fit!=='contain';$('qModeA').checked=true;
   $('qState').textContent=q.mode==='ad'?'الحالي: 📢 إعلان':'⚠️ ما كو إعلان بعد — ارفع صورة/فيديو واضغط حفظ ونشر';}}catch(e){$('qState').textContent='ما كو ملف بعد — احفظ لإنشائه'}}
 async function uploadBg(){try{const vf=$('qBgFile').files[0];if(!vf)return toast('اختر ملف فيديو أول');toast('⏳ رفع فيديو المنظر… لا تسكّر الصفحة');const url=await bunnyUpload(vf,'quran-bg');$('qBg').value=url;toast('✅ انرفع — اضغط حفظ ونشر')}catch(e){toast('فشل الرفع: '+e.message.slice(0,80))}}
 function fileB64(file){return new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(String(r.result).split(',')[1]);r.onerror=()=>no(new Error('تعذّر قراءة الملف'));r.readAsDataURL(file)})}
 async function uploadAd(){try{
-  const f=$('adFile').files[0]; if(!f)return toast('اختر صورة أو فيديو من المعرض أول');
-  if(!/^(image|video)\//.test(f.type))return toast('الملف لازم يكون صورة أو فيديو');
-  if(f.size>40*1024*1024)return toast('الملف أكبر من 40 ميگا — صغّره أو قصّه');
-  const ext=(f.name.split('.').pop()||(f.type.startsWith('video')?'mp4':'jpg')).toLowerCase().replace(/[^a-z0-9]/g,'')||'bin';
-  const path='ads/ad-'+Date.now()+'.'+ext;
-  toast('⏳ رفع الإعلان ('+Math.round(f.size/1024/1024*10)/10+' ميگا)… لا تسكّر الصفحة');
-  const b=await fileB64(f);
-  await ghp(path,'PUT',{message:'ad: upload '+path,content:b,branch:'main'});
-  $('adSrc').value='https://ali1990132-ctrl.github.io/ASLive-new/'+path; $('adSrc').dataset.path=path;
-  $('qModeA').checked=true;
+  const fs=[...$('adFile').files]; if(!fs.length)return toast('اختر صورة أو فيديو أول');
+  for(let k=0;k<fs.length;k++){const f=fs[k];
+    if(!/^(image|video)\//.test(f.type)){toast('تخطّيت '+f.name+' — مو صورة/فيديو');continue}
+    if(f.size>40*1024*1024){toast('تخطّيت '+f.name+' — أكبر من 40 ميگا');continue}
+    const ext=(f.name.split('.').pop()||(f.type.startsWith('video')?'mp4':'jpg')).toLowerCase().replace(/[^a-z0-9]/g,'')||'bin';
+    const path='ads/ad-'+Date.now()+'-'+k+'.'+ext;
+    toast('⏳ رفع '+(k+1)+'/'+fs.length+' ('+Math.round(f.size/1024/1024*10)/10+' ميگا)… لا تسكّر الصفحة');
+    await ghp(path,'PUT',{message:'ad: upload '+path,content:await fileB64(f),branch:'main'});
+    ADS.push({src:'https://ali1990132-ctrl.github.io/ASLive-new/'+path,type:f.type.startsWith('video')?'video':'image',path});renderAds();}
+  $('adFile').value='';
   toast('✅ انرفع — اضغط «حفظ ونشر» (يطلع بالتطبيق خلال دقيقة تقريباً)');
-  setTimeout(adPreview,60000);
+  setTimeout(renderAds,60000);
 }catch(e){toast('فشل الرفع: '+e.message.slice(0,80))}}
 async function uploadAdAudio(){try{
   const f=$('adAudFile').files[0]; if(!f)return toast('اختر مقطع صوت أول');
@@ -662,17 +676,22 @@ async function saveQuran(){try{
   const bg=$('qBg').value.trim(); if(bg)obj.bg=bg;
   const mode='ad'; obj.mode=mode;
   const cts=readContacts(); if(cts.length)obj.contacts=cts;
-  const src=$('adSrc').value.trim(), newPath=$('adSrc').dataset.path||(src.includes('/ASLive-new/ads/')?qAdPath:'');
-  if(mode==='ad'&&!src)return toast('ارفع صورة/فيديو للإعلان أو الصق رابط أول');
+  if(!ADS.length)return toast('ضيف إعلان واحد على الأقل (صورة أو فيديو)');
+  const fit=$('adCover').checked?'cover':'contain', sec=Math.max(3,Math.min(120,parseInt($('adSec').value)||8));
   const aud=$('adAud').value.trim(), newAud=$('adAud').dataset.path||(aud.includes('/ASLive-new/ads/')?qAudPath:'');
-  if(src)obj.ad={src:src,type:adType(src),text:$('adText').value.trim(),path:newPath||undefined,audio:aud||undefined,audioPath:newAud||undefined,fit:$('adCover').checked?'cover':'contain'};
+  const ads=ADS.map(x=>({src:x.src,type:x.type||adType(x.src),text:(x.text||'').trim()||undefined,path:x.path||undefined,fit}));
+  obj.ads=ads; obj.adSec=sec;
+  // "ad" = first one (older app/page versions read only this)
+  obj.ad={src:ads[0].src,type:ads[0].type,text:ads[0].text,path:ads[0].path,audio:aud||undefined,audioPath:newAud||undefined,fit};
   const f=await ghp('quran.json','GET');if(f)qSha=f.sha;
   const r=await ghp('quran.json','PUT',{message:'quran: screen '+mode,content:b64e(JSON.stringify(obj)),sha:qSha||undefined,branch:'main'});qSha=r.content.sha;
   // remove the previous uploaded ad file so the repo doesn't fill up
-  if(qAdPath&&qAdPath!==newPath){try{const o=await ghp(qAdPath,'GET');if(o&&o.sha)await ghp(qAdPath,'DELETE',{message:'ad: remove old '+qAdPath,sha:o.sha,branch:'main'})}catch(x){}}
+  const keep=new Set(ads.map(x=>x.path).filter(Boolean));
+  for(const op of ADS0){if(keep.has(op))continue;try{const o=await ghp(op,'GET');if(o&&o.sha)await ghp(op,'DELETE',{message:'ad: remove old '+op,sha:o.sha,branch:'main'})}catch(x){}}
+  ADS0=[...keep];
   if(qAudPath&&qAudPath!==newAud){try{const o=await ghp(qAudPath,'GET');if(o&&o.sha)await ghp(qAudPath,'DELETE',{message:'ad: remove old '+qAudPath,sha:o.sha,branch:'main'})}catch(x){}}
-  qAdPath=newPath||''; qAudPath=newAud||''; delete $('adSrc').dataset.path; delete $('adAud').dataset.path;
-  $('qState').textContent='✅ الحالي: 📢 إعلان';
+  qAudPath=newAud||''; delete $('adAud').dataset.path;
+  $('qState').textContent='✅ الحالي: 📢 '+ads.length+' إعلان';
   toast('✅ انحفظ — يطبّق عند فتح الشاشة')}catch(e){toast('فشل: '+e.message.slice(0,80))}}
 
 // ---- محتوى السيرفر → VIP ----
