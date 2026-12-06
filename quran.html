@@ -153,9 +153,13 @@ function showAd(ad){ var box=document.getElementById('ad'), u=ad.src||'';
   if(ad.text){ var t=document.getElementById('adText'); t.textContent=ad.text; t.style.display='block'; }
   var c=document.querySelector('.card'); if(c)c.style.display='none';
 }
-fetch('quran.json?t='+Date.now()).then(function(r){return r.json()}).then(function(c){
+// hide the Quran scene until quran.json says which mode (no flash of the Quran screen before the ad)
+document.body.style.visibility='hidden';
+function reveal(){ document.body.style.visibility='visible'; }
+setTimeout(reveal,6000);
+fetch('quran.json?t='+Date.now()).then(function(r){return r.json()}).then(function(c){ setTimeout(reveal,50);
   if(c.mode==='ad'&&c.ad&&c.ad.src){ AD_MODE=true; showAd(c.ad); showContacts(c.contacts); if(AD_YT){ VID=AD_YT; return 'adyt'; } return 'ad'; }
   if(c.v)VID=c.v; if(c.name){NAME=c.name;now.textContent="القارئ: "+c.name;} if(c.bg)setBg(c.bg);
-}).catch(function(){}).then(function(m){ if(m==='ad')return; cfgReady=true;
+}).catch(function(){ reveal(); }).then(function(m){ if(m==='ad')return; cfgReady=true;
   var s2=document.createElement('script'); s2.src="https://www.youtube.com/iframe_api"; document.body.appendChild(s2); tryInit(); });
 </script></body></html>
