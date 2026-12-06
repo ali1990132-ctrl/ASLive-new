@@ -1,6 +1,5 @@
 <?xml version='1.0' encoding='utf-8' standalone='yes' ?>
 <map>
-    <string name="host_force_seen">t1</string>
     <string name="control">{ &quot;sections&quot;: {  &quot;matches&quot;: true,  &quot;party&quot;: true,  &quot;social&quot;: true,  &quot;shop&quot;: true,  &quot;games&quot;: true,  &quot;pray&quot;: true,  &quot;req&quot;: true,  &quot;kids&quot;: true,  &quot;quran_home&quot;: true }, &quot;emergency&quot;: {  &quot;on&quot;: false,  &quot;title&quot;: &quot;⚠️ تنبيه مهم&quot;,  &quot;text&quot;: &quot;&quot;,  &quot;id&quot;: &quot;&quot; }, &quot;support_wa&quot;: &quot;07711608207&quot;, &quot;group_link&quot;: &quot;&quot;}</string>
 </map>
 
