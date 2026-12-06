@@ -1,2 +1,2 @@
-shot q1_adscreen
-shot q2_after_enter
+shot d1_dialog
+shot d2_after
