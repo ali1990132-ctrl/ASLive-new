@@ -54,18 +54,28 @@ def scroll_down():
 def back(): sh("shell", "input", "keyevent", "4"); time.sleep(2)
 
 def main():
+    import json, html
     sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
     time.sleep(12)
     sh("root"); time.sleep(3)
-    sh("shell", "am", "start", "-n", PKG + "/com.mbm_soft.maxshowtv.ui.home.HomeActivity"); time.sleep(16)
-    tap("لاحقاً", 3); shot("q1_adscreen"); report("q1_adscreen")
-    if tap("دخول للتطبيق", 3):
-        shot("q2_after_enter"); report("q2_after_enter")
-    for _ in range(5):
-        if find("تحديث المحتوى", exact=True): break
-        sh("shell", "input", "swipe", "260", "900", "260", "300", "500"); time.sleep(1.5)
-    if tap("تحديث المحتوى", 2, True):
-        shot("d1_dialog"); report("d1_dialog")
+    sh("shell", "am", "force-stop", PKG); time.sleep(2)
+    ctl = {"sections": {}, "hosts": ["http://test-a.example:8080", "test-b.example:80"], "force_host": "http://moved.example:2095", "force_id": "t1"}
+    xml = "<?xml version='1.0' encoding='utf-8' standalone='yes' ?>\n<map>\n<string name=\"control\">" + html.escape(json.dumps(ctl)) + "</string>\n</map>\n"
+    p = os.path.join(OUT, "kx_pay.xml"); open(p, "w").write(xml)
+    sh("push", p, "/data/local/tmp/kx_pay.xml")
+    d = "/data/data/" + PKG + "/shared_prefs"
+    uid = sh("shell", "stat", "-c", "%u", "/data/data/" + PKG).strip()
+    sh("shell", "mkdir", "-p", d)
+    sh("shell", "cp", "/data/local/tmp/kx_pay.xml", d + "/kx_pay.xml")
+    sh("shell", "chown", uid + ":" + uid, d + "/kx_pay.xml")
+    sh("shell", "chmod", "660", d + "/kx_pay.xml")
+    sh("logcat", "-c")
+    sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1"); time.sleep(10)
+    shot("s1_login"); report("s1_login")
+    sh("shell", "am", "start", "-n", PKG + "/com.mbm_soft.maxshowtv.ui.home.HomeActivity"); time.sleep(14)
+    tap("لاحقاً", 2); tap("دخول للتطبيق", 2); time.sleep(2); shot("s2_home"); report("s2_home")
+    with open(os.path.join(OUT, "log_kx.txt"), "w") as f: f.write(sh("logcat", "-d", "-s", "KX:*"))
+    with open(os.path.join(OUT, "prefs_after.xml"), "w") as f: f.write(sh("shell", "cat", d + "/kx_pay.xml") + "\n----\n" + sh("shell", "ls", d))
     with open(os.path.join(OUT, "crash.txt"), "w") as f: f.write(sh("logcat", "-d", "-b", "crash"))
 
 try:
