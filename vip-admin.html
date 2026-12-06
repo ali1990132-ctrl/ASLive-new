@@ -618,7 +618,7 @@ let qAdPath='',qAudPath='';
 function adType(u){return /\.(mp4|webm|mov|m4v|3gp)(\?|$)/i.test(u||'')?'video':'image'}
 function adPreview(){const u=$('adSrc').value.trim();$('adPrev').innerHTML=!u?'':(adType(u)==='video'?'<video src="'+u+'" controls muted style="width:100%;border-radius:10px"></video>':'<img src="'+u+'" style="width:100%;border-radius:10px">')}
 
-const CT_DEF=[['phone','اتصال هاتفي','رقم الهاتف — 0771…'],['wa','واتساب','رقم الواتساب — 0771… أو رابط wa.me'],['fb','صفحة فيسبوك','رابط صفحة الفيسبوك'],['ig','صفحة إنستغرام','رابط صفحة الإنستغرام'],['web','زيارة الموقع الإلكتروني','رابط الموقع']];
+const CT_DEF=[['phone','اتصال هاتفي','رقم الهاتف — 0771…'],['wa','واتساب','رقم الواتساب — 0771… أو رابط wa.me'],['fb','صفحة فيسبوك','رابط صفحة الفيسبوك'],['ig','صفحة إنستغرام','رابط صفحة الإنستغرام'],['tt','تيك توك','رابط حساب التيك توك'],['yt','قناة يوتيوب','رابط قناة اليوتيوب'],['web','زيارة الموقع الإلكتروني','رابط الموقع']];
 function fillContacts(list){const m={};(list||[]).forEach(c=>m[c.t]=c);
   $('ctRows').innerHTML=CT_DEF.map(([t,lbl,ph])=>{const c=m[t]||{};return `<div style="background:#0f1d3d;border:1px solid #334155;border-radius:8px;padding:8px;margin:6px 0">
    <label><input type="checkbox" id="ctOn_${t}" ${c.v&&c.on!==false?'checked':''}> ${lbl}</label>
