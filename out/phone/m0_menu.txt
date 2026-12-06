@@ -1,0 +1,13 @@
+TextView [114,405,410,477] - يمكنكم الاعلان
+LinearLayout [71,493,454,632] C 
+TextView [198,530,422,595] - حسابي
+LinearLayout [71,632,454,771] C 
+TextView [198,669,422,734] - اشتراك VIP
+LinearLayout [71,771,454,910] C 
+TextView [198,808,422,873] - Live
+LinearLayout [71,910,454,914] C 
+TextView [1773,26,2132,126] C انعكاس الشاشة
+FrameLayout [2132,26,2232,126] C 
+TextView [2132,26,2232,126] - 🔔
+TextView [2185,26,2232,73] - 5
+TextView [2068,985,2274,1080] - 📢 أخبار

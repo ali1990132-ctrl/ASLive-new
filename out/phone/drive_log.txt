@@ -1,5 +1,4 @@
 NOT FOUND: لاحقاً
-shot k0_home
-shot k1_account
-NOT FOUND: قفل الأطفال
-shot k4_party
+shot m0_menu
+shot m1_menu
+shot m2_ads
