@@ -58,13 +58,14 @@ def main():
     time.sleep(12)
     sh("root"); time.sleep(3)
     sh("shell", "am", "start", "-n", PKG + "/com.mbm_soft.maxshowtv.ui.home.HomeActivity"); time.sleep(16)
-    tap("لاحقاً", 3); tap("دخول للتطبيق", 3); time.sleep(1)
+    tap("لاحقاً", 3); shot("q1_adscreen"); report("q1_adscreen")
+    if tap("دخول للتطبيق", 3):
+        shot("q2_after_enter"); report("q2_after_enter")
     for _ in range(5):
         if find("تحديث المحتوى", exact=True): break
         sh("shell", "input", "swipe", "260", "900", "260", "300", "500"); time.sleep(1.5)
     if tap("تحديث المحتوى", 2, True):
         shot("d1_dialog"); report("d1_dialog")
-        if tap("تحديث", 1, True): shot("d2_after"); report("d2_after")
     with open(os.path.join(OUT, "crash.txt"), "w") as f: f.write(sh("logcat", "-d", "-b", "crash"))
 
 try:
