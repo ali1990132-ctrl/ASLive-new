@@ -152,6 +152,19 @@ button.g{background:var(--green)}button.r{background:var(--red)}button.o{backgro
   <p><button class="g" onclick="saveCtrl()">💾 حفظ الأقسام</button></p>
 </section>
 <section>
+  <h2>🌐 السيرفرات (الهوست)</h2>
+  <p class="hint">تحكّم بسيرفرات التطبيق بدون تحديث نسخة. القائمة: سطر لكل سيرفر — الأول هو الأساسي، والباقي احتياط يجرّبهم التطبيق بالترتيب وقت تسجيل الدخول.</p>
+  <label>قائمة السيرفرات (بالترتيب)</label>
+  <textarea id="ctHosts" rows="6" dir="ltr" placeholder="http://host:port"></textarea>
+  <p><button class="g" onclick="saveHosts()">💾 حفظ القائمة</button></p>
+  <hr style="border-color:#243b5e;margin:12px 0">
+  <label>🚀 نقل كل المشتركين إلى سيرفر</label>
+  <p class="hint">كل الأجهزة تنتقل لهذا السيرفر أول ما تفتح التطبيق (مرة وحدة لكل نقل)، بنفس اسم المستخدم والرمز، والمحتوى يتحدّث تلقائياً. تأكد إن الحسابات موجودة على السيرفر الجديد قبل النقل.</p>
+  <input id="ctForce" dir="ltr" placeholder="http://newhost:port">
+  <p><button class="g" onclick="forceHost()">🚀 نقل الكل الآن</button> <button onclick="cancelForce()">✖ إلغاء النقل</button></p>
+  <p id="ctForceState" class="hint"></p>
+</section>
+<section>
   <h2>🚨 تنبيه الطوارئ</h2>
   <p class="hint">رسالة تطلع فوق كل شي لما يفتح الزبون التطبيق (مرة وحدة لكل رسالة). استخدمها وقت انقطاع أو إعلان مهم.</p>
   <label><input type="checkbox" id="emgOn"> مفعّل</label>
@@ -500,15 +513,43 @@ async function loadCtrl(){try{const f=await ghp('control.json','GET');if(f){ctSh
   const s=ctRaw.sections||{};
   $('secBoxes').innerHTML=Object.keys(SECS).map(k=>`<label style="background:#0f1d3d;border:1px solid #334155;border-radius:8px;padding:8px"><input type="checkbox" id="sec_${k}" ${s[k]!==false?'checked':''}> ${SECS[k]}</label>`).join('');
   const e=ctRaw.emergency||{};$('emgOn').checked=!!e.on;$('emgTitle').value=e.title||'⚠️ تنبيه مهم';$('emgText').value=e.text||'';
-  $('ctSupport').value=ctRaw.support_wa||'';$('ctGroup').value=ctRaw.group_link||'';}
+  $('ctSupport').value=ctRaw.support_wa||'';$('ctGroup').value=ctRaw.group_link||'';
+  $('ctHosts').value=(ctRaw.hosts&&ctRaw.hosts.length?ctRaw.hosts:DEF_HOSTS).join('\n');
+  $('ctForce').value=ctRaw.force_host||'';
+  $('ctForceState').textContent=ctRaw.force_host?('🚀 النقل الفعّال: '+ctRaw.force_host):'ما كو نقل فعّال';}
 async function saveCtrl(){try{
   const sections={};Object.keys(SECS).forEach(k=>{const el=$('sec_'+k);sections[k]=el?el.checked:true});
   const on=$('emgOn').checked,text=$('emgText').value.trim();
   const emergency={on,title:$('emgTitle').value.trim()||'⚠️ تنبيه مهم',text,id:(on&&text)?String(Date.now()):''};
-  const obj={sections,emergency,support_wa:$('ctSupport').value.trim(),group_link:$('ctGroup').value.trim()};
-  const f=await ghp('control.json','GET');if(f)ctSha=f.sha;
-  const r=await ghp('control.json','PUT',{message:'control: update',content:b64e(JSON.stringify(obj,null,1)),sha:ctSha||undefined,branch:'main'});ctSha=r.content.sha;ctRaw=obj;
+  const obj=Object.assign({},ctRaw,{sections,emergency,support_wa:$('ctSupport').value.trim(),group_link:$('ctGroup').value.trim()});
+  await putCtrl(obj,'control: update');
   toast('✅ انحفظ — يبيّن عند الزبون لما يفتح التطبيق')}catch(e){toast('فشل: '+e.message.slice(0,80))}}
+
+
+// ---- السيرفرات (الهوست) ----
+const DEF_HOSTS=['http://karaali.online:2052','http://8ksh1856.site:8080','http://renvioweb.online:8080','http://amlive.cc:80','http://ktvs.xyz:8080','http://ksr36104.online:80'];
+function normHost(h){h=(h||'').trim().replace(/\s/g,'');if(!h)return'';if(!/^https?:\/\//i.test(h))h='http://'+h;return h.replace(/\/+$/,'')}
+async function putCtrl(obj,msg){
+  const f=await ghp('control.json','GET');if(f){ctSha=f.sha;const cur=JSON.parse(b64d(f.content));obj=Object.assign({},cur,obj)}
+  const r=await ghp('control.json','PUT',{message:msg,content:b64e(JSON.stringify(obj,null,1)),sha:ctSha||undefined,branch:'main'});ctSha=r.content.sha;ctRaw=obj;return obj}
+async function saveHosts(){try{
+  const hosts=[...new Set($('ctHosts').value.split(/\n+/).map(normHost).filter(Boolean))];
+  if(!hosts.length)return toast('اكتب سيرفر واحد على الأقل');
+  await putCtrl(Object.assign({},ctRaw,{hosts}),'control: hosts');$('ctHosts').value=hosts.join('\n');
+  toast('✅ انحفظت القائمة ('+hosts.length+' سيرفر) — تطبّق لما يفتحون التطبيق')}catch(e){toast('فشل: '+e.message.slice(0,80))}}
+async function forceHost(){try{
+  const h=normHost($('ctForce').value); if(!h)return toast('اكتب السيرفر الجديد أول');
+  if(!confirm('نقل كل المشتركين إلى:\n'+h+'\n\nتأكدت إن الحسابات موجودة على هذا السيرفر؟'))return;
+  let hosts=[...new Set($('ctHosts').value.split(/\n+/).map(normHost).filter(Boolean))];
+  hosts=[h,...hosts.filter(x=>x!==h)];
+  await putCtrl(Object.assign({},ctRaw,{hosts,force_host:h,force_id:String(Date.now())}),'control: force host');
+  $('ctHosts').value=hosts.join('\n');$('ctForceState').textContent='🚀 النقل الفعّال: '+h;
+  toast('✅ بدأ النقل — كل جهاز ينتقل أول ما يفتح التطبيق')}catch(e){toast('فشل: '+e.message.slice(0,80))}}
+async function cancelForce(){try{
+  const o=Object.assign({},ctRaw);delete o.force_host;delete o.force_id;
+  const f=await ghp('control.json','GET');if(f)ctSha=f.sha;
+  const r=await ghp('control.json','PUT',{message:'control: cancel force host',content:b64e(JSON.stringify(o,null,1)),sha:ctSha||undefined,branch:'main'});ctSha=r.content.sha;ctRaw=o;
+  $('ctForce').value='';$('ctForceState').textContent='ما كو نقل فعّال';toast('✅ انلغى النقل (الأجهزة اللي انتقلت تبقى على السيرفر الجديد)')}catch(e){toast('فشل: '+e.message.slice(0,80))}}
 
 // ---- شاشة القرآن: القارئ ----
 function ytId(u){if(!u)return'';u=u.trim();var m=u.match(/(?:v=|youtu\.be\/|\/embed\/|\/shorts\/|\/live\/)([\w-]{11})/);if(m)return m[1];if(/^[\w-]{11}$/.test(u))return u;return'';}
