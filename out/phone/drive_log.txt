@@ -1,4 +1,5 @@
-dump fail no element found: line 1, column 0
+NOT FOUND: دخول للتطبيق
 NOT FOUND: لاحقاً
-shot l1_launch
-shot l2_after_enter
+shot c0_home
+shot c1_cast
+shot c2_system
