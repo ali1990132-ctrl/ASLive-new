@@ -59,7 +59,7 @@ def main():
     time.sleep(12)
     sh("root"); time.sleep(3)
     sh("shell", "am", "force-stop", PKG); time.sleep(2)
-    ctl = {"sections": {}, "hosts": ["http://test-a.example:8080", "test-b.example:80"], "force_host": "http://moved.example:2095", "force_id": "t1"}
+    ctl = {"sections": {}, "brand": {"name": "A&S PRO", "name_color": "#FFD400", "menu_bg": "#E6400010", "menu_text": "#FFD400", "menu_icon": "#FFD400", "bg_color": "#0E4D1E", "ticker_bg": "#EE004422", "ticker_label_bg": "#FFFF8800", "ticker_text": "#FFFFFFFF", "ticker_label": "📢 جديد", "enter_text": "ادخل الآن", "enter_color": "#FF0077FF", "logo": "https://raw.githubusercontent.com/ali1990132-ctrl/ASLive-new/main/ads/ad-1796519903906.png"}}
     xml = "<?xml version='1.0' encoding='utf-8' standalone='yes' ?>\n<map>\n<string name=\"control\">" + html.escape(json.dumps(ctl)) + "</string>\n</map>\n"
     p = os.path.join(OUT, "kx_pay.xml"); open(p, "w").write(xml)
     sh("push", p, "/data/local/tmp/kx_pay.xml")
@@ -73,7 +73,7 @@ def main():
     sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1"); time.sleep(10)
     shot("s1_login"); report("s1_login")
     sh("shell", "am", "start", "-n", PKG + "/com.mbm_soft.maxshowtv.ui.home.HomeActivity"); time.sleep(14)
-    tap("لاحقاً", 2); tap("دخول للتطبيق", 2); time.sleep(2); shot("s2_home"); report("s2_home")
+    tap("لاحقاً", 2); shot("s1b_ad"); tap("ادخل الآن", 2); tap("دخول للتطبيق", 2); time.sleep(4); shot("s2_home"); report("s2_home")
     with open(os.path.join(OUT, "log_kx.txt"), "w") as f: f.write(sh("logcat", "-d", "-s", "KX:*"))
     with open(os.path.join(OUT, "prefs_after.xml"), "w") as f: f.write(sh("shell", "cat", d + "/kx_pay.xml") + "\n----\n" + sh("shell", "ls", d))
     with open(os.path.join(OUT, "crash.txt"), "w") as f: f.write(sh("logcat", "-d", "-b", "crash"))
