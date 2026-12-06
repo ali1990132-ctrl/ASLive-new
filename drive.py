@@ -59,3 +59,8 @@ def main():
     tap("لاحقاً", 2); time.sleep(2); shot("e1_screen"); report("e1_screen")
     time.sleep(5); shot("e2_screen")
     with open(os.path.join(OUT, "crash.txt"), "w") as f: f.write(sh("logcat", "-d", "-b", "crash"))
+
+try:
+    main()
+except Exception:
+    traceback.print_exc()
