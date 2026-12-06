@@ -59,16 +59,12 @@ def main():
     sh("root"); time.sleep(3)
     sh("shell", "am", "start", "-n", PKG + "/com.mbm_soft.maxshowtv.ui.home.HomeActivity"); time.sleep(16)
     tap("لاحقاً", 2); tap("دخول للتطبيق", 3); time.sleep(4); tap("لاحقاً", 2)
-    shot("k0_home"); report("k0_home")
-    tap("حسابي", 4); time.sleep(3); shot("k1_account"); report("k1_account")
-    if tap("قفل الأطفال", 3):
-        time.sleep(2); shot("k2_kids"); W, H = size()
-        sh("shell", "input", "swipe", str(W//2), str(int(H*.8)), str(W//2), str(int(H*.2)), "600"); time.sleep(1.5)
-        shot("k3_kids_scrolled"); report("k3_kids_scrolled"); back()
-    for _ in range(3):
-        if find("مشاهدة سوا"): break
-        scroll_down()
-    if tap("مشاهدة سوا", 3): time.sleep(2); shot("k4_party"); report("k4_party"); back()
+    shot("m0_menu"); report("m0_menu")
+    for _ in range(5):
+        if find("الإعلانات", exact=True): break
+        sh("shell", "input", "swipe", "260", "900", "260", "300", "500"); time.sleep(1.5)
+    shot("m1_menu"); report("m1_menu")
+    if tap("الإعلانات", 3, True): time.sleep(6); shot("m2_ads"); report("m2_ads")
     with open(os.path.join(OUT, "crash.txt"), "w") as f: f.write(sh("logcat", "-d", "-b", "crash"))
 
 try:
