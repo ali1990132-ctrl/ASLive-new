@@ -172,6 +172,7 @@ button.g{background:var(--green)}button.r{background:var(--red)}button.o{backgro
   <div id="bColors4"></div>
   <h3>زر الدخول بشاشة الإعلان</h3>
   <label>نص الزر</label><input id="bEnterText" placeholder="دخول للتطبيق">
+  <label>مكان الزر</label><select id="bEnterSide"><option value="right">يمين (تحت أزرار التواصل)</option><option value="left">يسار</option></select>
   <div id="bColors5"></div>
   <p><button class="g" onclick="saveBrand()">💾 حفظ ونشر الشكل</button> <button onclick="resetBrand()">↩ رجوع للشكل الأصلي</button></p>
 </section>
@@ -566,7 +567,7 @@ function fillBrand(b){
   ['bColors1','bColors2','bColors3','bColors4','bColors5'].forEach(id=>$(id).innerHTML='');
   BRAND_COLORS.forEach(([box,k,lbl,def])=>{let v=(b[k]||'');let hex=v?('#'+v.replace('#','').slice(-6)):def;
     $(box).insertAdjacentHTML('beforeend',`<label style="display:flex;align-items:center;gap:8px;margin:6px 0"><input type="checkbox" id="bOn_${k}" ${v?'checked':''}> ${lbl} <input type="color" id="bC_${k}" value="${hex}" oninput="$('bOn_${k}').checked=true"></label>`)});
-  $('bLogo').value=b.logo||'';$('bName').value=b.name||'';$('bBg').value=b.bg||'';$('bTickLabel').value=b.ticker_label||'';$('bEnterText').value=b.enter_text||'';
+  $('bLogo').value=b.logo||'';$('bName').value=b.name||'';$('bBg').value=b.bg||'';$('bTickLabel').value=b.ticker_label||'';$('bEnterText').value=b.enter_text||'';$('bEnterSide').value=b.enter_side==='left'?'left':'right';
   if(b.menu_bg&&b.menu_bg.length===9){const a=Math.round(parseInt(b.menu_bg.slice(1,3),16)/2.55);$('bMenuA').value=a;$('bMenuAv').textContent=a}}
 async function brandUpload(fileId,fieldId,kind){try{
   const f=$(fileId).files[0];if(!f)return toast('اختر صورة أول');if(!/^image\//.test(f.type))return toast('الملف لازم يكون صورة');
@@ -576,7 +577,7 @@ async function brandUpload(fileId,fieldId,kind){try{
   $(fieldId).value='https://ali1990132-ctrl.github.io/ASLive-new/'+path;toast('✅ انرفعت — اضغط «حفظ ونشر الشكل»')}catch(e){toast('فشل الرفع: '+e.message.slice(0,80))}}
 async function saveBrand(){try{
   const b={};const put=(k,v)=>{v=(v||'').trim();if(v)b[k]=v};
-  put('logo',$('bLogo').value);put('name',$('bName').value);put('bg',$('bBg').value);put('ticker_label',$('bTickLabel').value);put('enter_text',$('bEnterText').value);
+  put('logo',$('bLogo').value);put('name',$('bName').value);put('bg',$('bBg').value);put('ticker_label',$('bTickLabel').value);put('enter_text',$('bEnterText').value);put('enter_side',$('bEnterSide').value);
   BRAND_COLORS.forEach(([,k])=>{if($('bOn_'+k).checked){let c=$('bC_'+k).value;
     if(k==='menu_bg'){const a=Math.round(+$('bMenuA').value*2.55).toString(16).padStart(2,'0');c='#'+a+c.slice(1)}
     b[k]=c}});

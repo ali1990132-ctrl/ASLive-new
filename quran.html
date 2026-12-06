@@ -130,7 +130,7 @@ function showContacts(list){ var box=document.getElementById('cts'), html='', n=
   (list||[]).forEach(function(c){ if(!c||c.on===false)return; var href=ctHref(c.t,c.v); if(!href||!CT_ICONS[c.t])return;
     html+='<a class="ct '+c.t+'" href="'+href.replace(/"/g,'&quot;')+'" tabindex="0" style="animation-delay:'+(n*0.35)+'s"><span class="ic">'+CT_ICONS[c.t]+'</span><span class="lb">'+(c.label||CT_LABEL[c.t]).replace(/</g,'&lt;')+'</span></a>'; n++; });
   if(!n)return false;
-  box.innerHTML=html; box.style.display='flex';
+  box.innerHTML=html; box.style.display='flex'; box.style.bottom='76px'; /* room for the native enter button under the column */
   // plain black stage behind the ad and the buttons (hide the Quran scene)
   document.body.style.background='#000'; ['scene','bg'].forEach(function(i){var e=document.getElementById(i); if(e)e.style.display='none';}); [].forEach.call(document.querySelectorAll('.firefly,.palm,.sun,.cloud,.hills'),function(e){e.style.display='none';});
   // the ad fills the whole screen; the buttons float on top of it
