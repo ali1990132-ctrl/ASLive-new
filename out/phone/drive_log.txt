@@ -1,5 +1,3 @@
-shot s1_login
-dump fail no element found: line 1, column 0
-dump fail no element found: line 1, column 0
-shot s1b_ad
-shot s2_home
+NOT FOUND: لاحقاً
+shot e1_screen
+shot e2_screen
