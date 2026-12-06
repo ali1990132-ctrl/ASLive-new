@@ -152,6 +152,30 @@ button.g{background:var(--green)}button.r{background:var(--red)}button.o{backgro
   <p><button class="g" onclick="saveCtrl()">💾 حفظ الأقسام</button></p>
 </section>
 <section>
+  <h2>🎨 الشكل والهوية</h2>
+  <p class="hint">غيّر شكل التطبيق للكل بدون تحديث نسخة (يحتاج نسخة 2.46 أو أحدث). أي خانة تخليها فاضية يبقى شكلها الأصلي. التغيير يبيّن لما يفتح المشترك التطبيق.</p>
+  <h3>الشعار والاسم (القائمة الجانبية)</h3>
+  <label>الشعار — ارفع صورة (PNG بخلفية شفافة أحسن) أو الصق رابط</label>
+  <p><input type="file" id="bLogoFile" accept="image/*"> <button onclick="brandUpload('bLogoFile','bLogo','logo')">⬆️ رفع الشعار</button></p>
+  <input id="bLogo" dir="ltr" placeholder="https://…png">
+  <label>الاسم تحت الشعار</label><input id="bName" placeholder="A&S Live">
+  <div id="bColors1"></div>
+  <h3>القائمة الجانبية</h3>
+  <div id="bColors2"></div>
+  <label>شفافية خلفية القائمة: <b id="bMenuAv">80</b>%</label><input type="range" id="bMenuA" min="0" max="100" value="80" oninput="$('bMenuAv').textContent=this.value">
+  <h3>خلفية التطبيق (كل الشاشات)</h3>
+  <p><input type="file" id="bBgFile" accept="image/*"> <button onclick="brandUpload('bBgFile','bBg','bg')">⬆️ رفع خلفية</button></p>
+  <input id="bBg" dir="ltr" placeholder="رابط صورة خلفية (1920×1080)">
+  <div id="bColors3"></div>
+  <h3>شريط الأخبار</h3>
+  <label>كلمة الشريط</label><input id="bTickLabel" placeholder="📢 أخبار">
+  <div id="bColors4"></div>
+  <h3>زر الدخول بشاشة الإعلان</h3>
+  <label>نص الزر</label><input id="bEnterText" placeholder="دخول للتطبيق">
+  <div id="bColors5"></div>
+  <p><button class="g" onclick="saveBrand()">💾 حفظ ونشر الشكل</button> <button onclick="resetBrand()">↩ رجوع للشكل الأصلي</button></p>
+</section>
+<section>
   <h2>🌐 السيرفرات (الهوست)</h2>
   <p class="hint">تحكّم بسيرفرات التطبيق بدون تحديث نسخة. القائمة: سطر لكل سيرفر — الأول هو الأساسي، والباقي احتياط يجرّبهم التطبيق بالترتيب وقت تسجيل الدخول.</p>
   <label>قائمة السيرفرات (بالترتيب)</label>
@@ -516,6 +540,7 @@ async function loadCtrl(){try{const f=await ghp('control.json','GET');if(f){ctSh
   $('ctSupport').value=ctRaw.support_wa||'';$('ctGroup').value=ctRaw.group_link||'';
   $('ctHosts').value=(ctRaw.hosts&&ctRaw.hosts.length?ctRaw.hosts:DEF_HOSTS).join('\n');
   $('ctForce').value=ctRaw.force_host||'';
+  fillBrand(ctRaw.brand||{});
   $('ctForceState').textContent=ctRaw.force_host?('🚀 النقل الفعّال: '+ctRaw.force_host):'ما كو نقل فعّال';}
 async function saveCtrl(){try{
   const sections={};Object.keys(SECS).forEach(k=>{const el=$('sec_'+k);sections[k]=el?el.checked:true});
@@ -525,6 +550,37 @@ async function saveCtrl(){try{
   await putCtrl(obj,'control: update');
   toast('✅ انحفظ — يبيّن عند الزبون لما يفتح التطبيق')}catch(e){toast('فشل: '+e.message.slice(0,80))}}
 
+
+
+// ---- الشكل والهوية ----
+const BRAND_COLORS=[
+ ['bColors1','name_color','لون الاسم','#22c7ff'],
+ ['bColors2','menu_bg','لون خلفية القائمة','#000000'],['bColors2','menu_text','لون كتابة القائمة','#ffffff'],['bColors2','menu_icon','لون أيقونات القائمة','#ffffff'],
+ ['bColors3','bg_color','لون خلفية (إذا ما كو صورة)','#07131f'],
+ ['bColors4','ticker_bg','لون الشريط','#0b1f55'],['bColors4','ticker_label_bg','لون خانة الكلمة','#e53935'],['bColors4','ticker_text','لون نص الأخبار','#ffe082'],
+ ['bColors5','enter_color','لون الزر','#ff3b3b']];
+function fillBrand(b){
+  ['bColors1','bColors2','bColors3','bColors4','bColors5'].forEach(id=>$(id).innerHTML='');
+  BRAND_COLORS.forEach(([box,k,lbl,def])=>{let v=(b[k]||'');let hex=v?('#'+v.replace('#','').slice(-6)):def;
+    $(box).insertAdjacentHTML('beforeend',`<label style="display:flex;align-items:center;gap:8px;margin:6px 0"><input type="checkbox" id="bOn_${k}" ${v?'checked':''}> ${lbl} <input type="color" id="bC_${k}" value="${hex}" oninput="$('bOn_${k}').checked=true"></label>`)});
+  $('bLogo').value=b.logo||'';$('bName').value=b.name||'';$('bBg').value=b.bg||'';$('bTickLabel').value=b.ticker_label||'';$('bEnterText').value=b.enter_text||'';
+  if(b.menu_bg&&b.menu_bg.length===9){const a=Math.round(parseInt(b.menu_bg.slice(1,3),16)/2.55);$('bMenuA').value=a;$('bMenuAv').textContent=a}}
+async function brandUpload(fileId,fieldId,kind){try{
+  const f=$(fileId).files[0];if(!f)return toast('اختر صورة أول');if(!/^image\//.test(f.type))return toast('الملف لازم يكون صورة');
+  if(f.size>8*1024*1024)return toast('الصورة أكبر من 8 ميگا');
+  const ext=(f.name.split('.').pop()||'png').toLowerCase().replace(/[^a-z0-9]/g,'')||'png',path='brand/'+kind+'-'+Date.now()+'.'+ext;
+  toast('⏳ رفع الصورة…');await ghp(path,'PUT',{message:'brand: '+path,content:await fileB64(f),branch:'main'});
+  $(fieldId).value='https://ali1990132-ctrl.github.io/ASLive-new/'+path;toast('✅ انرفعت — اضغط «حفظ ونشر الشكل»')}catch(e){toast('فشل الرفع: '+e.message.slice(0,80))}}
+async function saveBrand(){try{
+  const b={};const put=(k,v)=>{v=(v||'').trim();if(v)b[k]=v};
+  put('logo',$('bLogo').value);put('name',$('bName').value);put('bg',$('bBg').value);put('ticker_label',$('bTickLabel').value);put('enter_text',$('bEnterText').value);
+  BRAND_COLORS.forEach(([,k])=>{if($('bOn_'+k).checked){let c=$('bC_'+k).value;
+    if(k==='menu_bg'){const a=Math.round(+$('bMenuA').value*2.55).toString(16).padStart(2,'0');c='#'+a+c.slice(1)}
+    b[k]=c}});
+  await putCtrl(Object.assign({},ctRaw,{brand:b}),'control: brand');toast('✅ انحفظ الشكل — يبيّن لما يفتحون التطبيق')}catch(e){toast('فشل: '+e.message.slice(0,80))}}
+async function resetBrand(){try{if(!confirm('ترجع شكل التطبيق للأصلي؟'))return;
+  const o=Object.assign({},ctRaw);delete o.brand;const f=await ghp('control.json','GET');if(f)ctSha=f.sha;
+  const r=await ghp('control.json','PUT',{message:'control: reset brand',content:b64e(JSON.stringify(o,null,1)),sha:ctSha||undefined,branch:'main'});ctSha=r.content.sha;ctRaw=o;fillBrand({});toast('✅ رجع الشكل الأصلي')}catch(e){toast('فشل: '+e.message.slice(0,80))}}
 
 // ---- السيرفرات (الهوست) ----
 const DEF_HOSTS=['http://karaali.online:2052','http://8ksh1856.site:8080','http://renvioweb.online:8080','http://amlive.cc:80','http://ktvs.xyz:8080','http://ksr36104.online:80'];
