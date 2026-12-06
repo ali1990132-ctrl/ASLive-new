@@ -105,7 +105,7 @@ function showAd(ad){ var box=document.getElementById('ad'), u=ad.src||'';
     var v=box.querySelector('video'); var p=v.play(); if(p&&p.catch)p.catch(function(){ v.muted=true; v.play().catch(function(){}); tap.textContent='اضغط لتشغيل الصوت 🔊'; tap.style.display='flex'; });
     tap.onclick=function(){ tap.style.display='none'; v.muted=false; v.play().catch(function(){}); };
   } else { box.innerHTML='<img src="'+u+'">';
-    if(ad.audio && ytId(ad.audio)){ AD_YT=ytId(ad.audio); }
+    if(ad.audio && ytId(ad.audio)){ AD_YT=ytId(ad.audio); tap.textContent="اضغط لتشغيل الصوت 🔊"; }
     else if(ad.audio){ a.src=ad.audio; a.loop=true; var pa=a.play(); if(pa&&pa.catch)pa.catch(function(){ tap.textContent='اضغط لتشغيل الصوت 🔊'; tap.style.display='flex'; });
       tap.onclick=function(){ tap.style.display='none'; a.play().catch(function(){}); }; }
   }
