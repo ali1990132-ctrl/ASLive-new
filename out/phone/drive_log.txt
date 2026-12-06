@@ -1,3 +1,2 @@
-shot r1_menu
-shot r3_after_tap
-shot r4_after3s
+shot q1_adscreen
+shot q2_after_enter
