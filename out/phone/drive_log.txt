@@ -1,2 +1,5 @@
-shot e1_screen
-shot e2_screen
+NOT FOUND: لاحقاً
+shot k0_home
+shot k1_account
+NOT FOUND: قفل الأطفال
+shot k4_party
