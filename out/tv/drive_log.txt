@@ -1,8 +1,6 @@
 NOT FOUND: لاحقاً
 NOT FOUND: دخول للتطبيق
 NOT FOUND: لاحقاً
-shot k0_home
-NOT FOUND: حسابي
-shot k1_account
-NOT FOUND: قفل الأطفال
-NOT FOUND: مشاهدة سوا
+shot m0_menu
+shot m1_menu
+NOT FOUND: الإعلانات
