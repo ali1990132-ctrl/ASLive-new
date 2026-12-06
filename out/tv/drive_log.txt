@@ -1,3 +1,6 @@
 NOT FOUND: لاحقاً
-shot l1_launch
-shot l2_after_enter
+NOT FOUND: دخول للتطبيق
+NOT FOUND: لاحقاً
+shot c0_home
+NOT FOUND: انعكاس الشاشة
+NOT FOUND: عكس الشاشة من الموبايل
