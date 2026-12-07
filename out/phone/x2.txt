@@ -1,0 +1,3 @@
+TextView [503,403,1770,474] - A&S Live isn't responding
+Button [440,513,1833,639] C Close app
+Button [440,639,1833,765] C Wait

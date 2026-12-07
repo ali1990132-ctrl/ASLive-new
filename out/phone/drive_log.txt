@@ -1,5 +1,7 @@
-NOT FOUND: دخول للتطبيق
+shot x0
 NOT FOUND: لاحقاً
-shot c0_home
-shot c1_cast
-shot c2_system
+NOT FOUND: دخول للتطبيق
+shot x1
+NOT FOUND: لاحقاً
+shot x2
+shot x3
