@@ -55,7 +55,13 @@ def back(): sh("shell", "input", "keyevent", "4"); time.sleep(2)
 
 def main():
     sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
-    time.sleep(9); tap("دخول للتطبيق", 3); time.sleep(10); shot("x1"); time.sleep(1.5); shot("x2"); report("x2"); time.sleep(1); shot("x3")
+    t0=time.time()
+    while time.time()-t0<25:
+        if tap("دخول للتطبيق", 1): break
+        time.sleep(1)
+    for k in range(8):
+        time.sleep(2); shot("y%d" % k)
+    report("y7")
     with open(os.path.join(OUT, "crash.txt"), "w") as f: f.write(sh("logcat", "-d", "-b", "crash"))
 
 try:
