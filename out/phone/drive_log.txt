@@ -1,6 +1,5 @@
 shot x0
 NOT FOUND: لاحقاً
-NOT FOUND: دخول للتطبيق
 shot x1
 NOT FOUND: لاحقاً
 shot x2
