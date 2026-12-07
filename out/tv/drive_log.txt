@@ -1,6 +1,6 @@
+shot x0
 NOT FOUND: لاحقاً
-NOT FOUND: دخول للتطبيق
+shot x1
 NOT FOUND: لاحقاً
-shot c0_home
-NOT FOUND: انعكاس الشاشة
-NOT FOUND: عكس الشاشة من الموبايل
+shot x2
+shot x3
