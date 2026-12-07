@@ -1,6 +1,4 @@
 shot x0
-NOT FOUND: لاحقاً
 shot x1
-NOT FOUND: لاحقاً
 shot x2
 shot x3
