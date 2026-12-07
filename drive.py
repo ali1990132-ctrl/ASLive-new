@@ -62,7 +62,7 @@ def main():
     for k in range(8):
         time.sleep(2); shot("y%d" % k)
     report("y7")
-    with open(os.path.join(OUT, "log_expiry.txt"), "w") as f: f.write(sh("logcat", "-d", "-v", "brief", "*:W"))
+    with open(os.path.join(OUT, "log_expiry.txt"), "w") as f: f.write(sh("logcat", "-d", "-v", "brief", "kx_expiry:V", "*:S"))
     with open(os.path.join(OUT, "crash.txt"), "w") as f: f.write(sh("logcat", "-d", "-b", "crash"))
 
 try:
