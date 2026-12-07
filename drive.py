@@ -57,11 +57,10 @@ def main():
     sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
     time.sleep(12)
     sh("root"); time.sleep(3)
-    sh("shell", "am", "start", "-n", PKG + "/com.mbm_soft.maxshowtv.ui.home.HomeActivity"); time.sleep(16)
-    tap("لاحقاً", 2); tap("دخول للتطبيق", 3); time.sleep(4); tap("لاحقاً", 2)
-    shot("c0_home"); report("c0_home")
-    if tap("انعكاس الشاشة", 3): time.sleep(2); shot("c1_cast"); report("c1_cast")
-    if tap("عكس الشاشة من الموبايل", 3): time.sleep(3); shot("c2_system"); report("c2_system")
+    sh("shell", "am", "start", "-n", PKG + "/com.mbm_soft.maxshowtv.ui.home.HomeActivity"); time.sleep(8)
+    shot("x0"); tap("لاحقاً", 2); tap("دخول للتطبيق", 3); time.sleep(1.5); shot("x1"); time.sleep(2); tap("لاحقاً", 1); shot("x2"); report("x2")
+    sh("shell", "input", "keyevent", "3"); time.sleep(2)
+    sh("shell", "am", "start", "-n", PKG + "/com.mbm_soft.maxshowtv.ui.home.HomeActivity"); time.sleep(2); shot("x3")
     with open(os.path.join(OUT, "crash.txt"), "w") as f: f.write(sh("logcat", "-d", "-b", "crash"))
 
 try:
