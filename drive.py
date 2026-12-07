@@ -55,19 +55,10 @@ def back(): sh("shell", "input", "keyevent", "4"); time.sleep(2)
 
 def main():
     sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
-    t0=time.time()
-    while time.time()-t0<25:
-        if tap("دخول للتطبيق", 1): break
-        time.sleep(1)
-    sh("root"); time.sleep(3)
-    sh("shell", "am", "start", "-n", PKG + "/com.mbm_soft.maxshowtv.ui.home.HomeActivity"); time.sleep(14)
-    tap("لاحقاً", 2); time.sleep(1)
-    shot("s0"); report("s0")
-    if tap("المتجر", 3, True):
-        time.sleep(6); shot("s1_shop"); report("s1_shop")
-        if tap("📤", 3, True): time.sleep(3); shot("s2_share"); report("s2_share"); back(); time.sleep(1)
-        back(); time.sleep(2)
-    if tap("المباريات", 3, True): time.sleep(8); shot("s3_matches"); report("s3_matches")
+    time.sleep(10)
+    sh("shell", "am", "start", "-a", "android.intent.action.VIEW", "-d", "aslive://open?t=p&id=pmx60d7ug", PKG); time.sleep(10)
+    shot("p1_product"); report("p1_product")
+    if tap("مشاركة المنتج", 3, True): time.sleep(3); shot("p2_share"); report("p2_share")
     with open(os.path.join(OUT, "crash.txt"), "w") as f: f.write(sh("logcat", "-d", "-b", "crash"))
 
 try:
