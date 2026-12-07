@@ -1,8 +1,6 @@
-dump fail no element found: line 1, column 0
 NOT FOUND: دخول للتطبيق
-dump fail no element found: line 1, column 0
 NOT FOUND: دخول للتطبيق
-dump fail no element found: line 1, column 0
+NOT FOUND: دخول للتطبيق
 NOT FOUND: دخول للتطبيق
 shot s0
 NOT FOUND: المتجر
