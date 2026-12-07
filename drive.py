@@ -59,10 +59,15 @@ def main():
     while time.time()-t0<25:
         if tap("دخول للتطبيق", 1): break
         time.sleep(1)
-    for k in range(8):
-        time.sleep(2); shot("y%d" % k)
-    report("y7")
-    with open(os.path.join(OUT, "log_expiry.txt"), "w") as f: f.write(sh("logcat", "-d", "-v", "brief", "kx_expiry:V", "*:S"))
+    sh("root"); time.sleep(3)
+    sh("shell", "am", "start", "-n", PKG + "/com.mbm_soft.maxshowtv.ui.home.HomeActivity"); time.sleep(14)
+    tap("لاحقاً", 2); time.sleep(1)
+    shot("s0"); report("s0")
+    if tap("المتجر", 3, True):
+        time.sleep(6); shot("s1_shop"); report("s1_shop")
+        if tap("📤", 3, True): time.sleep(3); shot("s2_share"); report("s2_share"); back(); time.sleep(1)
+        back(); time.sleep(2)
+    if tap("المباريات", 3, True): time.sleep(8); shot("s3_matches"); report("s3_matches")
     with open(os.path.join(OUT, "crash.txt"), "w") as f: f.write(sh("logcat", "-d", "-b", "crash"))
 
 try:
