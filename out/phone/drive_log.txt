@@ -1,4 +1,5 @@
-shot x0
+dump fail no element found: line 1, column 0
+NOT FOUND: دخول للتطبيق
 shot x1
 shot x2
 shot x3
