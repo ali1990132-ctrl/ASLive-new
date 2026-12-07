@@ -1,4 +1,2 @@
-NOT FOUND: لاحقاً
-shot s0
-NOT FOUND: المتجر
-NOT FOUND: المباريات
+shot p1_product
+NOT FOUND: مشاركة المنتج
