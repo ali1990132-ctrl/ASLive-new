@@ -1,5 +1,10 @@
 dump fail no element found: line 1, column 0
 NOT FOUND: دخول للتطبيق
-shot x1
-shot x2
-shot x3
+shot y0
+shot y1
+shot y2
+shot y3
+shot y4
+shot y5
+shot y6
+shot y7
