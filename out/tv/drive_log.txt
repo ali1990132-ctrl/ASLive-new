@@ -1,4 +1,3 @@
-shot x0
 shot x1
 shot x2
 shot x3
