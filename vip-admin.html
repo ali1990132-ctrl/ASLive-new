@@ -278,9 +278,16 @@ button.g{background:var(--green)}button.r{background:var(--red)}button.o{backgro
   <div id="prods" class="list"></div>
 </section>
 <section>
+  <h2>🗂️ أقسام المتجر</h2>
+  <p class="hint">ضيف قسم جديد (مثل: العناية، العطور، الألعاب…)، غيّر اسم قسم، رتّبهم بالأسهم، أو احذف قسم. التغيير يطلع بالتطبيق بدون تحديث.</p>
+  <div id="shopCatList"></div>
+  <div class="row"><div><input id="newCat" placeholder="اسم القسم الجديد — مثلاً: العناية"></div><div style="flex:0 0 auto"><button onclick="addCat()">➕ إضافة قسم</button></div></div>
+  <p><button class="g" onclick="saveCats()">💾 حفظ ونشر الأقسام</button></p>
+</section>
+<section>
   <h2>⚙️ إعدادات المتجر</h2>
   <label>اسم المتجر</label><input id="st" placeholder="المتجر">
-  <label>الأقسام (كل سطر قسم)</label><textarea id="sc"></textarea>
+  <textarea id="sc" style="display:none"></textarea>
   <div class="row">
     <div><label>سعر التوصيل (نص يظهر للزبون)</label><input id="sd" placeholder="5,000 د.ع"></div>
     <div><label>رقم الواتساب للطلبات</label><input id="sw" placeholder="07711608207"></div>
@@ -434,9 +441,29 @@ async function uploadImg(file){
 let shop={title:'المتجر',cats:['أجهزة إلكترونية','أجهزة منزلية'],products:[],delivery:'',wa:'',note:''},shopSha=null,shopLoaded=false;
 async function loadShop(){if(shopLoaded)return renderShop();try{const f=await ghp('shop.json','GET');if(f){shopSha=f.sha;shop=Object.assign(shop,JSON.parse(b64d(f.content)))}shopLoaded=true;renderShop()}catch(e){toast('تعذر التحميل')}}
 function renderShop(){$('st').value=shop.title||'';$('sc').value=(shop.cats||[]).join('\n');$('sd').value=shop.delivery||'';$('sw').value=shop.wa||'';$('sn').value=shop.note||'';
-  $('pc').innerHTML=(shop.cats||[]).map(c=>`<option>${esc(c)}</option>`).join('');
+  $('pc').innerHTML=(shop.cats||[]).map(c=>`<option>${esc(c)}</option>`).join('');CATS=null;renderCats();
   $('prods').innerHTML=(shop.products||[]).map((p,i)=>`<div class="item"><img src="${esc(p.img)}" style="background:#fff;object-fit:contain"><div class="t"><b>${esc(p.n)}${p.out?'<span class="tag x">نفد</span>':''}</b><small>${esc(p.cat)} • ${(+p.price).toLocaleString('en')} د.ع${p.old?' بدل '+(+p.old).toLocaleString('en'):''}</small></div>
   <button class="s" onclick="mvp(${i},-1)">▲</button><button class="s" onclick="mvp(${i},1)">▼</button><button class="s o" onclick="editProd(${i})">تعديل</button><button class="s r" onclick="delProd(${i})">حذف</button></div>`).join('')||'<p class="hint">ما أكو منتجات بعد.</p>'}
+let CATS=null; // working copy: [{n:current name, o:original name}]
+function catCount(n){return (shop.products||[]).filter(p=>p.cat===n).length}
+function renderCats(){if(!CATS)CATS=(shop.cats||[]).map(c=>({n:c,o:c}));const L=$('shopCatList');
+  if(!CATS.length){L.innerHTML='<p class="hint">ما كو أقسام بعد.</p>';return}
+  L.innerHTML=CATS.map((c,i)=>`<div style="display:flex;gap:8px;align-items:center;background:#0f1d3d;border:1px solid #334155;border-radius:8px;padding:6px;margin:6px 0">
+   <b style="min-width:22px">${i+1}</b><input value="${esc(c.n)}" oninput="CATS[${i}].n=this.value" style="flex:1;min-width:0">
+   <small style="white-space:nowrap;color:#94a3b8">${c.o?catCount(c.o):0} منتج</small>
+   <button onclick="mvCat(${i},-1)" ${i?'':'disabled'} style="padding:6px 8px;min-width:0">▲</button><button onclick="mvCat(${i},1)" ${i<CATS.length-1?'':'disabled'} style="padding:6px 8px;min-width:0">▼</button>
+   <button onclick="delCat(${i})" style="background:#7f1d1d;padding:6px 8px;min-width:0">🗑</button></div>`).join('')}
+function mvCat(i,d){const j=i+d;if(j<0||j>=CATS.length)return;[CATS[i],CATS[j]]=[CATS[j],CATS[i]];renderCats()}
+function addCat(){const n=$('newCat').value.trim();if(!n)return toast('اكتب اسم القسم');if(CATS.some(c=>c.n.trim()===n))return toast('هذا القسم موجود');CATS.push({n,o:null});$('newCat').value='';renderCats();toast('✅ انضاف — اضغط «حفظ ونشر الأقسام»')}
+function delCat(i){const c=CATS[i],k=c.o?catCount(c.o):0;
+  if(k){const others=CATS.filter((x,j)=>j!==i);if(!others.length)return toast('ما تكدر تحذف آخر قسم وبيه منتجات');
+    if(!confirm('قسم «'+c.n+'» بيه '+k+' منتج. أنقلهم لقسم «'+others[0].n.trim()+'»؟\n(تكدر بعدين تغيّر قسم كل منتج)'))return;c.moveTo=others[0];}
+  CATS.splice(i,1);CATS._del=(CATS._del||[]).concat([c]);renderCats()}
+async function saveCats(){if(!shopLoaded)await loadShop();
+  const names=CATS.map(c=>c.n.trim());if(names.some(n=>!n))return toast('في قسم بدون اسم');if(new Set(names).size!==names.length)return toast('في قسمين بنفس الاسم');
+  for(const c of CATS)if(c.o&&c.o!==c.n.trim())(shop.products||[]).forEach(p=>{if(p.cat===c.o)p.cat=c.n.trim()});
+  for(const c of (CATS._del||[]))if(c.o&&c.moveTo)(shop.products||[]).forEach(p=>{if(p.cat===c.o)p.cat=c.moveTo.n.trim()});
+  shop.cats=names;$('sc').value=names.join('\n');CATS=null;renderShop();await publishShop()}
 function saveShopSettings(){shop.title=$('st').value.trim()||'المتجر';shop.cats=$('sc').value.split('\n').map(x=>x.trim()).filter(Boolean);shop.delivery=$('sd').value.trim();shop.wa=$('sw').value.trim();shop.note=$('sn').value.trim();dirty=true;renderShop();toast('تمام — لا تنسى تنشر')}
 let pendingImg=null;
 $('pf').onchange=async e=>{const f=e.target.files[0];if(!f)return;const img=new Image();img.src=URL.createObjectURL(f);try{await img.decode()}catch(er){pendingImg=null;return fail('ما گدرنا نقرأ الصورة، جرّب صورة JPG أو PNG')}const m=900,s=Math.min(1,m/Math.max(img.width,img.height));const cv=document.createElement('canvas');cv.width=Math.round(img.width*s);cv.height=Math.round(img.height*s);const x=cv.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,cv.width,cv.height);x.drawImage(img,0,0,cv.width,cv.height);pendingImg=cv.toDataURL('image/jpeg',.85);$('pv').src=pendingImg;$('pv').style.display='block'};
