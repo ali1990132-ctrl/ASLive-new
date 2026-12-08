@@ -7,5 +7,5 @@ NOT FOUND: دخول للتطبيق
 NOT FOUND: دخول للتطبيق
 NOT FOUND: دخول للتطبيق
 NOT FOUND: دخول للتطبيق
-shot p1_product
-NOT FOUND: مشاركة
+shot g1_login
+NOT FOUND: متجر A&S
