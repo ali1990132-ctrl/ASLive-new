@@ -1,11 +1,7 @@
-NOT FOUND: دخول للتطبيق
-NOT FOUND: دخول للتطبيق
-NOT FOUND: دخول للتطبيق
-NOT FOUND: دخول للتطبيق
-NOT FOUND: دخول للتطبيق
-NOT FOUND: دخول للتطبيق
-NOT FOUND: دخول للتطبيق
-NOT FOUND: دخول للتطبيق
-NOT FOUND: دخول للتطبيق
-shot g1_login
-NOT FOUND: متجر A&S
+
+posted 200 https://ntfy.sh/aslive-dm-2b3071c561071eba-peer000000000001
+Broadcasting: Intent { flg=0x400020 cmp=com.alijamal.aslive2/com.kara.xt.SocialAlarm }
+Broadcast completed: result=0
+
+shot n1_shade
+
