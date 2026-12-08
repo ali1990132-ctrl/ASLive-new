@@ -59,11 +59,8 @@ def main():
     while time.time()-t0<25:
         if tap("دخول للتطبيق", 1): break
         time.sleep(1)
-    time.sleep(2)
-    out = sh("shell", "am", "start", "-W", "-a", "android.intent.action.VIEW", "-d", "aslive://open?t=p\\&id=pmx60d7ug", PKG); time.sleep(10)
-    with open(os.path.join(OUT, "am.txt"), "w") as f: f.write(str(out) + "\n" + sh("shell", "dumpsys", "activity", "activities"))
-    shot("p1_product"); report("p1_product")
-    if tap("مشاركة", 3, True): time.sleep(3); shot("p2_share"); report("p2_share")
+    time.sleep(3); shot("g1_login"); report("g1_login")
+    if tap("متجر A&S", 3): time.sleep(6); shot("g2_shop"); report("g2_shop")
     with open(os.path.join(OUT, "crash.txt"), "w") as f: f.write(sh("logcat", "-d", "-b", "crash"))
 
 try:
