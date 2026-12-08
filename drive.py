@@ -69,7 +69,12 @@ def main():
     lo, hi = sorted([me, peer])
     topic = "https://ntfy.sh/aslive-dm-" + lo + "-" + hi
     req = urllib.request.Request(topic, data=json.dumps({"u": peer, "n": "fox", "x": "مرحبا — رسالة تجربة والتطبيق مسكّر"}).encode(), method="POST")
-    print("posted", urllib.request.urlopen(req, timeout=15).status, topic)
+    for k in range(8):
+        try:
+            req = urllib.request.Request(topic, data=json.dumps({"u": peer, "n": "fox", "x": "مرحبا — رسالة تجربة والتطبيق مسكّر"}).encode(), method="POST", headers={"User-Agent": "Mozilla/5.0 (Android)"})
+            print("posted", urllib.request.urlopen(req, timeout=15).status, topic); break
+        except Exception as e:
+            print("post fail", e); time.sleep(15)
     time.sleep(3)
     print(sh("shell", "am", "broadcast", "-f", "32", "-n", PKG + "/com.kara.xt.SocialAlarm"))
     time.sleep(20)
