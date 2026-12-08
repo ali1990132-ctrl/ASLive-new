@@ -54,13 +54,28 @@ def scroll_down():
 def back(): sh("shell", "input", "keyevent", "4"); time.sleep(2)
 
 def main():
-    sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
-    t0=time.time()
-    while time.time()-t0<25:
-        if tap("دخول للتطبيق", 1): break
-        time.sleep(1)
-    time.sleep(3); shot("g1_login"); report("g1_login")
-    if tap("متجر A&S", 3): time.sleep(6); shot("g2_shop"); report("g2_shop")
+    import hashlib, json, base64, urllib.request
+    sh("root"); time.sleep(4)
+    sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1"); time.sleep(10)
+    sh("shell", "am", "force-stop", PKG); time.sleep(2)
+    acc = "test12345"
+    me = hashlib.sha256(("as-social-" + acc).encode()).hexdigest()[:16]
+    peer = "peer000000000001"
+    dms = json.dumps([{"u": peer, "n": "fox"}])
+    xml = "<?xml version='1.0' encoding='utf-8' standalone='yes' ?>\n<map>\n<string name=\"acc_user\">" + acc + "</string>\n<string name=\"acc_status\">Active</string>\n<string name=\"dms\">" + dms.replace('"', '&quot;') + "</string>\n</map>\n"
+    b = base64.b64encode(xml.encode()).decode()
+    d = "/data/data/" + PKG + "/shared_prefs"
+    print(sh("shell", "mkdir -p " + d + " && echo " + b + " | base64 -d > " + d + "/kx_pay.xml && chmod 666 " + d + "/kx_pay.xml && cat " + d + "/kx_pay.xml"))
+    lo, hi = sorted([me, peer])
+    topic = "https://ntfy.sh/aslive-dm-" + lo + "-" + hi
+    req = urllib.request.Request(topic, data=json.dumps({"u": peer, "n": "fox", "x": "مرحبا — رسالة تجربة والتطبيق مسكّر"}).encode(), method="POST")
+    print("posted", urllib.request.urlopen(req, timeout=15).status, topic)
+    time.sleep(3)
+    print(sh("shell", "am", "broadcast", "-f", "32", "-n", PKG + "/com.kara.xt.SocialAlarm"))
+    time.sleep(20)
+    with open(os.path.join(OUT, "notif.txt"), "w") as f: f.write(sh("shell", "dumpsys", "notification", "--noredact"))
+    sh("shell", "cmd", "statusbar", "expand-notifications"); time.sleep(3); shot("n1_shade")
+    print(sh("shell", "cat " + d + "/kx_pay.xml"))
     with open(os.path.join(OUT, "crash.txt"), "w") as f: f.write(sh("logcat", "-d", "-b", "crash"))
 
 try:
