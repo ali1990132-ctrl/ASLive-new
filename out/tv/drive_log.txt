@@ -1,10 +1,9 @@
 NOT FOUND: دخول للتطبيق
 NOT FOUND: دخول للتطبيق
-NOT FOUND: دخول للتطبيق
-NOT FOUND: دخول للتطبيق
-NOT FOUND: دخول للتطبيق
-NOT FOUND: دخول للتطبيق
-NOT FOUND: دخول للتطبيق
-NOT FOUND: دخول للتطبيق
-NOT FOUND: دخول للتطبيق
-NOT FOUND: دخول للتطبيق
+mode btn: True
+code field: True
+shot g1_before
+ACTIVATE: True
+shot g2_afterA
+green tafeel: True
+shot g3_afterB
