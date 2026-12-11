@@ -1,0 +1,14 @@
+Performing Streamed Install
+Success
+
+NOT FOUND: دخول للتطبيق
+shot a_login
+shot b_checked
+code field: (1402, 346, (1173, 307, 1631, 385))
+shot c_5s
+shot c_15s
+shot c_30s
+shot d_relaunch_6s
+shot d_relaunch_15s
+shot d_relaunch_30s
+shot d_after_ad
