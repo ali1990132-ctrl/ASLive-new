@@ -83,13 +83,13 @@ def main():
     shot("a_login"); report("a_login")
     if tap("كود التفعيل", 2):
         shot("b_checked"); report("b_checked")
-        p = find("رمز التفعيل")
+        p = find("Active Code") or find("رمز التفعيل")
         print("code field:", p)
         if p:
             sh("shell","input","tap",str(p[0]),str(p[1])); time.sleep(1)
             sh("shell","input","text","000000000000"); time.sleep(1)
             sh("shell","input","keyevent","111"); time.sleep(1)
-        tap("تفعيل", 2, exact=True)
+        if not tap("ACTIVATE", 2, exact=True): tap("تفعيل", 2, exact=True)
         for t in (5, 15, 30):
             time.sleep(5 if t==5 else (10 if t==15 else 15))
             shot("c_%ds"%t); report("c_%ds"%t)
@@ -111,3 +111,4 @@ try:
 except Exception:
     traceback.print_exc()
 # rt2 1796672446
+# r1797003284
