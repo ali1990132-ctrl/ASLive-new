@@ -73,28 +73,38 @@ def probe():
         except Exception as e:
             print("PROBE",mode,"ERR",repr(e))
 
+def to_login(limit=90):
+    t0=time.time()
+    while time.time()-t0<limit:
+        r=dump()
+        if find("كود التفعيل", r): return True
+        p=find("دخول للتطبيق", r)
+        if p: sh("shell","input","tap",str(p[0]),str(p[1])); time.sleep(3); continue
+        time.sleep(3)
+    return False
+
+def submit_code():
+    if not tap("كود التفعيل", 2): print("no code cb"); return
+    shot("b_checked"); report("b_checked")
+    r=dump(); p = find("Active Code", r) or find("رمز التفعيل", r)
+    print("code field:", p)
+    if p:
+        sh("shell","input","tap",str(p[0]),str(p[1])); time.sleep(1)
+        sh("shell","input","text","000000000000"); time.sleep(1)
+        sh("shell","input","keyevent","111"); time.sleep(1)
+    if not tap("ACTIVATE", 2, exact=True): tap("تفعيل", 2, exact=True)
+    for t in (5, 15, 30):
+        time.sleep(5 if t==5 else (10 if t==15 else 15))
+        shot("c_%ds"%t); report("c_%ds"%t)
+
 def main():
     sh("uninstall", PKG)
     print(sh("install", "-r", "-g", "app.apk"))
     sh("shell", "logcat", "-c")
     sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
-    time.sleep(20)
-    tap("دخول للتطبيق", 4)
+    print("login reached:", to_login())
     shot("a_login"); report("a_login")
-    if tap("كود التفعيل", 2):
-        shot("b_checked"); report("b_checked")
-        p = find("Active Code") or find("رمز التفعيل")
-        print("code field:", p)
-        if p:
-            sh("shell","input","tap",str(p[0]),str(p[1])); time.sleep(1)
-            sh("shell","input","text","000000000000"); time.sleep(1)
-            sh("shell","input","keyevent","111"); time.sleep(1)
-        if not tap("ACTIVATE", 2, exact=True): tap("تفعيل", 2, exact=True)
-        for t in (5, 15, 30):
-            time.sleep(5 if t==5 else (10 if t==15 else 15))
-            shot("c_%ds"%t); report("c_%ds"%t)
-    else:
-        print("code checkbox not found")
+    submit_code()
     logs("log_code")
     sh("shell","logcat","-c")
     sh("shell","am","force-stop",PKG); time.sleep(2)
@@ -102,8 +112,8 @@ def main():
     for t in (6, 15, 30):
         time.sleep(6 if t==6 else (9 if t==15 else 15))
         shot("d_relaunch_%ds"%t); report("d_relaunch_%ds"%t)
-    tap("دخول للتطبيق", 3)
-    shot("d_after_ad"); report("d_after_ad")
+    print("login reached after relaunch:", to_login(60))
+    shot("d_login2"); report("d_login2")
     logs("log_relaunch")
 
 try:
@@ -112,3 +122,5 @@ except Exception:
     traceback.print_exc()
 # rt2 1796672446
 # r1797003284
+
+# r1797003621
