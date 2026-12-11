@@ -54,33 +54,31 @@ def scroll_down():
 def back(): sh("shell", "input", "keyevent", "4"); time.sleep(2)
 
 def main():
+    import re as _re
     MX = "com.mbm_soft.maxshowtv"
+    def tapnode(n):
+        m = _re.findall(r"\d+", n.get("bounds",""))
+        if len(m) >= 4:
+            sh("shell","input","tap",str((int(m[0])+int(m[2]))//2),str((int(m[1])+int(m[3]))//2)); time.sleep(1); return True
+        return False
+    def texts(tag):
+        r = dump()
+        out = [ (n.get("text") or "") for n in nodes(r) ]
+        with open(os.path.join(OUT, tag+"_texts.txt"), "w") as f: f.write("\n".join([t for t in out if t.strip()]))
     print(sh("install", "-r", "-g", "base4.apk"))
     sh("shell", "monkey", "-p", MX, "-c", "android.intent.category.LAUNCHER", "1")
     time.sleep(18)
-    shot("b1_orig_launch"); report("b1_orig_launch")
-    # fill the first two EditTexts with fake creds, then press the activate button
     r = dump()
     eds = [n for n in nodes(r) if n.get("class") == "android.widget.EditText"]
-    print("orig editTexts:", len(eds))
-    def tapnode(n):
-        b = n.get("bounds","")
-        import re as _re
-        m = _re.findall(r"\d+", b)
-        if len(m) >= 4:
-            x = (int(m[0]) + int(m[2])) // 2; y = (int(m[1]) + int(m[3])) // 2
-            sh("shell", "input", "tap", str(x), str(y)); time.sleep(1); return True
-        return False
-    if len(eds) >= 1 and tapnode(eds[0]): sh("shell", "input", "text", "testuser"); time.sleep(1)
-    sh("shell", "input", "keyevent", "4"); time.sleep(1)
-    r = dump(); eds = [n for n in nodes(r) if n.get("class") == "android.widget.EditText"]
-    if len(eds) >= 2 and tapnode(eds[1]): sh("shell", "input", "text", "testpass"); time.sleep(1)
-    sh("shell", "input", "keyevent", "4"); time.sleep(1)
-    shot("b2_orig_filled")
-    ok = tap("ACTIVATE", 3) or tap("تفعيل", 3) or tap("Activate", 3)
-    print("orig activate tapped:", ok)
-    time.sleep(12)
-    shot("b3_orig_after"); report("b3_orig_after")
+    print("orig edits:", len(eds))
+    if eds: tapnode(eds[0]); sh("shell","input","text","333971711629"); time.sleep(2)
+    shot("c1_orig_typed")
+    r = dump()
+    btn = [n for n in nodes(r) if (n.get("text") or "").strip().upper() == "ACTIVATE"]
+    print("orig activate found:", len(btn))
+    if btn: tapnode(btn[0])
+    time.sleep(14)
+    shot("c2_orig_result"); texts("c2_orig")
 
 try:
     main()
