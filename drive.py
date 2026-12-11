@@ -62,18 +62,17 @@ def main():
         if tap("دخول للتطبيق", 1): break
         time.sleep(1)
     time.sleep(4)
-    # user/pass path: type Email + Password, then ACTIVATE
-    if tap("Email", 2):
-        sh("shell", "input", "text", "testuser"); time.sleep(1)
-    if tap("Password", 2):
-        sh("shell", "input", "text", "testpass"); time.sleep(1)
-    sh("shell", "input", "keyevent", "4")  # hide keyboard
-    time.sleep(1)
-    tapped = tap("ACTIVATE", 3)
-    time.sleep(10)
-    shot("a1_after_activate"); report("a1_after_activate")
-    with open(os.path.join(OUT, "full.txt"), "w") as f:
-        f.write("tapped_activate=%s\n" % tapped + sh("shell", "logcat", "-d", "-v", "time"))
+    shot("n1_login"); report("n1_login")
+    # try user/pass to see server response path
+    if tap("Email", 2): sh("shell", "input", "text", "testuser"); time.sleep(1)
+    if tap("Password", 2): sh("shell", "input", "text", "testpass"); time.sleep(1)
+    sh("shell", "input", "keyevent", "4"); time.sleep(1)
+    tap("ACTIVATE", 3); time.sleep(10)
+    shot("n2_after"); report("n2_after")
+    with open(os.path.join(OUT, "native.txt"), "w") as f:
+        f.write(sh("logcat", "-d", "-v", "brief", "kx_native:V", "AndroidRuntime:E", "System.err:W", "*:S"))
+    with open(os.path.join(OUT, "crash.txt"), "w") as f:
+        f.write(sh("logcat", "-d", "-b", "crash"))
 
 try:
     main()
