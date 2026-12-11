@@ -1,0 +1,110 @@
+--------- beginning of main
+12-11 15:50:38.609 W/lijamal.aslive( 5452): Unexpected CPU variant for X86 using defaults: x86_64
+12-11 15:50:38.716 D/NetworkSecurityConfig( 5452): Using Network Security Config from resource network_security_config debugBuild: false
+12-11 15:50:38.717 D/NetworkSecurityConfig( 5452): Using Network Security Config from resource network_security_config debugBuild: false
+12-11 15:50:39.304 D/libEGL  ( 5452): loaded /vendor/lib64/egl/libEGL_emulation.so
+12-11 15:50:39.313 D/libEGL  ( 5452): loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-11 15:50:39.317 D/libEGL  ( 5452): loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-11 15:50:39.379 I/FA      ( 5452): App measurement initialized, version: 133005
+12-11 15:50:39.379 I/FA      ( 5452): To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-11 15:50:39.379 I/FA      ( 5452): To enable faster debug mode event logging run:
+12-11 15:50:39.379 I/FA      ( 5452):   adb shell setprop debug.firebase.analytics.app com.alijamal.aslive2
+12-11 15:50:39.395 D/HostConnection( 5452): HostConnection::get() New Host Connection established 0x7853eb97f050, tid 5497
+12-11 15:50:39.398 D/HostConnection( 5452): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-11 15:50:39.532 D/EGL_emulation( 5452): eglCreateContext: 0x7853db99a990: maj 3 min 0 rcv 3
+12-11 15:50:39.533 D/EGL_emulation( 5452): eglMakeCurrent: 0x7853db99a990: ver 3 0 (tinfo 0x78537b9b8840) (first time)
+12-11 15:50:39.558 I/Gralloc4( 5452): mapper 4.x is not supported
+12-11 15:50:39.570 D/HostConnection( 5452): createUnique: call
+12-11 15:50:39.570 D/HostConnection( 5452): HostConnection::get() New Host Connection established 0x7853eb97ef90, tid 5497
+12-11 15:50:39.588 D/HostConnection( 5452): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-11 15:50:40.173 I/OpenGLRenderer( 5452): Davey! duration=1173ms; Flags=1, IntendedVsync=57380913711, Vsync=57764247029, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=57769025008, AnimationStart=57769025529, PerformTraversalsStart=57769061302, DrawStart=57972399581, SyncQueued=57972977737, SyncStart=57974378169, IssueDrawCommandsStart=57974412720, SwapBuffers=58438466098, FrameCompleted=58556129334, DequeueBufferDuration=986791, QueueBufferDuration=42929442, GpuCompleted=0, 
+12-11 15:50:40.178 I/Choreographer( 5452): Skipped 46 frames!  The application may be doing too much work on its main thread.
+12-11 15:50:40.249 I/kx_auth ( 5452): bindCode cb=true user=true
+12-11 15:50:40.338 I/TetheringManager( 5452): registerTetheringEventCallback:com.alijamal.aslive2
+12-11 15:50:40.499 I/KX      ( 5452): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 15:50:40.500 I/KX      ( 5452): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 15:50:40.500 I/KX      ( 5452): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 15:50:40.500 I/KX      ( 5452): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 15:50:40.621 I/FA      ( 5452): Tag Manager is not found and thus will not be used
+12-11 15:50:40.958 I/KX      ( 5452): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 15:50:40.958 I/KX      ( 5452): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 15:50:40.997 I/KX      ( 5452): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 15:50:41.004 I/KX      ( 5452): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 15:50:41.253 W/System  ( 5452): Ignoring header If-None-Match because its value was null.
+12-11 15:50:41.714 I/WebViewFactory( 5452): Loading com.google.android.webview version 83.0.4103.106 (code 410410686)
+12-11 15:50:41.716 I/lijamal.aslive( 5452): The ClassLoaderContext is a special shared library.
+12-11 15:50:41.716 D/nativeloader( 5452): classloader namespace configured for unbundled product apk. library_path=/product/app/WebViewGoogle/lib/x86_64:/product/app/WebViewGoogle/WebViewGoogle.apk!/lib/x86_64:/product/app/TrichromeLibrary/TrichromeLibrary.apk!/lib/x86_64:/product/lib64:/system/product/lib64
+12-11 15:50:41.718 I/lijamal.aslive( 5452): The ClassLoaderContext is a special shared library.
+12-11 15:50:41.719 D/nativeloader( 5452): classloader namespace configured for unbundled product apk. library_path=/product/app/WebViewGoogle/lib/x86_64:/product/app/WebViewGoogle/WebViewGoogle.apk!/lib/x86_64:/product/app/TrichromeLibrary/TrichromeLibrary.apk!/lib/x86_64:/product/lib64:/system/product/lib64
+12-11 15:50:41.751 I/cr_VariationsUtils( 5452): Requesting new seed from IVariationsSeedServer
+12-11 15:50:41.755 I/cr_LibraryLoader( 5452): Loaded native library version number "83.0.4103.106"
+12-11 15:50:41.757 I/cr_CachingUmaRecorder( 5452): Flushed 3 samples from 3 histograms.
+12-11 15:50:41.776 E/chromium( 5452): [ERROR:filesystem_posix.cc(62)] mkdir /data/user/0/com.alijamal.aslive2/cache/WebView/Crashpad: No such file or directory (2)
+12-11 15:50:41.876 D/HostConnection( 5452): HostConnection::get() New Host Connection established 0x7853eb99c390, tid 5643
+12-11 15:50:41.881 W/cr_media( 5452): Requires BLUETOOTH permission
+12-11 15:50:41.881 D/HostConnection( 5452): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-11 15:50:41.896 D/EGL_emulation( 5452): eglCreateContext: 0x7853dba15930: maj 3 min 0 rcv 3
+12-11 15:50:41.897 D/EGL_emulation( 5452): eglMakeCurrent: 0x7853dba15930: ver 3 0 (tinfo 0x78537b9f41e0) (first time)
+12-11 15:50:41.994 I/VideoCapabilities( 5452): Unsupported profile 4 for video/mp4v-es
+12-11 15:50:41.994 W/cr_MediaCodecUtil( 5452): HW encoder for video/avc is not available on this device.
+12-11 15:50:42.090 D/EGL_emulation( 5452): eglCreateContext: 0x7853dba235e0: maj 3 min 0 rcv 3
+12-11 15:50:42.581 W/System.err( 5452): java.io.FileNotFoundException: /sys/class/net/eth0/address: open failed: EACCES (Permission denied)
+12-11 15:50:42.590 W/System.err( 5452): 	at libcore.io.IoBridge.open(IoBridge.java:492)
+12-11 15:50:42.590 W/System.err( 5452): 	at java.io.FileInputStream.<init>(FileInputStream.java:160)
+12-11 15:50:42.590 W/System.err( 5452): 	at java.io.FileInputStream.<init>(FileInputStream.java:115)
+12-11 15:50:42.590 W/System.err( 5452): 	at java.io.FileReader.<init>(FileReader.java:58)
+12-11 15:50:42.590 W/System.err( 5452): 	at com.mbm_soft.maxshowtv.ui.intro.IntroActivity.onRequestPermissionsResult(r8-map-id-7bbcbc2355f16023274c55de1c44b22ecf0e0dd75b726f5a660a144e89f8fd6c:359)
+12-11 15:50:42.590 W/System.err( 5452): 	at android.app.Activity.dispatchRequestPermissionsResult(Activity.java:8460)
+12-11 15:50:42.590 W/System.err( 5452): 	at android.app.Activity.dispatchActivityResult(Activity.java:8308)
+12-11 15:50:42.590 W/System.err( 5452): 	at android.app.ActivityThread.deliverResults(ActivityThread.java:5008)
+12-11 15:50:42.590 W/System.err( 5452): 	at android.app.ActivityThread.handleSendResult(ActivityThread.java:5056)
+12-11 15:50:42.590 W/System.err( 5452): 	at android.app.servertransaction.ActivityResultItem.execute(ActivityResultItem.java:51)
+12-11 15:50:42.590 W/System.err( 5452): 	at android.app.servertransaction.TransactionExecutor.executeCallbacks(TransactionExecutor.java:135)
+12-11 15:50:42.590 W/System.err( 5452): 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:95)
+12-11 15:50:42.590 W/System.err( 5452): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2066)
+12-11 15:50:42.590 W/System.err( 5452): 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-11 15:50:42.590 W/System.err( 5452): 	at android.os.Looper.loop(Looper.java:223)
+12-11 15:50:42.590 W/System.err( 5452): 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-11 15:50:42.590 W/System.err( 5452): 	at java.lang.reflect.Method.invoke(Native Method)
+12-11 15:50:42.590 W/System.err( 5452): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-11 15:50:42.590 W/System.err( 5452): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-11 15:50:42.590 W/System.err( 5452): Caused by: android.system.ErrnoException: open failed: EACCES (Permission denied)
+12-11 15:50:42.590 W/System.err( 5452): 	at libcore.io.Linux.open(Native Method)
+12-11 15:50:42.590 W/System.err( 5452): 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-11 15:50:42.590 W/System.err( 5452): 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:254)
+12-11 15:50:42.590 W/System.err( 5452): 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-11 15:50:42.590 W/System.err( 5452): 	at android.app.ActivityThread$AndroidOs.open(ActivityThread.java:7542)
+12-11 15:50:42.590 W/System.err( 5452): 	at libcore.io.IoBridge.open(IoBridge.java:478)
+12-11 15:50:42.590 W/System.err( 5452): 	... 18 more
+12-11 15:50:42.568 W/lijamal.aslive2( 5452): type=1400 audit(0.0:68): avc: denied { search } for name="net" dev="sysfs" ino=4977 scontext=u:r:untrusted_app:s0:c168,c256,c512,c768 tcontext=u:object_r:sysfs_net:s0 tclass=dir permissive=0 app=com.alijamal.aslive2
+12-11 15:50:43.090 I/chromium( 5452): [INFO:CONSOLE(148)] "Unrecognized feature: 'clipboard-write'.", source: https://www.youtube.com/s/player/b6fad11a/www-widgetapi.vflset/www-widgetapi.js (148)
+12-11 15:50:43.091 I/chromium( 5452): [INFO:CONSOLE(148)] "Unrecognized feature: 'picture-in-picture'.", source: https://www.youtube.com/s/player/b6fad11a/www-widgetapi.vflset/www-widgetapi.js (148)
+12-11 15:50:43.091 I/chromium( 5452): [INFO:CONSOLE(148)] "Unrecognized feature: 'web-share'.", source: https://www.youtube.com/s/player/b6fad11a/www-widgetapi.vflset/www-widgetapi.js (148)
+12-11 15:50:43.104 I/AssistStructure( 5452): Flattened final assist data: 7876 bytes, containing 2 windows, 52 views
+12-11 15:50:43.106 I/KX      ( 5452): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 15:50:43.106 I/KX      ( 5452): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 15:50:43.147 I/KX      ( 5452): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 15:50:43.154 I/KX      ( 5452): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 15:50:44.936 I/OpenGLRenderer( 5452): Davey! duration=2215ms; Flags=0, IntendedVsync=61064141684, Vsync=61214141678, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=61224789086, AnimationStart=61224789707, PerformTraversalsStart=61226971718, DrawStart=61434366702, SyncQueued=61434530144, SyncStart=61473029337, IssueDrawCommandsStart=61483061449, SwapBuffers=63309901205, FrameCompleted=63318418383, DequeueBufferDuration=77825, QueueBufferDuration=333484, GpuCompleted=0, 
+12-11 15:50:44.936 I/chromium( 5452): [INFO:CONSOLE(164)] "Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('https://ali1990132-ctrl.github.io').", source: https://www.youtube.com/s/player/b6fad11a/www-widgetapi.vflset/www-widgetapi.js (164)
+12-11 15:50:44.938 I/chatty  ( 5452): uid=10168(com.alijamal.aslive2) identical 6 lines
+12-11 15:50:44.938 I/chromium( 5452): [INFO:CONSOLE(164)] "Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('https://ali1990132-ctrl.github.io').", source: https://www.youtube.com/s/player/b6fad11a/www-widgetapi.vflset/www-widgetapi.js (164)
+12-11 15:50:44.947 I/Choreographer( 5452): Skipped 109 frames!  The application may be doing too much work on its main thread.
+12-11 15:50:45.585 I/OpenGLRenderer( 5452): Davey! duration=910ms; Flags=0, IntendedVsync=61230815029, Vsync=61480815019, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=61489355126, AnimationStart=61489355987, PerformTraversalsStart=61492263793, DrawStart=61492291674, SyncQueued=61492479462, SyncStart=63318649976, IssueDrawCommandsStart=63318673461, SwapBuffers=63958978037, FrameCompleted=63967877842, DequeueBufferDuration=27782, QueueBufferDuration=223721, GpuCompleted=0, 
+12-11 15:50:45.638 I/OpenGLRenderer( 5452): Davey! duration=1973ms; Flags=0, IntendedVsync=61497486092, Vsync=63314152686, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=63329531484, AnimationStart=63329531975, PerformTraversalsStart=63422559072, DrawStart=63422611639, SyncQueued=63422730425, SyncStart=63972877193, IssueDrawCommandsStart=63974682185, SwapBuffers=64000608807, FrameCompleted=64020885033, DequeueBufferDuration=26860, QueueBufferDuration=225133, GpuCompleted=0, 
+12-11 15:50:45.671 I/Choreographer( 5452): Skipped 32 frames!  The application may be doing too much work on its main thread.
+12-11 15:50:49.381 I/OpenGLRenderer( 5452): Davey! duration=6208ms; Flags=0, IntendedVsync=61497486092, Vsync=63314152686, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=63329531484, AnimationStart=63329531975, PerformTraversalsStart=63422559072, DrawStart=63973085912, SyncQueued=63973300109, SyncStart=64031380831, IssueDrawCommandsStart=64045902759, SwapBuffers=67757644704, FrameCompleted=67763769752, DequeueBufferDuration=3647250, QueueBufferDuration=563444, GpuCompleted=0, 
+12-11 15:50:49.398 I/Choreographer( 5452): Skipped 222 frames!  The application may be doing too much work on its main thread.
+12-11 15:50:49.550 I/OpenGLRenderer( 5452): Davey! duration=3802ms; Flags=0, IntendedVsync=64064168717, Vsync=67764168569, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=67780504876, AnimationStart=67780505667, PerformTraversalsStart=67783448293, DrawStart=67783480871, SyncQueued=67783643702, SyncStart=67849307019, IssueDrawCommandsStart=67849345636, SwapBuffers=67925911553, FrameCompleted=67932655637, DequeueBufferDuration=26129, QueueBufferDuration=194067, GpuCompleted=0, 
+12-11 15:50:49.600 I/OpenGLRenderer( 5452): Davey! duration=3831ms; Flags=0, IntendedVsync=64064168717, Vsync=67764168569, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=67780504876, AnimationStart=67780505667, PerformTraversalsStart=67783448293, DrawStart=67849442149, SyncQueued=67849597359, SyncStart=67937216799, IssueDrawCommandsStart=67937300804, SwapBuffers=67968341786, FrameCompleted=67983112993, DequeueBufferDuration=27190, QueueBufferDuration=331921, GpuCompleted=0, 
+12-11 15:50:50.916 I/OpenGLRenderer( 5452): Davey! duration=1458ms; Flags=0, IntendedVsync=67797514214, Vsync=67930847542, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=67938633407, AnimationStart=67938633897, PerformTraversalsStart=67940288046, DrawStart=67940358070, SyncQueued=67940446220, SyncStart=67983828693, IssueDrawCommandsStart=67983857285, SwapBuffers=69292870879, FrameCompleted=69299029697, DequeueBufferDuration=349497, QueueBufferDuration=580990, GpuCompleted=0, 
+12-11 15:50:50.928 I/Choreographer( 5452): Skipped 78 frames!  The application may be doing too much work on its main thread.
+12-11 15:50:51.109 I/OpenGLRenderer( 5452): Davey! duration=1438ms; Flags=0, IntendedVsync=67997526040, Vsync=69297525988, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=69311216077, AnimationStart=69311216828, PerformTraversalsStart=69340357597, DrawStart=69340398117, SyncQueued=69340576932, SyncStart=69396529113, IssueDrawCommandsStart=69398290501, SwapBuffers=69483882019, FrameCompleted=69491526326, DequeueBufferDuration=237462, QueueBufferDuration=411490, GpuCompleted=0, 
+12-11 15:50:52.637 I/OpenGLRenderer( 5452): Davey! duration=730ms; Flags=0, IntendedVsync=70164218420, Vsync=70314218414, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=70327741996, AnimationStart=70327742607, PerformTraversalsStart=70330224581, DrawStart=70330613527, SyncQueued=70330747466, SyncStart=70456342674, IssueDrawCommandsStart=70456385487, SwapBuffers=70995909680, FrameCompleted=71019847057, DequeueBufferDuration=59038, QueueBufferDuration=3499591, GpuCompleted=0, 
+12-11 15:50:52.638 I/Choreographer( 5452): Skipped 33 frames!  The application may be doing too much work on its main thread.
+12-11 15:51:11.097 E/chromium( 5452): [ERROR:aw_browser_terminator.cc(125)] Renderer process (5603) crash detected (code -1).
+12-11 15:51:23.733 W/lijamal.aslive( 5452): Checksum mismatch for dex base.apk
+12-11 15:51:23.734 W/lijamal.aslive( 5452): Could not add methods to the existing profiler. Clearing the profile data.
+12-11 15:51:34.912 D/CompatibilityChangeReporter( 5452): Compat change id reported: 147798919; UID 10168; state: ENABLED
+12-11 15:51:34.912 E/Toast   ( 5452): getYOffset() shouldn't be called on text toasts, the result may not reflect actual values.
+12-11 15:51:34.912 E/Toast   ( 5452): setGravity() shouldn't be called on text toasts, the values won't be used
