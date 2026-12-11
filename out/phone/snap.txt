@@ -1,0 +1,7 @@
+tapped=False
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="PREF_KEY_MAC_ADDRESS">fe:7d:11:cd:eb:17</string>
+    <string name="PREF_KEY_SERIAL_NUMBER">fe:7d:11:cd:eb:17</string>
+    <boolean name="PREF_KEY_ACTIVATION_TYPE" value="false" />
+</map>

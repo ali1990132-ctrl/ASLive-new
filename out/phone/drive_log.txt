@@ -1,2 +1,2 @@
-shot f1_launch
-shot f2_login
+shot c1_login
+NOT FOUND: رمز التفعيل
