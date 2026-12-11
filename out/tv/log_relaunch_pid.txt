@@ -1,0 +1,45 @@
+--------- beginning of main
+12-11 18:50:07.998 W/lijamal.aslive( 5046): Unexpected CPU variant for X86 using defaults: x86
+12-11 18:50:08.009 E/lijamal.aslive( 5046): Not starting debugger since process cannot load the jdwp agent.
+12-11 18:50:08.079 D/NetworkSecurityConfig( 5046): Using Network Security Config from resource network_security_config debugBuild: false
+12-11 18:50:08.079 D/NetworkSecurityConfig( 5046): Using Network Security Config from resource network_security_config debugBuild: false
+12-11 18:50:08.177 D/libEGL  ( 5046): loaded /vendor/lib/egl/libEGL_emulation.so
+12-11 18:50:08.183 D/libEGL  ( 5046): loaded /vendor/lib/egl/libGLESv1_CM_emulation.so
+12-11 18:50:08.185 D/libEGL  ( 5046): loaded /vendor/lib/egl/libGLESv2_emulation.so
+12-11 18:50:08.311 D/HostConnection( 5046): HostConnection::get() New Host Connection established 0xeb7a4f20, tid 5073
+12-11 18:50:08.312 I/FA      ( 5046): App measurement initialized, version: 133005
+12-11 18:50:08.312 I/FA      ( 5046): To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-11 18:50:08.312 I/FA      ( 5046): To enable faster debug mode event logging run:
+12-11 18:50:08.312 I/FA      ( 5046):   adb shell setprop debug.firebase.analytics.app com.alijamal.aslive2
+12-11 18:50:08.324 D/HostConnection( 5046): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-11 18:50:08.329 D/EGL_emulation( 5046): eglCreateContext: 0xeb7a6730: maj 3 min 0 rcv 3
+12-11 18:50:08.335 D/EGL_emulation( 5046): eglMakeCurrent: 0xeb7a6730: ver 3 0 (tinfo 0xebaf8970) (first time)
+12-11 18:50:08.340 I/FA      ( 5046): Tag Manager is not found and thus will not be used
+12-11 18:50:08.351 I/Gralloc4( 5046): mapper 4.x is not supported
+12-11 18:50:08.351 D/HostConnection( 5046): createUnique: call
+12-11 18:50:08.352 D/HostConnection( 5046): HostConnection::get() New Host Connection established 0xeb7a6b20, tid 5073
+12-11 18:50:08.352 D/goldfish-address-space( 5046): allocate: Ask for block of size 0x100
+12-11 18:50:08.352 D/goldfish-address-space( 5046): allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-11 18:50:08.361 D/HostConnection( 5046): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-11 18:50:08.590 I/KX      ( 5046): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:50:08.592 I/kx_auth ( 5046): bindCode cb=true user=true
+12-11 18:50:08.592 I/kx_auth ( 5046): apply sCodeMode=true
+12-11 18:50:08.592 I/KX      ( 5046): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:50:08.657 I/KX      ( 5046): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:50:08.674 I/KX      ( 5046): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:50:08.957 I/TetheringManager( 5046): registerTetheringEventCallback:com.alijamal.aslive2
+12-11 18:50:08.958 I/KX      ( 5046): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:50:08.958 I/KX      ( 5046): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:50:08.969 I/KX      ( 5046): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:50:08.971 I/KX      ( 5046): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:50:09.370 I/kx_auth ( 5046): true
+12-11 18:50:09.371 I/chatty  ( 5046): uid=10077(com.alijamal.aslive2) identical 3 lines
+12-11 18:50:09.371 I/kx_auth ( 5046): true
+12-11 18:50:09.813 I/KX      ( 5046): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:50:09.813 I/KX      ( 5046): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:50:09.817 I/KX      ( 5046): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:50:09.817 I/KX      ( 5046): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:50:11.713 I/KX      ( 5046): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:50:11.714 I/KX      ( 5046): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:50:11.718 I/KX      ( 5046): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:50:11.718 I/KX      ( 5046): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
