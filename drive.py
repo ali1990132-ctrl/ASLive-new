@@ -57,9 +57,19 @@ def main():
     sh("root"); time.sleep(3)
     sh("shell", "logcat", "-c")
     sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
-    time.sleep(30)
-    with open(os.path.join(OUT, "err_full.txt"), "w") as f:
-        f.write(sh("logcat", "-d", "-v", "brief", "System.err:W", "AndroidRuntime:E", "kx_native:V", "*:S"))
+    t0=time.time()
+    while time.time()-t0<28:
+        if tap("دخول للتطبيق", 1): break
+        time.sleep(1)
+    time.sleep(6)
+    # code mode, type dummy code, activate
+    tap("دخول برمز", 3); time.sleep(2)
+    if tap("رمز التفعيل", 3):
+        sh("shell", "input", "text", "TESTCODE123"); time.sleep(1)
+        sh("shell", "input", "keyevent", "111"); time.sleep(1)
+    tap("ACTIVATE", 4); time.sleep(16)
+    with open(os.path.join(OUT, "act.txt"), "w") as f:
+        f.write(sh("logcat", "-d", "-v", "brief", "kx_act:V", "kx_native:V", "*:S"))
 
 try:
     main()
