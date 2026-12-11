@@ -1,14 +1,16 @@
 {
  "sections": {
   "matches": true,
-  "party": true,
+  "party": false,
   "social": true,
   "shop": true,
-  "games": true,
-  "pray": true,
-  "req": true,
-  "kids": true,
-  "quran_home": true
+  "games": false,
+  "pray": false,
+  "req": false,
+  "kids": false,
+  "quran_home": false,
+  "ad_login": false,
+  "shop_login": true
  },
  "emergency": {
   "on": false,
