@@ -87,7 +87,7 @@ def to_login(limit=90):
     return False
 
 def submit_code():
-    if not tap("كود التفعيل", 2): print("no code cb"); return
+    if not tap("كود التفعيل", 2, exact=True): print("no code cb"); return
     shot("b_checked"); report("b_checked")
     r=dump(); p = find("Active Code", r) or find("رمز التفعيل", r)
     print("code field:", p)
@@ -136,3 +136,5 @@ except Exception:
 # r1797014372
 
 # r1797014828
+
+# r1797015302
