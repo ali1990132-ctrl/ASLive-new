@@ -1,0 +1,63 @@
+--------- beginning of main
+12-11 19:16:17.960 W/lijamal.aslive( 4735): Unexpected CPU variant for X86 using defaults: x86
+12-11 19:16:17.964 E/lijamal.aslive( 4735): Not starting debugger since process cannot load the jdwp agent.
+12-11 19:16:18.023 D/NetworkSecurityConfig( 4735): Using Network Security Config from resource network_security_config debugBuild: false
+12-11 19:16:18.023 D/NetworkSecurityConfig( 4735): Using Network Security Config from resource network_security_config debugBuild: false
+12-11 19:16:18.053 D/libEGL  ( 4735): loaded /vendor/lib/egl/libEGL_emulation.so
+12-11 19:16:18.132 D/libEGL  ( 4735): loaded /vendor/lib/egl/libGLESv1_CM_emulation.so
+12-11 19:16:18.133 D/libEGL  ( 4735): loaded /vendor/lib/egl/libGLESv2_emulation.so
+12-11 19:16:18.165 I/FA      ( 4735): App measurement initialized, version: 133005
+12-11 19:16:18.165 I/FA      ( 4735): To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-11 19:16:18.165 I/FA      ( 4735): To enable faster debug mode event logging run:
+12-11 19:16:18.165 I/FA      ( 4735):   adb shell setprop debug.firebase.analytics.app com.alijamal.aslive2
+12-11 19:16:18.170 D/HostConnection( 4735): HostConnection::get() New Host Connection established 0xe9b551d0, tid 4760
+12-11 19:16:18.174 D/HostConnection( 4735): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-11 19:16:18.186 D/EGL_emulation( 4735): eglCreateContext: 0xe9b56d60: maj 3 min 0 rcv 3
+12-11 19:16:18.189 D/EGL_emulation( 4735): eglMakeCurrent: 0xe9b56d60: ver 3 0 (tinfo 0xe9eb8470) (first time)
+12-11 19:16:18.198 I/Gralloc4( 4735): mapper 4.x is not supported
+12-11 19:16:18.198 D/HostConnection( 4735): createUnique: call
+12-11 19:16:18.198 D/HostConnection( 4735): HostConnection::get() New Host Connection established 0xe9b66730, tid 4760
+12-11 19:16:18.198 D/goldfish-address-space( 4735): allocate: Ask for block of size 0x100
+12-11 19:16:18.198 D/goldfish-address-space( 4735): allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-11 19:16:18.204 D/HostConnection( 4735): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-11 19:16:18.219 I/FA      ( 4735): Tag Manager is not found and thus will not be used
+12-11 19:16:18.468 I/KX      ( 4735): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 19:16:18.485 I/KX      ( 4735): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 19:16:18.733 I/KX      ( 4735): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 19:16:18.745 I/KX      ( 4735): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 19:16:18.906 I/TetheringManager( 4735): registerTetheringEventCallback:com.alijamal.aslive2
+12-11 19:16:18.908 I/KX      ( 4735): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 19:16:18.909 I/KX      ( 4735): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 19:16:18.929 I/KX      ( 4735): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 19:16:18.935 I/KX      ( 4735): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 19:16:19.402 I/kx_auth ( 4735): route ENTER len=122
+12-11 19:16:19.407 I/kx_auth ( 4735): route active=true action=activation codeLen=12 userLen=0
+12-11 19:16:19.419 I/kx_auth ( 4735): server ok=false detail=UnknownHostException: Unable to resolve host "sukoluko.life": No address associated with hostname msg=تعذر الاتصال بالخادم: UnknownHostException hasHost=false hasUser=false
+12-11 19:16:19.422 W/System.err( 4735): java.lang.reflect.InvocationTargetException
+12-11 19:16:19.422 W/System.err( 4735): 	at java.lang.reflect.Method.invoke(Native Method)
+12-11 19:16:19.422 W/System.err( 4735): 	at com.kara.xt.Bridge.deliver(Bridge.java:543)
+12-11 19:16:19.422 W/System.err( 4735): 	at java.lang.reflect.Method.invoke(Native Method)
+12-11 19:16:19.422 W/System.err( 4735): 	at com.kara.xt.MaxAuth.deliver(MaxAuth.java:159)
+12-11 19:16:19.422 W/System.err( 4735): 	at com.kara.xt.MaxAuth$1.run(MaxAuth.java:140)
+12-11 19:16:19.422 W/System.err( 4735): 	at java.lang.Thread.run(Thread.java:923)
+12-11 19:16:19.422 W/System.err( 4735): Caused by: android.view.ViewRootImpl$CalledFromWrongThreadException: Only the original thread that created a view hierarchy can touch its views.
+12-11 19:16:19.422 W/System.err( 4735): 	at android.view.ViewRootImpl.checkThread(ViewRootImpl.java:8811)
+12-11 19:16:19.422 W/System.err( 4735): 	at android.view.ViewRootImpl.requestLayout(ViewRootImpl.java:1606)
+12-11 19:16:19.422 W/System.err( 4735): 	at android.view.View.requestLayout(View.java:25390)
+12-11 19:16:19.422 I/chatty  ( 4735): uid=10077(com.alijamal.aslive2) identical 6 lines
+12-11 19:16:19.422 W/System.err( 4735): 	at android.view.View.requestLayout(View.java:25390)
+12-11 19:16:19.422 W/System.err( 4735): 	at androidx.constraintlayout.widget.ConstraintLayout.requestLayout(r8-map-id-7bbcbc2355f16023274c55de1c44b22ecf0e0dd75b726f5a660a144e89f8fd6c:3)
+12-11 19:16:19.422 W/System.err( 4735): 	at android.view.View.requestLayout(View.java:25390)
+12-11 19:16:19.422 W/System.err( 4735): 	at android.view.View.setFlags(View.java:16128)
+12-11 19:16:19.422 W/System.err( 4735): 	at android.view.View.setVisibility(View.java:11719)
+12-11 19:16:19.422 W/System.err( 4735): 	at com.mbm_soft.maxshowtv.ui.intro.IntroActivity.z(r8-map-id-7bbcbc2355f16023274c55de1c44b22ecf0e0dd75b726f5a660a144e89f8fd6c:10)
+12-11 19:16:19.422 W/System.err( 4735): 	at com.mbm_soft.maxshowtv.ui.intro.IntroViewModel.onActivationDataReceived(r8-map-id-7bbcbc2355f16023274c55de1c44b22ecf0e0dd75b726f5a660a144e89f8fd6c:90)
+12-11 19:16:19.422 W/System.err( 4735): 	... 6 more
+12-11 19:16:19.709 I/KX      ( 4735): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 19:16:19.710 I/KX      ( 4735): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 19:16:19.714 I/KX      ( 4735): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 19:16:19.715 I/KX      ( 4735): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 19:16:21.609 I/KX      ( 4735): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 19:16:21.609 I/KX      ( 4735): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 19:16:21.615 I/KX      ( 4735): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 19:16:21.615 I/KX      ( 4735): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]

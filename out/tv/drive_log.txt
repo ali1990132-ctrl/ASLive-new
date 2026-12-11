@@ -1,0 +1,17 @@
+Performing Streamed Install
+Success
+
+login reached: True
+shot a_login
+shot b_checked
+code field: (1402, 346, (1173, 307, 1631, 385))
+activate at: (1402, 577, (1173, 529, 1631, 625))
+shot c_1s
+shot c_5s
+shot c_15s
+shot c_30s
+shot d_relaunch_6s
+shot d_relaunch_15s
+shot d_relaunch_30s
+login reached after relaunch: False
+shot d_login2
