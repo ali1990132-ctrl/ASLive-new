@@ -54,11 +54,22 @@ def scroll_down():
 def back(): sh("shell", "input", "keyevent", "4"); time.sleep(2)
 
 def main():
+    sh("root"); time.sleep(3)
     sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
-    time.sleep(16)
-    shot("f1_launch"); report("f1_launch")
-    tap("دخول للتطبيق", 3); time.sleep(4)
-    shot("f2_login"); report("f2_login")
+    t0=time.time()
+    while time.time()-t0<25:
+        if tap("دخول للتطبيق", 1): break
+        time.sleep(1)
+    time.sleep(4)
+    shot("c1_login"); report("c1_login")
+    # type into the activation-code field
+    ok = tap("رمز التفعيل", 3)
+    if ok:
+        sh("shell", "input", "text", "TEST12345"); time.sleep(2)
+        shot("c2_typed")
+    d = "/data/data/" + PKG + "/shared_prefs/snap_pref.xml"
+    with open(os.path.join(OUT, "snap.txt"), "w") as f:
+        f.write("tapped=%s\n" % ok + sh("shell", "cat", d))
     with open(os.path.join(OUT, "native.txt"), "w") as f:
         f.write(sh("logcat", "-d", "-v", "brief", "kx_native:V", "AndroidRuntime:E", "*:S"))
     with open(os.path.join(OUT, "crash.txt"), "w") as f:
