@@ -1,7 +1,7 @@
-Performing Streamed Install
-Success
-
-orig edits: 1
-shot c1_orig_typed
-orig activate found: 1
-shot c2_orig_result
+NOT FOUND: دخول للتطبيق
+NOT FOUND: دخول للتطبيق
+NOT FOUND: دخول للتطبيق
+NOT FOUND: دخول للتطبيق
+NOT FOUND: دخول للتطبيق
+shot f1_login
+shot f2_after
