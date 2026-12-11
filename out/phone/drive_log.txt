@@ -1,4 +1,10 @@
 NOT FOUND: دخول للتطبيق
 NOT FOUND: دخول للتطبيق
-shot c1_login
-shot c2_typed
+NOT FOUND: دخول للتطبيق
+NOT FOUND: دخول للتطبيق
+NOT FOUND: دخول للتطبيق
+NOT FOUND: دخول للتطبيق
+NOT FOUND: دخول للتطبيق
+NOT FOUND: دخول للتطبيق
+NOT FOUND: دخول للتطبيق
+shot v1_login
