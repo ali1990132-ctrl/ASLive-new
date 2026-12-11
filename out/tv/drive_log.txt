@@ -1,2 +1,3 @@
+NOT FOUND: دخول للتطبيق
 shot c1_login
-NOT FOUND: رمز التفعيل
+shot c2_typed
