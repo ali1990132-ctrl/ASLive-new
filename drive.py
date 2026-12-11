@@ -57,21 +57,16 @@ def main():
     sh("root"); time.sleep(3)
     sh("shell", "logcat", "-c")
     sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
-    t0=time.time()
-    while time.time()-t0<28:
-        if tap("دخول للتطبيق", 1): break
-        time.sleep(1)
-    time.sleep(6)
-    shot("f1_login"); report("f1_login")
-    tap("دخول برمز", 3); time.sleep(2)
-    if tap("رمز التفعيل", 3):
-        sh("shell", "input", "text", "TESTCODE123"); time.sleep(1)
-    tap("ACTIVATE", 3); time.sleep(14)
-    shot("f2_after"); report("f2_after")
-    with open(os.path.join(OUT, "err.txt"), "w") as f:
-        f.write(sh("logcat", "-d", "-v", "brief", "kx_native:V", "AndroidRuntime:E", "System.err:W", "*:S"))
-    with open(os.path.join(OUT, "crash.txt"), "w") as f:
-        f.write(sh("logcat", "-d", "-b", "crash"))
+    time.sleep(35)
+    pid = sh("shell", "pidof", PKG).strip()
+    print("app pid:", pid)
+    lg = sh("logcat", "-d", "-v", "brief")
+    keep = []
+    for ln in lg.splitlines():
+        low = ln.lower()
+        if any(k in low for k in ["firebase","remoteconfig","remote_config","installations","configmanager","kx_native","unsatisfied","no implementation","maxshow","aslive"]):
+            keep.append(ln)
+    with open(os.path.join(OUT, "fb.txt"), "w") as f: f.write("pid=%s\n" % pid + "\n".join(keep[:400]))
 
 try:
     main()
