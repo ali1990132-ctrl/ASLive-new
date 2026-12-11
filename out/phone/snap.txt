@@ -1,8 +1,6 @@
-tapped=True
 <?xml version='1.0' encoding='utf-8' standalone='yes' ?>
 <map>
-    <string name="PREF_KEY_MAC_ADDRESS">d2:15:bd:34:d1:d8</string>
-    <string name="PREF_KEY_SERIAL_NUMBER">d2:15:bd:34:d1:d8</string>
-    <string name="PREF_KEY_ACTIVE_CODE">TEST12345</string>
+    <string name="PREF_KEY_MAC_ADDRESS">0e:c3:aa:a3:bf:aa</string>
+    <string name="PREF_KEY_SERIAL_NUMBER">0e:c3:aa:a3:bf:aa</string>
     <boolean name="PREF_KEY_ACTIVATION_TYPE" value="true" />
 </map>
