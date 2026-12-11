@@ -54,6 +54,9 @@ def scroll_down():
 def back(): sh("shell", "input", "keyevent", "4"); time.sleep(2)
 
 def logs(name):
+    pid = sh("shell","pidof",PKG).strip()
+    if pid:
+        with open(os.path.join(OUT,name+"_pid.txt"),"w") as f: f.write(sh("logcat","-d","-v","time","--pid",pid)[-60000:])
     lg = sh("logcat", "-d", "-v", "time")
     keep=[l for l in lg.splitlines() if any(k in l for k in ["kx_","AndroidRuntime","FATAL","com.kara","System.err"])]
     with open(os.path.join(OUT,name+".txt"),"w") as f: f.write("\n".join(keep[-400:]))
@@ -92,7 +95,10 @@ def submit_code():
         sh("shell","input","tap",str(p[0]),str(p[1])); time.sleep(1)
         sh("shell","input","text","000000000000"); time.sleep(1)
         sh("shell","input","keyevent","111"); time.sleep(1)
-    if not tap("ACTIVATE", 2, exact=True): tap("تفعيل", 2, exact=True)
+    r=dump(); p=find("ACTIVATE", r, exact=True) or find("تفعيل", r, exact=True)
+    print("activate at:", p)
+    if p: sh("shell","input","tap",str(p[0]),str(p[1]))
+    time.sleep(1.5); shot("c_1s")
     for t in (5, 15, 30):
         time.sleep(5 if t==5 else (10 if t==15 else 15))
         shot("c_%ds"%t); report("c_%ds"%t)
@@ -124,3 +130,5 @@ except Exception:
 # r1797003284
 
 # r1797003621
+
+# r1797004086
