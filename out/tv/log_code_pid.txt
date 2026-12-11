@@ -1,0 +1,77 @@
+--------- beginning of main
+12-11 18:41:41.000 W/lijamal.aslive( 3392): Unexpected CPU variant for X86 using defaults: x86
+12-11 18:41:41.006 E/lijamal.aslive( 3392): Not starting debugger since process cannot load the jdwp agent.
+12-11 18:41:41.058 D/NetworkSecurityConfig( 3392): Using Network Security Config from resource network_security_config debugBuild: false
+12-11 18:41:41.058 D/NetworkSecurityConfig( 3392): Using Network Security Config from resource network_security_config debugBuild: false
+12-11 18:41:41.239 D/libEGL  ( 3392): loaded /vendor/lib/egl/libEGL_emulation.so
+12-11 18:41:41.243 D/libEGL  ( 3392): loaded /vendor/lib/egl/libGLESv1_CM_emulation.so
+12-11 18:41:41.245 D/libEGL  ( 3392): loaded /vendor/lib/egl/libGLESv2_emulation.so
+12-11 18:41:41.386 I/FA      ( 3392): App measurement initialized, version: 133005
+12-11 18:41:41.386 I/FA      ( 3392): To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-11 18:41:41.386 I/FA      ( 3392): To enable faster debug mode event logging run:
+12-11 18:41:41.386 I/FA      ( 3392):   adb shell setprop debug.firebase.analytics.app com.alijamal.aslive2
+12-11 18:41:41.408 D/HostConnection( 3392): HostConnection::get() New Host Connection established 0xe8e9bc20, tid 3424
+12-11 18:41:41.416 D/HostConnection( 3392): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-11 18:41:41.449 D/EGL_emulation( 3392): eglCreateContext: 0xe8ea5460: maj 3 min 0 rcv 3
+12-11 18:41:41.451 D/EGL_emulation( 3392): eglMakeCurrent: 0xe8ea5460: ver 3 0 (tinfo 0xe91f7ef0) (first time)
+12-11 18:41:41.466 I/Gralloc4( 3392): mapper 4.x is not supported
+12-11 18:41:41.466 D/HostConnection( 3392): createUnique: call
+12-11 18:41:41.467 D/HostConnection( 3392): HostConnection::get() New Host Connection established 0xe8ea5ee0, tid 3424
+12-11 18:41:41.467 D/goldfish-address-space( 3392): allocate: Ask for block of size 0x100
+12-11 18:41:41.467 D/goldfish-address-space( 3392): allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-11 18:41:41.476 D/HostConnection( 3392): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-11 18:41:41.712 I/FA      ( 3392): Tag Manager is not found and thus will not be used
+12-11 18:41:41.814 I/kx_auth ( 3392): bindCode cb=true user=true
+12-11 18:41:42.082 I/KX      ( 3392): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:41:42.082 I/KX      ( 3392): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:41:42.400 I/TetheringManager( 3392): registerTetheringEventCallback:com.alijamal.aslive2
+12-11 18:41:42.401 I/KX      ( 3392): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:41:42.402 I/KX      ( 3392): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:41:42.426 I/KX      ( 3392): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:41:42.490 I/KX      ( 3392): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:41:42.698 W/System  ( 3392): Ignoring header If-None-Match because its value was null.
+12-11 18:41:42.955 I/KX      ( 3392): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:41:42.955 I/KX      ( 3392): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:41:42.972 I/KX      ( 3392): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:41:42.974 I/KX      ( 3392): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:41:43.390 W/System.err( 3392): java.io.FileNotFoundException: /sys/class/net/eth0/address: open failed: EACCES (Permission denied)
+12-11 18:41:43.390 W/System.err( 3392): 	at libcore.io.IoBridge.open(IoBridge.java:492)
+12-11 18:41:43.390 W/System.err( 3392): 	at java.io.FileInputStream.<init>(FileInputStream.java:160)
+12-11 18:41:43.390 W/System.err( 3392): 	at java.io.FileInputStream.<init>(FileInputStream.java:115)
+12-11 18:41:43.390 W/System.err( 3392): 	at java.io.FileReader.<init>(FileReader.java:58)
+12-11 18:41:43.390 W/System.err( 3392): 	at com.mbm_soft.maxshowtv.ui.intro.IntroActivity.onRequestPermissionsResult(r8-map-id-7bbcbc2355f16023274c55de1c44b22ecf0e0dd75b726f5a660a144e89f8fd6c:359)
+12-11 18:41:43.390 W/System.err( 3392): 	at android.app.Activity.dispatchRequestPermissionsResult(Activity.java:8466)
+12-11 18:41:43.391 W/System.err( 3392): 	at android.app.Activity.dispatchActivityResult(Activity.java:8314)
+12-11 18:41:43.391 W/System.err( 3392): 	at android.app.ActivityThread.deliverResults(ActivityThread.java:5008)
+12-11 18:41:43.391 W/System.err( 3392): 	at android.app.ActivityThread.handleSendResult(ActivityThread.java:5056)
+12-11 18:41:43.391 W/System.err( 3392): 	at android.app.servertransaction.ActivityResultItem.execute(ActivityResultItem.java:51)
+12-11 18:41:43.391 W/System.err( 3392): 	at android.app.servertransaction.TransactionExecutor.executeCallbacks(TransactionExecutor.java:135)
+12-11 18:41:43.391 W/System.err( 3392): 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:95)
+12-11 18:41:43.391 W/System.err( 3392): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2066)
+12-11 18:41:43.391 W/System.err( 3392): 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-11 18:41:43.391 W/System.err( 3392): 	at android.os.Looper.loop(Looper.java:223)
+12-11 18:41:43.391 W/System.err( 3392): 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-11 18:41:43.391 W/System.err( 3392): 	at java.lang.reflect.Method.invoke(Native Method)
+12-11 18:41:43.391 W/System.err( 3392): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-11 18:41:43.391 W/System.err( 3392): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-11 18:41:43.391 W/System.err( 3392): Caused by: android.system.ErrnoException: open failed: EACCES (Permission denied)
+12-11 18:41:43.391 W/System.err( 3392): 	at libcore.io.Linux.open(Native Method)
+12-11 18:41:43.391 W/System.err( 3392): 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-11 18:41:43.391 W/System.err( 3392): 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:254)
+12-11 18:41:43.391 W/System.err( 3392): 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-11 18:41:43.391 W/System.err( 3392): 	at android.app.ActivityThread$AndroidOs.open(ActivityThread.java:7542)
+12-11 18:41:43.391 W/System.err( 3392): 	at libcore.io.IoBridge.open(IoBridge.java:478)
+12-11 18:41:43.391 W/System.err( 3392): 	... 18 more
+12-11 18:41:43.372 W/lijamal.aslive2( 3392): type=1400 audit(0.0:56): avc: denied { search } for name="net" dev="sysfs" ino=4913 scontext=u:r:untrusted_app:s0:c77,c256,c512,c768 tcontext=u:object_r:sysfs_net:s0 tclass=dir permissive=0 app=com.alijamal.aslive2
+12-11 18:41:44.855 I/KX      ( 3392): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:41:44.856 I/KX      ( 3392): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:41:44.870 I/KX      ( 3392): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:41:44.871 I/KX      ( 3392): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:42:03.582 D/CompatibilityChangeReporter( 3392): Compat change id reported: 150939131; UID 10077; state: ENABLED
+12-11 18:42:06.202 D/CompatibilityChangeReporter( 3392): Compat change id reported: 147798919; UID 10077; state: ENABLED
+12-11 18:42:06.202 E/Toast   ( 3392): getYOffset() shouldn't be called on text toasts, the result may not reflect actual values.
+12-11 18:42:06.202 E/Toast   ( 3392): setGravity() shouldn't be called on text toasts, the values won't be used
+12-11 18:42:32.823 W/lijamal.aslive( 3392): Checksum mismatch for dex base.apk
+12-11 18:42:32.823 W/lijamal.aslive( 3392): Could not add methods to the existing profiler. Clearing the profile data.
+12-11 18:42:32.831 I/AssistStructure( 3392): Flattened final assist data: 7968 bytes, containing 1 windows, 76 views
+12-11 18:42:33.225 I/AssistStructure( 3392): Flattened final assist data: 7968 bytes, containing 1 windows, 76 views
