@@ -62,17 +62,20 @@ def main():
         if tap("دخول للتطبيق", 1): break
         time.sleep(1)
     time.sleep(4)
-    shot("n1_login"); report("n1_login")
-    # try user/pass to see server response path
-    if tap("Email", 2): sh("shell", "input", "text", "testuser"); time.sleep(1)
-    if tap("Password", 2): sh("shell", "input", "text", "testpass"); time.sleep(1)
-    sh("shell", "input", "keyevent", "4"); time.sleep(1)
+    shot("t1_login"); report("t1_login")
+    # switch to code mode
+    tap("دخول برمز", 3); time.sleep(2)
+    shot("t2_codemode"); report("t2_codemode")
+    # type a code into the (now relabelled) username box and press ACTIVATE
+    if tap("رمز التفعيل", 3):
+        sh("shell", "input", "text", "CODE999"); time.sleep(1)
+        sh("shell", "input", "keyevent", "4"); time.sleep(1)
+    d = "/data/data/" + PKG + "/shared_prefs/snap_pref.xml"
+    pre = sh("shell", "cat", d)
     tap("ACTIVATE", 3); time.sleep(10)
-    shot("n2_after"); report("n2_after")
-    with open(os.path.join(OUT, "native.txt"), "w") as f:
-        f.write(sh("logcat", "-d", "-v", "brief", "kx_native:V", "AndroidRuntime:E", "System.err:W", "*:S"))
-    with open(os.path.join(OUT, "crash.txt"), "w") as f:
-        f.write(sh("logcat", "-d", "-b", "crash"))
+    shot("t3_after_code_activate"); report("t3_after_code_activate")
+    with open(os.path.join(OUT, "snap.txt"), "w") as f: f.write(pre)
+    with open(os.path.join(OUT, "crash.txt"), "w") as f: f.write(sh("logcat", "-d", "-b", "crash"))
 
 try:
     main()
