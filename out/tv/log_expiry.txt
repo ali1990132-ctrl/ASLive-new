@@ -1,5 +1,0 @@
---------- beginning of system
---------- beginning of main
-I/kx_expiry( 3233): bind com.mbm_soft.maxshowtv.ui.intro.IntroActivity@3ffb3c9
-I/kx_expiry( 3233): show com.mbm_soft.maxshowtv.ui.intro.IntroActivity@3ffb3c9 انتهاء صلاحية الحساب: 07-12-2027
-I/kx_expiry( 3233): pill added

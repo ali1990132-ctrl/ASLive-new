@@ -74,27 +74,37 @@ def probe():
             print("PROBE",mode,"ERR",repr(e))
 
 def main():
-    probe()
     sh("uninstall", PKG)
     print(sh("install", "-r", "-g", "app.apk"))
     sh("shell", "logcat", "-c")
     sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
-    for t in (10, 25, 45):
-        time.sleep(t - (0 if t==10 else (10 if t==25 else 25)))
-        shot("a_%ds"%t); report("a_%ds"%t)
-    logs("log_start")
+    time.sleep(20)
+    tap("دخول للتطبيق", 4)
+    shot("a_login"); report("a_login")
     if tap("كود التفعيل", 2):
         shot("b_checked"); report("b_checked")
         p = find("رمز التفعيل")
+        print("code field:", p)
         if p:
             sh("shell","input","tap",str(p[0]),str(p[1])); time.sleep(1)
             sh("shell","input","text","000000000000"); time.sleep(1)
-            sh("shell","input","keyevent","4"); time.sleep(1)
+            sh("shell","input","keyevent","111"); time.sleep(1)
         tap("تفعيل", 2, exact=True)
-        time.sleep(25)
-        shot("c_after_code"); report("c_after_code"); logs("log_code")
+        for t in (5, 15, 30):
+            time.sleep(5 if t==5 else (10 if t==15 else 15))
+            shot("c_%ds"%t); report("c_%ds"%t)
     else:
         print("code checkbox not found")
+    logs("log_code")
+    sh("shell","logcat","-c")
+    sh("shell","am","force-stop",PKG); time.sleep(2)
+    sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
+    for t in (6, 15, 30):
+        time.sleep(6 if t==6 else (9 if t==15 else 15))
+        shot("d_relaunch_%ds"%t); report("d_relaunch_%ds"%t)
+    tap("دخول للتطبيق", 3)
+    shot("d_after_ad"); report("d_after_ad")
+    logs("log_relaunch")
 
 try:
     main()

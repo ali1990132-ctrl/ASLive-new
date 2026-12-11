@@ -1,1 +1,0 @@
-I/kx_native( 3389): libapp loaded OK

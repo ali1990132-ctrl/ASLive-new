@@ -1,6 +1,0 @@
---------- beginning of kernel
---------- beginning of main
---------- beginning of system
-I/kx_expiry( 4838): bind com.mbm_soft.maxshowtv.ui.intro.IntroActivity@503ebd7
-I/kx_expiry( 4838): show com.mbm_soft.maxshowtv.ui.intro.IntroActivity@503ebd7 انتهاء صلاحية الحساب: 07-12-2027
-I/kx_expiry( 4838): pill added

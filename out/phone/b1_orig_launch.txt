@@ -1,7 +1,0 @@
-EditText [799,347,1476,450] C Active Code
-CheckBox [799,461,1476,540] C Active Code Activation
-Button [799,551,1476,677] C ACTIVATE
-TextView [799,688,1476,745] - 76:f2:5c:5f:2b:c0
-TextView [21,1010,97,1059] - v1.25
-LinearLayout [1896,934,2227,1033] C 
-TextView [1928,955,2158,1012] - 🇬🇧  English
