@@ -1,0 +1,64 @@
+--------- beginning of main
+12-11 19:16:39.038 W/lijamal.aslive( 6480): Unexpected CPU variant for X86 using defaults: x86_64
+12-11 19:16:39.150 D/NetworkSecurityConfig( 6480): Using Network Security Config from resource network_security_config debugBuild: false
+12-11 19:16:39.150 D/NetworkSecurityConfig( 6480): Using Network Security Config from resource network_security_config debugBuild: false
+12-11 19:16:39.404 D/libEGL  ( 6480): loaded /vendor/lib64/egl/libEGL_emulation.so
+12-11 19:16:39.407 D/libEGL  ( 6480): loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-11 19:16:39.452 D/libEGL  ( 6480): loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-11 19:16:39.718 I/FA      ( 6480): App measurement initialized, version: 133005
+12-11 19:16:39.718 I/FA      ( 6480): To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-11 19:16:39.718 I/FA      ( 6480): To enable faster debug mode event logging run:
+12-11 19:16:39.718 I/FA      ( 6480):   adb shell setprop debug.firebase.analytics.app com.alijamal.aslive2
+12-11 19:16:39.756 I/Choreographer( 6480): Skipped 31 frames!  The application may be doing too much work on its main thread.
+12-11 19:16:39.829 D/HostConnection( 6480): HostConnection::get() New Host Connection established 0x76b2711b4390, tid 6509
+12-11 19:16:39.833 D/HostConnection( 6480): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-11 19:16:39.878 D/EGL_emulation( 6480): eglCreateContext: 0x76b2612012a0: maj 3 min 0 rcv 3
+12-11 19:16:39.904 D/EGL_emulation( 6480): eglMakeCurrent: 0x76b2612012a0: ver 3 0 (tinfo 0x76b2012080b0) (first time)
+12-11 19:16:39.949 I/FA      ( 6480): Tag Manager is not found and thus will not be used
+12-11 19:16:39.969 I/Gralloc4( 6480): mapper 4.x is not supported
+12-11 19:16:39.976 D/HostConnection( 6480): createUnique: call
+12-11 19:16:39.977 D/HostConnection( 6480): HostConnection::get() New Host Connection established 0x76b2711b3490, tid 6509
+12-11 19:16:40.017 D/HostConnection( 6480): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-11 19:16:40.701 I/OpenGLRenderer( 6480): Davey! duration=1433ms; Flags=1, IntendedVsync=140718640243, Vsync=141235306889, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=141240498834, AnimationStart=141240499475, PerformTraversalsStart=141241898502, DrawStart=141506281665, SyncQueued=141506888075, SyncStart=141539973000, IssueDrawCommandsStart=141540085290, SwapBuffers=142130355521, FrameCompleted=142185415769, DequeueBufferDuration=39273, QueueBufferDuration=2284379, GpuCompleted=2563467345148232566, 
+12-11 19:16:40.714 I/KX      ( 6480): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 19:16:40.720 I/KX      ( 6480): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 19:16:40.766 I/Choreographer( 6480): Skipped 59 frames!  The application may be doing too much work on its main thread.
+12-11 19:16:40.820 I/TetheringManager( 6480): registerTetheringEventCallback:com.alijamal.aslive2
+12-11 19:16:40.821 I/KX      ( 6480): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 19:16:40.822 I/KX      ( 6480): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 19:16:40.880 I/KX      ( 6480): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 19:16:40.880 I/KX      ( 6480): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 19:16:40.921 I/KX      ( 6480): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 19:16:40.928 I/KX      ( 6480): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 19:16:41.131 I/OpenGLRenderer( 6480): Davey! duration=1360ms; Flags=0, IntendedVsync=141252013666, Vsync=142235346960, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=142250211643, AnimationStart=142250213016, PerformTraversalsStart=142250256186, DrawStart=142269285358, SyncQueued=142281115120, SyncStart=142283046581, IssueDrawCommandsStart=142299667043, SwapBuffers=142605722615, FrameCompleted=142614924378, DequeueBufferDuration=40254, QueueBufferDuration=801534, GpuCompleted=-502761581221019727, 
+12-11 19:16:41.203 I/KX      ( 6480): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 19:16:41.203 I/KX      ( 6480): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 19:16:41.226 I/KX      ( 6480): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 19:16:41.231 I/KX      ( 6480): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 19:16:42.187 I/kx_auth ( 6480): route ENTER len=131
+12-11 19:16:42.213 I/kx_auth ( 6480): route active=true action=activation codeLen=12 userLen=0
+12-11 19:16:42.227 I/kx_auth ( 6480): server ok=false detail=UnknownHostException: Unable to resolve host "sukoluko.life": No address associated with hostname msg=تعذر الاتصال بالخادم: UnknownHostException hasHost=false hasUser=false
+12-11 19:16:42.251 W/System.err( 6480): java.lang.reflect.InvocationTargetException
+12-11 19:16:42.251 W/System.err( 6480): 	at java.lang.reflect.Method.invoke(Native Method)
+12-11 19:16:42.251 W/System.err( 6480): 	at com.kara.xt.Bridge.deliver(Bridge.java:543)
+12-11 19:16:42.251 W/System.err( 6480): 	at java.lang.reflect.Method.invoke(Native Method)
+12-11 19:16:42.251 W/System.err( 6480): 	at com.kara.xt.MaxAuth.deliver(MaxAuth.java:159)
+12-11 19:16:42.251 W/System.err( 6480): 	at com.kara.xt.MaxAuth$1.run(MaxAuth.java:140)
+12-11 19:16:42.251 W/System.err( 6480): 	at java.lang.Thread.run(Thread.java:923)
+12-11 19:16:42.251 W/System.err( 6480): Caused by: android.view.ViewRootImpl$CalledFromWrongThreadException: Only the original thread that created a view hierarchy can touch its views.
+12-11 19:16:42.251 W/System.err( 6480): 	at android.view.ViewRootImpl.checkThread(ViewRootImpl.java:8798)
+12-11 19:16:42.251 W/System.err( 6480): 	at android.view.ViewRootImpl.requestLayout(ViewRootImpl.java:1606)
+12-11 19:16:42.251 W/System.err( 6480): 	at android.view.View.requestLayout(View.java:25390)
+12-11 19:16:42.251 I/chatty  ( 6480): uid=10168(com.alijamal.aslive2) identical 6 lines
+12-11 19:16:42.252 W/System.err( 6480): 	at android.view.View.requestLayout(View.java:25390)
+12-11 19:16:42.252 W/System.err( 6480): 	at androidx.constraintlayout.widget.ConstraintLayout.requestLayout(r8-map-id-7bbcbc2355f16023274c55de1c44b22ecf0e0dd75b726f5a660a144e89f8fd6c:3)
+12-11 19:16:42.252 W/System.err( 6480): 	at android.view.View.requestLayout(View.java:25390)
+12-11 19:16:42.252 W/System.err( 6480): 	at android.view.View.setFlags(View.java:16128)
+12-11 19:16:42.252 W/System.err( 6480): 	at android.view.View.setVisibility(View.java:11719)
+12-11 19:16:42.252 W/System.err( 6480): 	at com.mbm_soft.maxshowtv.ui.intro.IntroActivity.z(r8-map-id-7bbcbc2355f16023274c55de1c44b22ecf0e0dd75b726f5a660a144e89f8fd6c:10)
+12-11 19:16:42.252 W/System.err( 6480): 	at com.mbm_soft.maxshowtv.ui.intro.IntroViewModel.onActivationDataReceived(r8-map-id-7bbcbc2355f16023274c55de1c44b22ecf0e0dd75b726f5a660a144e89f8fd6c:90)
+12-11 19:16:42.252 W/System.err( 6480): 	... 6 more
+12-11 19:16:42.940 I/KX      ( 6480): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 19:16:42.941 I/KX      ( 6480): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 19:16:42.944 I/KX      ( 6480): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 19:16:42.944 I/KX      ( 6480): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
