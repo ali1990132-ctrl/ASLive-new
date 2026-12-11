@@ -55,15 +55,25 @@ def back(): sh("shell", "input", "keyevent", "4"); time.sleep(2)
 
 def main():
     sh("root"); time.sleep(3)
+    sh("shell", "logcat", "-c")
     sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
     t0=time.time()
     while time.time()-t0<25:
         if tap("دخول للتطبيق", 1): break
         time.sleep(1)
     time.sleep(4)
-    shot("v1_login"); report("v1_login")
-    with open(os.path.join(OUT, "crash.txt"), "w") as f:
-        f.write(sh("logcat", "-d", "-b", "crash"))
+    # user/pass path: type Email + Password, then ACTIVATE
+    if tap("Email", 2):
+        sh("shell", "input", "text", "testuser"); time.sleep(1)
+    if tap("Password", 2):
+        sh("shell", "input", "text", "testpass"); time.sleep(1)
+    sh("shell", "input", "keyevent", "4")  # hide keyboard
+    time.sleep(1)
+    tapped = tap("ACTIVATE", 3)
+    time.sleep(10)
+    shot("a1_after_activate"); report("a1_after_activate")
+    with open(os.path.join(OUT, "full.txt"), "w") as f:
+        f.write("tapped_activate=%s\n" % tapped + sh("shell", "logcat", "-d", "-v", "time"))
 
 try:
     main()
