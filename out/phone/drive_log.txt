@@ -1,4 +1,11 @@
+PROBE active ERR URLError(gaierror(-2, 'Name or service not known'))
+PROBE login ERR URLError(gaierror(-2, 'Name or service not known'))
 Performing Streamed Install
 Success
 
-pid: 5376
+shot a_10s
+dump fail no element found: line 1, column 0
+shot a_25s
+shot a_45s
+NOT FOUND: كود التفعيل
+code checkbox not found
