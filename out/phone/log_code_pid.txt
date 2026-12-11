@@ -1,0 +1,79 @@
+--------- beginning of main
+12-11 18:49:24.179 W/lijamal.aslive( 5349): Unexpected CPU variant for X86 using defaults: x86_64
+12-11 18:49:24.262 D/NetworkSecurityConfig( 5349): Using Network Security Config from resource network_security_config debugBuild: false
+12-11 18:49:24.262 D/NetworkSecurityConfig( 5349): Using Network Security Config from resource network_security_config debugBuild: false
+12-11 18:49:25.041 D/libEGL  ( 5349): loaded /vendor/lib64/egl/libEGL_emulation.so
+12-11 18:49:25.042 D/libEGL  ( 5349): loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-11 18:49:25.044 D/libEGL  ( 5349): loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-11 18:49:25.337 I/Choreographer( 5349): Skipped 49 frames!  The application may be doing too much work on its main thread.
+12-11 18:49:25.435 D/HostConnection( 5349): HostConnection::get() New Host Connection established 0x7c35d7f469d0, tid 5395
+12-11 18:49:25.451 D/HostConnection( 5349): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-11 18:49:25.597 D/EGL_emulation( 5349): eglCreateContext: 0x7c35c7f72440: maj 3 min 0 rcv 3
+12-11 18:49:25.609 D/EGL_emulation( 5349): eglMakeCurrent: 0x7c35c7f72440: ver 3 0 (tinfo 0x7c3567f91bc0) (first time)
+12-11 18:49:25.677 I/Gralloc4( 5349): mapper 4.x is not supported
+12-11 18:49:25.680 D/HostConnection( 5349): createUnique: call
+12-11 18:49:25.680 D/HostConnection( 5349): HostConnection::get() New Host Connection established 0x7c35d7f45ad0, tid 5395
+12-11 18:49:25.751 D/HostConnection( 5349): HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-11 18:49:26.089 I/FA      ( 5349): App measurement initialized, version: 133005
+12-11 18:49:26.089 I/FA      ( 5349): To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-11 18:49:26.089 I/FA      ( 5349): To enable faster debug mode event logging run:
+12-11 18:49:26.089 I/FA      ( 5349):   adb shell setprop debug.firebase.analytics.app com.alijamal.aslive2
+12-11 18:49:26.250 I/OpenGLRenderer( 5349): Davey! duration=1731ms; Flags=1, IntendedVsync=59922572341, Vsync=60739238975, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=60744548637, AnimationStart=60744549431, PerformTraversalsStart=60744618800, DrawStart=61200230782, SyncQueued=61202980824, SyncStart=61206041209, IssueDrawCommandsStart=61206080641, SwapBuffers=61532514042, FrameCompleted=61657500759, DequeueBufferDuration=254849, QueueBufferDuration=4908103, GpuCompleted=0, 
+12-11 18:49:26.278 I/kx_auth ( 5349): bindCode cb=true user=true
+12-11 18:49:26.279 I/kx_auth ( 5349): apply sCodeMode=false
+12-11 18:49:26.360 I/lijamal.aslive( 5349): Background young concurrent copying GC freed 29237(2344KB) AllocSpace objects, 9(372KB) LOS objects, 85% free, 4259KB/28MB, paused 20us total 181.816ms
+12-11 18:49:26.434 I/Choreographer( 5349): Skipped 65 frames!  The application may be doing too much work on its main thread.
+12-11 18:49:26.525 I/TetheringManager( 5349): registerTetheringEventCallback:com.alijamal.aslive2
+12-11 18:49:26.574 I/KX      ( 5349): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:49:26.581 I/KX      ( 5349): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:49:26.648 I/KX      ( 5349): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:49:26.657 I/KX      ( 5349): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:49:26.882 I/OpenGLRenderer( 5349): Davey! duration=1534ms; Flags=0, IntendedVsync=60755896867, Vsync=61839230157, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=61842231952, AnimationStart=61842232903, PerformTraversalsStart=61842261856, DrawStart=61901713952, SyncQueued=61903627376, SyncStart=61903809316, IssueDrawCommandsStart=61909033790, SwapBuffers=62268953719, FrameCompleted=62290406109, DequeueBufferDuration=73920, QueueBufferDuration=256561, GpuCompleted=0, 
+12-11 18:49:26.900 I/KX      ( 5349): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:49:26.900 I/KX      ( 5349): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:49:26.936 I/KX      ( 5349): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:49:26.971 I/KX      ( 5349): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:49:27.218 I/FA      ( 5349): Tag Manager is not found and thus will not be used
+12-11 18:49:27.651 W/System  ( 5349): Ignoring header If-None-Match because its value was null.
+12-11 18:49:28.614 I/KX      ( 5349): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:49:28.614 I/KX      ( 5349): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:49:28.632 I/KX      ( 5349): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:49:28.662 I/KX      ( 5349): servers: hosts=[http://karaali.online:2052, http://8ksh1856.site:8080, http://renvioweb.online:8080, http://amlive.cc:80, http://ktvs.xyz:8080, http://ksr36104.online:80]
+12-11 18:49:28.823 I/kx_auth ( 5349): false
+12-11 18:49:28.824 I/chatty  ( 5349): uid=10168(com.alijamal.aslive2) identical 2 lines
+12-11 18:49:28.824 I/kx_auth ( 5349): false
+12-11 18:49:28.825 W/System.err( 5349): java.io.FileNotFoundException: /sys/class/net/eth0/address: open failed: EACCES (Permission denied)
+12-11 18:49:28.847 W/System.err( 5349): 	at libcore.io.IoBridge.open(IoBridge.java:492)
+12-11 18:49:28.847 W/System.err( 5349): 	at java.io.FileInputStream.<init>(FileInputStream.java:160)
+12-11 18:49:28.847 W/System.err( 5349): 	at java.io.FileInputStream.<init>(FileInputStream.java:115)
+12-11 18:49:28.847 W/System.err( 5349): 	at java.io.FileReader.<init>(FileReader.java:58)
+12-11 18:49:28.847 W/System.err( 5349): 	at com.mbm_soft.maxshowtv.ui.intro.IntroActivity.onRequestPermissionsResult(r8-map-id-7bbcbc2355f16023274c55de1c44b22ecf0e0dd75b726f5a660a144e89f8fd6c:359)
+12-11 18:49:28.847 W/System.err( 5349): 	at android.app.Activity.dispatchRequestPermissionsResult(Activity.java:8460)
+12-11 18:49:28.847 W/System.err( 5349): 	at android.app.Activity.dispatchActivityResult(Activity.java:8308)
+12-11 18:49:28.847 W/System.err( 5349): 	at android.app.ActivityThread.deliverResults(ActivityThread.java:5008)
+12-11 18:49:28.847 W/System.err( 5349): 	at android.app.ActivityThread.handleSendResult(ActivityThread.java:5056)
+12-11 18:49:28.847 W/System.err( 5349): 	at android.app.servertransaction.ActivityResultItem.execute(ActivityResultItem.java:51)
+12-11 18:49:28.847 W/System.err( 5349): 	at android.app.servertransaction.TransactionExecutor.executeCallbacks(TransactionExecutor.java:135)
+12-11 18:49:28.847 W/System.err( 5349): 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:95)
+12-11 18:49:28.847 W/System.err( 5349): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2066)
+12-11 18:49:28.847 W/System.err( 5349): 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-11 18:49:28.847 W/System.err( 5349): 	at android.os.Looper.loop(Looper.java:223)
+12-11 18:49:28.847 W/System.err( 5349): 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-11 18:49:28.847 W/System.err( 5349): 	at java.lang.reflect.Method.invoke(Native Method)
+12-11 18:49:28.847 W/System.err( 5349): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-11 18:49:28.847 W/System.err( 5349): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-11 18:49:28.847 W/System.err( 5349): Caused by: android.system.ErrnoException: open failed: EACCES (Permission denied)
+12-11 18:49:28.847 W/System.err( 5349): 	at libcore.io.Linux.open(Native Method)
+12-11 18:49:28.847 W/System.err( 5349): 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-11 18:49:28.847 W/System.err( 5349): 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:254)
+12-11 18:49:28.847 W/System.err( 5349): 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-11 18:49:28.847 W/System.err( 5349): 	at android.app.ActivityThread$AndroidOs.open(ActivityThread.java:7542)
+12-11 18:49:28.847 W/System.err( 5349): 	at libcore.io.IoBridge.open(IoBridge.java:478)
+12-11 18:49:28.847 W/System.err( 5349): 	... 18 more
+12-11 18:49:28.824 W/lijamal.aslive2( 5349): type=1400 audit(0.0:63): avc: denied { search } for name="net" dev="sysfs" ino=4977 scontext=u:r:untrusted_app:s0:c168,c256,c512,c768 tcontext=u:object_r:sysfs_net:s0 tclass=dir permissive=0 app=com.alijamal.aslive2
+12-11 18:49:28.933 I/kx_auth ( 5349): false
+12-11 18:49:29.060 I/AssistStructure( 5349): Flattened final assist data: 7532 bytes, containing 1 windows, 49 views
+12-11 18:49:53.099 I/kx_auth ( 5349): false
+12-11 18:49:53.111 D/CompatibilityChangeReporter( 5349): Compat change id reported: 147798919; UID 10168; state: ENABLED
+12-11 18:49:53.111 E/Toast   ( 5349): getYOffset() shouldn't be called on text toasts, the result may not reflect actual values.
+12-11 18:49:53.111 E/Toast   ( 5349): setGravity() shouldn't be called on text toasts, the values won't be used
