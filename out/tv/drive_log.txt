@@ -1,1 +1,2 @@
-shot nat1_launch
+shot f1_launch
+shot f2_login
