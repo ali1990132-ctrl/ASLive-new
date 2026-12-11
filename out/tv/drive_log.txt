@@ -1,11 +1,7 @@
 Performing Streamed Install
 Success
 
-shot b1_orig_launch
-orig editTexts: 1
-shot b2_orig_filled
-NOT FOUND: ACTIVATE
-NOT FOUND: تفعيل
-NOT FOUND: Activate
-orig activate tapped: False
-shot b3_orig_after
+orig edits: 1
+shot c1_orig_typed
+orig activate found: 1
+shot c2_orig_result
