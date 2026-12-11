@@ -62,12 +62,15 @@ def main():
         if tap("دخول للتطبيق", 1): break
         time.sleep(1)
     time.sleep(6)
-    # code mode, type dummy code, activate
-    tap("دخول برمز", 3); time.sleep(2)
-    if tap("رمز التفعيل", 3):
-        sh("shell", "input", "text", "TESTCODE123"); time.sleep(1)
-        sh("shell", "input", "keyevent", "111"); time.sleep(1)
-    tap("ACTIVATE", 4); time.sleep(16)
+    print("mode btn:", tap("دخول برمز", 3)); time.sleep(2)
+    print("code field:", tap("رمز التفعيل", 3))
+    sh("shell", "input", "text", "TESTCODE123"); time.sleep(1)
+    sh("shell", "input", "keyevent", "111"); time.sleep(2)
+    shot("g1_before")
+    print("ACTIVATE:", tap("ACTIVATE", 5)); time.sleep(12)
+    shot("g2_afterA")
+    print("green tafeel:", tap("تفعيل", 5)); time.sleep(12)
+    shot("g3_afterB")
     with open(os.path.join(OUT, "act.txt"), "w") as f:
         f.write(sh("logcat", "-d", "-v", "brief", "kx_act:V", "kx_native:V", "*:S"))
 
