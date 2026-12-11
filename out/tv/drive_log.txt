@@ -1,3 +1,2 @@
-NOT FOUND: دخول للتطبيق
-NOT FOUND: دخول للتطبيق
-shot a1_after_activate
+shot n1_login
+shot n2_after
