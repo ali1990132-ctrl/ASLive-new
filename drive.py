@@ -53,20 +53,51 @@ def scroll_down():
     W, H = size(); sh("shell", "input", "swipe", str(int(W * .25)), str(int(H * .8)), str(int(W * .25)), str(int(H * .3)), "500"); time.sleep(1.5)
 def back(): sh("shell", "input", "keyevent", "4"); time.sleep(2)
 
+def logs(name):
+    lg = sh("logcat", "-d", "-v", "time")
+    keep=[l for l in lg.splitlines() if any(k in l for k in ["kx_","AndroidRuntime","FATAL","com.kara","System.err"])]
+    with open(os.path.join(OUT,name+".txt"),"w") as f: f.write("\n".join(keep[-400:]))
+
+def probe():
+    import urllib.request, urllib.parse, json
+    KEY="Trfl~fF7dZHR3duej("
+    URL="http://sukoluko.life:2082/iptv/V6APK/API-V6APK.php"
+    x=lambda s:"".join(chr(ord(c)^ord(KEY[i%len(KEY)])) for i,c in enumerate(s))
+    for mode,extra in [("active",{"code":"000000000000"}),("login",{"code":"00000000","user":"test","pass":"test"})]:
+        req=dict(extra); req.update({"mac":"02:00:00:aa:bb:cc","sn":"02:00:00:aa:bb:cc","model":"generic","group":0,"token":"","mode":mode})
+        body="json="+"".join(c if (c.isalnum() or c in "-_.~") else "%%%02X"%ord(c) for c in x(json.dumps(req,separators=(",",":"))))
+        try:
+            r=urllib.request.urlopen(urllib.request.Request(URL,data=body.encode("latin1"),headers={"Content-Type":"application/x-www-form-urlencoded","User-Agent":"okhttp/4.9.0"}),timeout=25)
+            raw=r.read().decode("latin1")
+            print("PROBE",mode,"http",r.status,"len",len(raw),"dec:",x(raw).strip()[:400])
+        except Exception as e:
+            print("PROBE",mode,"ERR",repr(e))
+
 def main():
-    MX = "com.mbm_soft.maxshowtv"
-    sh("uninstall", MX); sh("uninstall", "com.alijamal.aslive2")
+    probe()
+    sh("uninstall", PKG)
     print(sh("install", "-r", "-g", "app.apk"))
     sh("shell", "logcat", "-c")
-    sh("shell", "monkey", "-p", MX, "-c", "android.intent.category.LAUNCHER", "1")
-    time.sleep(40)
-    print("pid:", sh("shell", "pidof", MX).strip())
-    lg = sh("logcat", "-d", "-v", "brief")
-    keep=[l for l in lg.splitlines() if any(k in l for k in ["kx_fb","kx_native","kx_act","AUTHENTICATION_FAILED","FirebaseInstance","ClientAuthInfo","RemoteConfig","remoteconfig"])]
-    with open(os.path.join(OUT,"fb.txt"),"w") as f: f.write("\n".join(keep[:200]))
+    sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
+    for t in (10, 25, 45):
+        time.sleep(t - (0 if t==10 else (10 if t==25 else 25)))
+        shot("a_%ds"%t); report("a_%ds"%t)
+    logs("log_start")
+    if tap("كود التفعيل", 2):
+        shot("b_checked"); report("b_checked")
+        p = find("رمز التفعيل")
+        if p:
+            sh("shell","input","tap",str(p[0]),str(p[1])); time.sleep(1)
+            sh("shell","input","text","000000000000"); time.sleep(1)
+            sh("shell","input","keyevent","4"); time.sleep(1)
+        tap("تفعيل", 2, exact=True)
+        time.sleep(25)
+        shot("c_after_code"); report("c_after_code"); logs("log_code")
+    else:
+        print("code checkbox not found")
 
 try:
     main()
 except Exception:
     traceback.print_exc()
-# rt 1796672446
+# rt2 1796672446
