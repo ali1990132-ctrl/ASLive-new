@@ -1,0 +1,32 @@
+--------- beginning of main
+--------- beginning of system
+--------- beginning of kernel
+I/kx_native( 5217): libapp loaded OK
+W/System.err( 5217): java.io.FileNotFoundException: /sys/class/net/eth0/address: open failed: EACCES (Permission denied)
+W/System.err( 5217): 	at libcore.io.IoBridge.open(IoBridge.java:492)
+W/System.err( 5217): 	at java.io.FileInputStream.<init>(FileInputStream.java:160)
+W/System.err( 5217): 	at java.io.FileInputStream.<init>(FileInputStream.java:115)
+W/System.err( 5217): 	at java.io.FileReader.<init>(FileReader.java:58)
+W/System.err( 5217): 	at com.mbm_soft.maxshowtv.ui.intro.IntroActivity.onRequestPermissionsResult(r8-map-id-7bbcbc2355f16023274c55de1c44b22ecf0e0dd75b726f5a660a144e89f8fd6c:359)
+W/System.err( 5217): 	at android.app.Activity.dispatchRequestPermissionsResult(Activity.java:8460)
+W/System.err( 5217): 	at android.app.Activity.dispatchActivityResult(Activity.java:8308)
+W/System.err( 5217): 	at android.app.ActivityThread.deliverResults(ActivityThread.java:5008)
+W/System.err( 5217): 	at android.app.ActivityThread.handleSendResult(ActivityThread.java:5056)
+W/System.err( 5217): 	at android.app.servertransaction.ActivityResultItem.execute(ActivityResultItem.java:51)
+W/System.err( 5217): 	at android.app.servertransaction.TransactionExecutor.executeCallbacks(TransactionExecutor.java:135)
+W/System.err( 5217): 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:95)
+W/System.err( 5217): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2066)
+W/System.err( 5217): 	at android.os.Handler.dispatchMessage(Handler.java:106)
+W/System.err( 5217): 	at android.os.Looper.loop(Looper.java:223)
+W/System.err( 5217): 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+W/System.err( 5217): 	at java.lang.reflect.Method.invoke(Native Method)
+W/System.err( 5217): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+W/System.err( 5217): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+W/System.err( 5217): Caused by: android.system.ErrnoException: open failed: EACCES (Permission denied)
+W/System.err( 5217): 	at libcore.io.Linux.open(Native Method)
+W/System.err( 5217): 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+W/System.err( 5217): 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:254)
+W/System.err( 5217): 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+W/System.err( 5217): 	at android.app.ActivityThread$AndroidOs.open(ActivityThread.java:7542)
+W/System.err( 5217): 	at libcore.io.IoBridge.open(IoBridge.java:478)
+W/System.err( 5217): 	... 18 more
