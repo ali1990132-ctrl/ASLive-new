@@ -61,17 +61,7 @@ def main():
         if tap("دخول للتطبيق", 1): break
         time.sleep(1)
     time.sleep(4)
-    shot("c1_login"); report("c1_login")
-    # type into the activation-code field
-    ok = tap("رمز التفعيل", 3)
-    if ok:
-        sh("shell", "input", "text", "TEST12345"); time.sleep(2)
-        shot("c2_typed")
-    d = "/data/data/" + PKG + "/shared_prefs/snap_pref.xml"
-    with open(os.path.join(OUT, "snap.txt"), "w") as f:
-        f.write("tapped=%s\n" % ok + sh("shell", "cat", d))
-    with open(os.path.join(OUT, "native.txt"), "w") as f:
-        f.write(sh("logcat", "-d", "-v", "brief", "kx_native:V", "AndroidRuntime:E", "*:S"))
+    shot("v1_login"); report("v1_login")
     with open(os.path.join(OUT, "crash.txt"), "w") as f:
         f.write(sh("logcat", "-d", "-b", "crash"))
 
