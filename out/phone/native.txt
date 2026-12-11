@@ -1,4 +1,4 @@
 --------- beginning of kernel
 --------- beginning of main
 --------- beginning of system
-I/kx_native( 4774): libapp loaded OK
+I/kx_native( 4617): libapp loaded OK
