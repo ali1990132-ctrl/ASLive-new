@@ -27,11 +27,12 @@ TextView [531,456,758,687] C سوبر كي
 TextView [774,456,1001,687] C زين كاش
 Button [45,719,1000,877] C ✅  تفعيل
 TextView [48,909,998,1056] C 🛒  متجر A&S
+EditText [1311,189,2010,326] C 🔑 رمز التفعيل (اكتف كود)
 EditText [1322,200,1999,303] C Email
 EditText [1322,314,1999,417] C Password
 CheckBox [1322,428,1999,507] C Show password
 CheckBox [1322,518,1999,597] C  إظهار الهوست
 CheckBox [1322,608,1999,687] C  رمز الدعوة (اختياري)
 Button [1322,698,1999,824] C ACTIVATE
-TextView [1322,835,1999,892] - fe:7d:11:cd:eb:17
+TextView [1322,835,1999,892] - d2:15:bd:34:d1:d8
 TextView [21,1010,97,1059] - v2.59
