@@ -1,2 +1,5 @@
-shot n1_login
-shot n2_after
+NOT FOUND: دخول للتطبيق
+NOT FOUND: دخول للتطبيق
+shot t1_login
+shot t2_codemode
+shot t3_after_code_activate
