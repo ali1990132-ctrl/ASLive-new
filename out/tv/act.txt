@@ -1,0 +1,3 @@
+--------- beginning of main
+--------- beginning of system
+I/kx_native( 3257): libapp loaded OK
