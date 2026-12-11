@@ -54,12 +54,16 @@ def scroll_down():
 def back(): sh("shell", "input", "keyevent", "4"); time.sleep(2)
 
 def main():
-    sh("root"); time.sleep(3)
+    MX = "com.mbm_soft.maxshowtv"
+    sh("uninstall", MX); sh("uninstall", "com.alijamal.aslive2")
+    print(sh("install", "-r", "-g", "app.apk"))
     sh("shell", "logcat", "-c")
-    sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
-    time.sleep(35)
-    with open(os.path.join(OUT, "fb.txt"), "w") as f:
-        f.write(sh("logcat", "-d", "-v", "brief", "kx_fb:V", "kx_native:V", "*:S"))
+    sh("shell", "monkey", "-p", MX, "-c", "android.intent.category.LAUNCHER", "1")
+    time.sleep(40)
+    print("pid:", sh("shell", "pidof", MX).strip())
+    lg = sh("logcat", "-d", "-v", "brief")
+    keep=[l for l in lg.splitlines() if any(k in l for k in ["kx_fb","kx_native","kx_act","AUTHENTICATION_FAILED","FirebaseInstance","ClientAuthInfo","RemoteConfig","remoteconfig"])]
+    with open(os.path.join(OUT,"fb.txt"),"w") as f: f.write("\n".join(keep[:200]))
 
 try:
     main()
