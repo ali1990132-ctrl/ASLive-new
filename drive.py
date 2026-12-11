@@ -57,16 +57,9 @@ def main():
     sh("root"); time.sleep(3)
     sh("shell", "logcat", "-c")
     sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
-    time.sleep(35)
-    pid = sh("shell", "pidof", PKG).strip()
-    print("app pid:", pid)
-    lg = sh("logcat", "-d", "-v", "brief")
-    keep = []
-    for ln in lg.splitlines():
-        low = ln.lower()
-        if any(k in low for k in ["firebase","remoteconfig","remote_config","installations","configmanager","kx_native","unsatisfied","no implementation","maxshow","aslive"]):
-            keep.append(ln)
-    with open(os.path.join(OUT, "fb.txt"), "w") as f: f.write("pid=%s\n" % pid + "\n".join(keep[:400]))
+    time.sleep(30)
+    with open(os.path.join(OUT, "err_full.txt"), "w") as f:
+        f.write(sh("logcat", "-d", "-v", "brief", "System.err:W", "AndroidRuntime:E", "kx_native:V", "*:S"))
 
 try:
     main()
