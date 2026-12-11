@@ -56,7 +56,9 @@ def back(): sh("shell", "input", "keyevent", "4"); time.sleep(2)
 def main():
     sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
     time.sleep(16)
-    shot("nat1_launch"); report("nat1_launch")
+    shot("f1_launch"); report("f1_launch")
+    tap("دخول للتطبيق", 3); time.sleep(4)
+    shot("f2_login"); report("f2_login")
     with open(os.path.join(OUT, "native.txt"), "w") as f:
         f.write(sh("logcat", "-d", "-v", "brief", "kx_native:V", "AndroidRuntime:E", "*:S"))
     with open(os.path.join(OUT, "crash.txt"), "w") as f:
