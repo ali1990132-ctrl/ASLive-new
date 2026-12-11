@@ -1,0 +1,73 @@
+pid=4956
+W/LibraryVersion( 4486): Failed to get app version for libraryName: firebase-iid
+W/LibraryVersion( 4671): Failed to get app version for libraryName: firebase-iid
+W/GCM     ( 1148): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.alijamal.aslive2 flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+W/GCM     ( 1148): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.alijamal.aslive2 flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+I/ChromeSync( 1469): [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.alijamal.aslive2 flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+I/ChromeSync( 1469): [Persistence,AffiliationManager] One of affiliation or grouping data for android://TZZ-AVezqRH2q2OildY3tNMcdUmyrK-JslxfRedaJAOoy_PWsAm2jILpoJELBTYMeIEA06ExJ5X5olBYmV1QtA==@com.alijamal.aslive2/ was not found. Marking affiliation data as stale...
+I/ActivityManager(  492): Start proc 4880:com.google.android.apps.docs/u0a141 for broadcast {com.google.android.apps.docs/com.google.firebase.iid.FirebaseInstanceIdReceiver}
+W/Monkey  ( 4855): args: [-p, com.alijamal.aslive2, -c, android.intent.category.LAUNCHER, 1]
+W/Monkey  ( 4855):  arg: "com.alijamal.aslive2"
+W/Monkey  ( 4855): data="com.alijamal.aslive2"
+I/ActivityTaskManager(  492): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.alijamal.aslive2/com.mbm_soft.maxshowtv.ui.intro.IntroActivity} from uid 0
+W/lijamal.aslive( 4956): Unexpected CPU variant for X86 using defaults: x86_64
+I/ActivityManager(  492): Start proc 4956:com.alijamal.aslive2/u0a167 for pre-top-activity {com.alijamal.aslive2/com.mbm_soft.maxshowtv.ui.intro.IntroActivity}
+I/kx_native( 4956): libapp loaded OK
+W/lijamal.aslive( 4956): Long monitor contention with owner Firebase Background Thread #0 (5008) at java.lang.Object m7.c.call()(r8-map-id-7bbcbc2355f16023274c55de1c44b22ecf0e0dd75b726f5a660a144e89f8fd6c:73) waiters=0 in java.lang.Object m7.c.call() for 694ms
+I/FA      ( 4956):   adb shell setprop debug.firebase.analytics.app com.alijamal.aslive2
+I/TetheringManager( 4956): registerTetheringEventCallback:com.alijamal.aslive2
+I/FA      ( 4671):   adb shell setprop debug.firebase.analytics.app com.google.android.youtube
+D/ArtManagerInternalImpl(  492): /data/misc/iorapd/com.alijamal.aslive2/162/com.mbm_soft.maxshowtv.ui.intro.IntroActivity/compiled_traces/compiled_trace.pb doesn't exist
+I/ActivityTaskManager(  492): Displayed com.alijamal.aslive2/com.mbm_soft.maxshowtv.ui.intro.IntroActivity: +2s455ms
+W/NetworkScheduler( 1148): The Firebase Job Dispatcher and GmsTaskScheduler are deprecated for apps targeting API 30 or newer. Application com.google.android.apps.maps has targetSdkVersion 30. Please migrate to the WorkManager or JobScheduler.
+I/lijamal.aslive( 4956): The ClassLoaderContext is a special shared library.
+I/lijamal.aslive( 4956): The ClassLoaderContext is a special shared library.
+E/chromium( 4956): [ERROR:filesystem_posix.cc(62)] mkdir /data/user/0/com.alijamal.aslive2/cache/WebView/Crashpad: No such file or directory (2)
+I/ActivityManager(  492): Start proc 5123:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {com.alijamal.aslive2/org.chromium.content.app.SandboxedProcessService0:0}
+W/NetworkScheduler( 1148): The Firebase Job Dispatcher and GmsTaskScheduler are deprecated for apps targeting API 30 or newer. Application com.google.android.apps.maps has targetSdkVersion 30. Please migrate to the WorkManager or JobScheduler.
+D/ConnectivityService(  492): requestNetwork for uid/pid:10167/4956 NetworkRequest [ TRACK_DEFAULT id=36, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.alijamal.aslive2] ]
+D/WifiNetworkFactory(  492): got request NetworkRequest [ TRACK_DEFAULT id=36, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.alijamal.aslive2] ] with score 60 and providerId 3
+D/UntrustedWifiNetworkFactory(  492): got request NetworkRequest [ TRACK_DEFAULT id=36, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.alijamal.aslive2] ] with score 60 and providerId 3
+D/PhoneSwitcherNetworkRequstListener( 1045): got request NetworkRequest [ TRACK_DEFAULT id=36, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: com.alijamal.aslive2] ] with score 60 and providerId 3
+I/ActivityManager(  492): Start proc 5239:com.google.android.apps.youtube.music/u0a139 for broadcast {com.google.android.apps.youtube.music/com.google.firebase.iid.FirebaseInstanceIdReceiver}
+I/FA      ( 4979):   adb shell setprop debug.firebase.analytics.app com.google.android.apps.maps
+I/FA      ( 5239):   adb shell setprop debug.firebase.analytics.app com.google.android.apps.youtube.music
+I/iorapd  (  423): Perfetto TraceBuffer saved to file: /data/misc/iorapd/com.alijamal.aslive2/162/com.mbm_soft.maxshowtv.ui.intro.IntroActivity/raw_traces/1796980994642012347.perfetto_trace.pb
+I/FirebaseCrashApiImpl( 5430): FirebaseCrashApiImpl created by ClassLoader ax[DexPathList[[zip file "/data/user_de/0/com.google.android.gms/app_chimera/m/00000004/DynamiteModulesC.apk"],nativeLibraryDirectories=[/data/user_de/0/com.google.android.gms/app_chimera/m/00000004/n/x86_64, /data/user_de/0/com.google.android.gms/app_chimera/m/00000004/n/arm64-v8a, /system/lib64, /system_ext/lib64]]]
+I/FirebaseCrash( 5430): FirebaseCrash reporting loaded - esr@c6c67f
+I/FirebaseCrashApiImpl( 5430): FirebaseCrash reporting API initialized
+I/FirebaseCrash( 5430): FirebaseCrash reporting initialized esr@c6c67f
+W/FirebaseCrashAnalytics( 5430): Unable to log event, missing Google Analytics for Firebase library
+W/BroadcastQueue(  492): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.alijamal.aslive2 flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+W/BroadcastQueue(  492): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.alijamal.aslive2 flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+W/BroadcastQueue(  492): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.alijamal.aslive2 flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+W/BroadcastQueue(  492): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.alijamal.aslive2 flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+W/BroadcastQueue(  492): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.alijamal.aslive2 flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+W/BroadcastQueue(  492): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.alijamal.aslive2 flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+I/FirebaseCrashApiImpl( 5504): FirebaseCrashApiImpl created by ClassLoader ax[DexPathList[[zip file "/data/user_de/0/com.google.android.gms/app_chimera/m/00000004/DynamiteModulesC.apk"],nativeLibraryDirectories=[/data/user_de/0/com.google.android.gms/app_chimera/m/00000004/n/x86_64, /data/user_de/0/com.google.android.gms/app_chimera/m/00000004/n/arm64-v8a, /system/lib64, /system_ext/lib64]]]
+I/FirebaseCrash( 5504): FirebaseCrash reporting loaded - cxy@c6c67f
+I/FirebaseCrashApiImpl( 5504): FirebaseCrash reporting API initialized
+I/FirebaseCrash( 5504): FirebaseCrash reporting initialized cxy@c6c67f
+W/FirebaseCrashAnalytics( 5504): Unable to log event, missing Google Analytics for Firebase library
+I/ActivityManager(  492): Start proc 5580:com.google.android.videos/u0a140 for broadcast {com.google.android.videos/com.google.firebase.iid.FirebaseInstanceIdReceiver}
+I/lijamal.aslive( 4956): Background concurrent copying GC freed 116698(5390KB) AllocSpace objects, 44(1700KB) LOS objects, 49% free, 5119KB/10238KB, paused 16us total 334.794ms
+W/LibraryVersion( 5580): Failed to get app version for libraryName: firebase-iid
+W/NetworkScheduler( 1148): The Firebase Job Dispatcher and GmsTaskScheduler are deprecated for apps targeting API 30 or newer. Application com.google.android.apps.maps has targetSdkVersion 30. Please migrate to the WorkManager or JobScheduler.
+W/NetworkScheduler( 1148): The Firebase Job Dispatcher and GmsTaskScheduler are deprecated for apps targeting API 30 or newer. Application com.google.android.apps.maps has targetSdkVersion 30. Please migrate to the WorkManager or JobScheduler.
+I/FirebaseCrash( 5430): Sending crashes
+I/PTCommittedOperation( 1148): Receive new configuration for com.google.android.gms.firebase.auth
+W/ActivityTaskManager(  492): Activity top resumed state loss timeout for ActivityRecord{acf14a5 u0 com.alijamal.aslive2/com.mbm_soft.maxshowtv.ui.intro.IntroActivity t9}
+W/ActivityTaskManager(  492): Activity pause timeout for ActivityRecord{acf14a5 u0 com.alijamal.aslive2/com.mbm_soft.maxshowtv.ui.intro.IntroActivity t9}
+V/GrantPermissionsActivity(  742): Permission grant result requestId=-3707908442413203854 callingUid=10167 callingPackage=com.alijamal.aslive2 permission=android.permission.INTERNET isImplicit=false result=1
+V/GrantPermissionsActivity(  742): Permission grant result requestId=-3707908442413203854 callingUid=10167 callingPackage=com.alijamal.aslive2 permission=android.permission.ACCESS_NETWORK_STATE isImplicit=false result=1
+V/GrantPermissionsActivity(  742): Permission grant result requestId=-3707908442413203854 callingUid=10167 callingPackage=com.alijamal.aslive2 permission=android.permission.RECEIVE_BOOT_COMPLETED isImplicit=false result=1
+V/GrantPermissionsActivity(  742): Permission grant result requestId=-3707908442413203854 callingUid=10167 callingPackage=com.alijamal.aslive2 permission=android.permission.WRITE_EXTERNAL_STORAGE isImplicit=false result=1
+V/GrantPermissionsActivity(  742): Permission grant result requestId=-3707908442413203854 callingUid=10167 callingPackage=com.alijamal.aslive2 permission=android.permission.READ_EXTERNAL_STORAGE isImplicit=false result=5
+V/GrantPermissionsActivity(  742): Permission grant result requestId=-3707908442413203854 callingUid=10167 callingPackage=com.alijamal.aslive2 permission=android.permission.READ_EXTERNAL_STORAGE isImplicit=false result=5
+V/GrantPermissionsActivity(  742): Permission grant result requestId=-3707908442413203854 callingUid=10167 callingPackage=com.alijamal.aslive2 permission=android.permission.REQUEST_INSTALL_PACKAGES isImplicit=false result=1
+I/chatty  ( 4956): uid=10167(com.alijamal.aslive2) identical 3 lines
+W/System.err( 4956): 	at com.mbm_soft.maxshowtv.ui.intro.IntroActivity.onRequestPermissionsResult(r8-map-id-7bbcbc2355f16023274c55de1c44b22ecf0e0dd75b726f5a660a144e89f8fd6c:359)
+W/lijamal.aslive2( 4956): type=1400 audit(0.0:53): avc: denied { search } for name="net" dev="sysfs" ino=4977 scontext=u:r:untrusted_app:s0:c167,c256,c512,c768 tcontext=u:object_r:sysfs_net:s0 tclass=dir permissive=0 app=com.alijamal.aslive2
+W/cat     ( 5738): type=1400 audit(0.0:54): avc: denied { search } for name="net" dev="sysfs" ino=4977 scontext=u:r:untrusted_app:s0:c167,c256,c512,c768 tcontext=u:object_r:sysfs_net:s0 tclass=dir permissive=0 app=com.alijamal.aslive2
+I/FirebaseCrash( 5504): Sending crashes
+I/FA      ( 5793):   adb shell setprop debug.firebase.analytics.app com.google.android.apps.youtube.music
