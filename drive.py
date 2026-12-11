@@ -54,28 +54,33 @@ def scroll_down():
 def back(): sh("shell", "input", "keyevent", "4"); time.sleep(2)
 
 def main():
-    sh("root"); time.sleep(3)
-    sh("shell", "logcat", "-c")
-    sh("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
-    t0=time.time()
-    while time.time()-t0<25:
-        if tap("دخول للتطبيق", 1): break
-        time.sleep(1)
-    time.sleep(4)
-    shot("t1_login"); report("t1_login")
-    # switch to code mode
-    tap("دخول برمز", 3); time.sleep(2)
-    shot("t2_codemode"); report("t2_codemode")
-    # type a code into the (now relabelled) username box and press ACTIVATE
-    if tap("رمز التفعيل", 3):
-        sh("shell", "input", "text", "CODE999"); time.sleep(1)
-        sh("shell", "input", "keyevent", "4"); time.sleep(1)
-    d = "/data/data/" + PKG + "/shared_prefs/snap_pref.xml"
-    pre = sh("shell", "cat", d)
-    tap("ACTIVATE", 3); time.sleep(10)
-    shot("t3_after_code_activate"); report("t3_after_code_activate")
-    with open(os.path.join(OUT, "snap.txt"), "w") as f: f.write(pre)
-    with open(os.path.join(OUT, "crash.txt"), "w") as f: f.write(sh("logcat", "-d", "-b", "crash"))
+    MX = "com.mbm_soft.maxshowtv"
+    print(sh("install", "-r", "-g", "base4.apk"))
+    sh("shell", "monkey", "-p", MX, "-c", "android.intent.category.LAUNCHER", "1")
+    time.sleep(18)
+    shot("b1_orig_launch"); report("b1_orig_launch")
+    # fill the first two EditTexts with fake creds, then press the activate button
+    r = dump()
+    eds = [n for n in nodes(r) if n.get("class") == "android.widget.EditText"]
+    print("orig editTexts:", len(eds))
+    def tapnode(n):
+        b = n.get("bounds","")
+        import re as _re
+        m = _re.findall(r"\d+", b)
+        if len(m) >= 4:
+            x = (int(m[0]) + int(m[2])) // 2; y = (int(m[1]) + int(m[3])) // 2
+            sh("shell", "input", "tap", str(x), str(y)); time.sleep(1); return True
+        return False
+    if len(eds) >= 1 and tapnode(eds[0]): sh("shell", "input", "text", "testuser"); time.sleep(1)
+    sh("shell", "input", "keyevent", "4"); time.sleep(1)
+    r = dump(); eds = [n for n in nodes(r) if n.get("class") == "android.widget.EditText"]
+    if len(eds) >= 2 and tapnode(eds[1]): sh("shell", "input", "text", "testpass"); time.sleep(1)
+    sh("shell", "input", "keyevent", "4"); time.sleep(1)
+    shot("b2_orig_filled")
+    ok = tap("ACTIVATE", 3) or tap("تفعيل", 3) or tap("Activate", 3)
+    print("orig activate tapped:", ok)
+    time.sleep(12)
+    shot("b3_orig_after"); report("b3_orig_after")
 
 try:
     main()
