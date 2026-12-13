@@ -26,6 +26,9 @@
   "name_color": "#ffff00"
  },
  "hosts": [
-  "http://karaali.online:2052"
+  "http://karaali.online:2052",
+  "http://nexustvs.online:8080",
+  "http://ktvs.xyz:8080",
+  "http://amlive.cc:80"
  ]
 }
