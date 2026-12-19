@@ -4,12 +4,12 @@
   "party": false,
   "social": true,
   "shop": true,
-  "games": false,
+  "games": true,
   "pray": false,
-  "req": false,
-  "kids": false,
+  "req": true,
+  "kids": true,
   "quran_home": false,
-  "ad_login": false,
+  "ad_login": true,
   "shop_login": true
  },
  "emergency": {
